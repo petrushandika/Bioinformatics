@@ -1,16 +1,16 @@
-# Berita Terbaru — 2026-11-28
+# Berita Terbaru — 2026-11-29
 
 [Beranda](../README.md) · [Update terbaru](../Daily/LATEST.md)
 
 ## Paper
 
-- [Genomics of a Global Public Klebsiella variicola Collection Reveals Lineage-Structured Antimicrobial Resistance and Candidate Surveillance-Priority Lineages.](https://pubmed.ncbi.nlm.nih.gov/43094199/)
-  - Fordham SME · *MicrobiologyOpen, 2026*
-- [Whole-Brain Cell-Cell Interaction Axes Explaining Tissue Vulnerability Across the Neurodegenerative Spectrum.](https://pubmed.ncbi.nlm.nih.gov/43078795/)
-  - Pak V, Hong JH, Baumeister TR et al. · *Human brain mapping, 2026*
-- [Single-cell genomics reveals genome streamlining and functional traits in dominant uncultured marine protists.](https://pubmed.ncbi.nlm.nih.gov/43077511/)
-  - López-Escardó D, Obiol A, Marimon G et al. · *Proceedings of the National Academy of Sciences of the United States of America, 2026*
-- [Protocol for network influence analysis and omics feature prioritization using the influential R and Python ecosystem.](https://pubmed.ncbi.nlm.nih.gov/43097454/)
-  - Salavaty A, Dowe DL, Ramialison M et al. · *STAR protocols, 2026*
+- [Non-enzymatic function of phosphogluconate dehydrogenase promotes antitumor immunity through TRIM32-mediated STING activation in esophageal squamous cell carcinoma.](https://pubmed.ncbi.nlm.nih.gov/43098694/)
+  - Wu P, Xie X, Yu S et al. · *Journal for immunotherapy of cancer, 2026*
+- [[Functional characterization of aldehyde:ferredoxin oxidoreductases in Clostridium ljungdahlii].](https://pubmed.ncbi.nlm.nih.gov/43098912/)
+  - Shi Y, Zhang J, Wen Z et al. · *Sheng wu gong cheng xue bao = Chinese journal of biotechnology, 2026*
+- [[Intelligent enzyme engineering paradigm evolution and future toolkits].](https://pubmed.ncbi.nlm.nih.gov/43098906/)
+  - Shan Z, Ma J, Zhang S · *Sheng wu gong cheng xue bao = Chinese journal of biotechnology, 2026*
+- [Colorless but Never Dull: Population Genomics, Hybridization, and Color Evolution in Southern Africa's "White" Darkling Beetles (Onymacris).](https://pubmed.ncbi.nlm.nih.gov/43095412/)
+  - Quayle IL, Starrett J, Marais E et al. · *Ecology and evolution, 2026*
 
-[Rangkuman lengkap →](./Archive/2026-11-28.md)
+[Rangkuman lengkap →](./Archive/2026-11-29.md)
