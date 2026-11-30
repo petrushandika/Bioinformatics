@@ -1,16 +1,16 @@
-# Berita Terbaru — 2026-11-29
+# Berita Terbaru — 2026-11-30
 
 [Beranda](../README.md) · [Update terbaru](../Daily/LATEST.md)
 
 ## Paper
 
-- [Non-enzymatic function of phosphogluconate dehydrogenase promotes antitumor immunity through TRIM32-mediated STING activation in esophageal squamous cell carcinoma.](https://pubmed.ncbi.nlm.nih.gov/43098694/)
-  - Wu P, Xie X, Yu S et al. · *Journal for immunotherapy of cancer, 2026*
-- [[Functional characterization of aldehyde:ferredoxin oxidoreductases in Clostridium ljungdahlii].](https://pubmed.ncbi.nlm.nih.gov/43098912/)
-  - Shi Y, Zhang J, Wen Z et al. · *Sheng wu gong cheng xue bao = Chinese journal of biotechnology, 2026*
-- [[Intelligent enzyme engineering paradigm evolution and future toolkits].](https://pubmed.ncbi.nlm.nih.gov/43098906/)
-  - Shan Z, Ma J, Zhang S · *Sheng wu gong cheng xue bao = Chinese journal of biotechnology, 2026*
-- [Colorless but Never Dull: Population Genomics, Hybridization, and Color Evolution in Southern Africa's "White" Darkling Beetles (Onymacris).](https://pubmed.ncbi.nlm.nih.gov/43095412/)
-  - Quayle IL, Starrett J, Marais E et al. · *Ecology and evolution, 2026*
+- [Tandem Repeats in Psychiatry: Genetic Characteristics, Impacts in the Brain, and Methodological Challenges.](https://pubmed.ncbi.nlm.nih.gov/43105885/)
+  - Rubiu RR, Trost B, Kebir O et al. · *Biological psychiatry global open science, 2027*
+- [Universal Hyb-Seq Kits Perform Well Below the Species Level and Allow Cost-Effective Upscaling in Herbarium Genomics.](https://pubmed.ncbi.nlm.nih.gov/43102256/)
+  - Woudstra Y, Quatela AS, Wagemaker NCAM et al. · *Molecular ecology resources, 2027*
+- [A Universal Target-Enrichment Probe Set for Cycads (Cycadales) Enables Standardised Phylogenomic and Population-Genomic Analyses.](https://pubmed.ncbi.nlm.nih.gov/43099857/)
+  - Clugston JAR, Calonje M, Bullock MR et al. · *Molecular ecology resources, 2027*
+- [A precision acetate-producing probiotic alters brain metabolism, reduces neuroinflammation, and modifies brain gene expression in pre-symptomatic APOE4 mice.](https://pubmed.ncbi.nlm.nih.gov/43106157/)
+  - Aware C, Rezek M, Kurdi S et al. · *Gut microbes, 2026*
 
-[Rangkuman lengkap →](./Archive/2026-11-29.md)
+[Rangkuman lengkap →](./Archive/2026-11-30.md)
