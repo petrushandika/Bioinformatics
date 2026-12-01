@@ -1,16 +1,16 @@
-# Berita Terbaru — 2026-11-30
+# Berita Terbaru — 2026-12-01
 
 [Beranda](../README.md) · [Update terbaru](../Daily/LATEST.md)
 
 ## Paper
 
-- [Tandem Repeats in Psychiatry: Genetic Characteristics, Impacts in the Brain, and Methodological Challenges.](https://pubmed.ncbi.nlm.nih.gov/43105885/)
-  - Rubiu RR, Trost B, Kebir O et al. · *Biological psychiatry global open science, 2027*
-- [Universal Hyb-Seq Kits Perform Well Below the Species Level and Allow Cost-Effective Upscaling in Herbarium Genomics.](https://pubmed.ncbi.nlm.nih.gov/43102256/)
-  - Woudstra Y, Quatela AS, Wagemaker NCAM et al. · *Molecular ecology resources, 2027*
-- [A Universal Target-Enrichment Probe Set for Cycads (Cycadales) Enables Standardised Phylogenomic and Population-Genomic Analyses.](https://pubmed.ncbi.nlm.nih.gov/43099857/)
-  - Clugston JAR, Calonje M, Bullock MR et al. · *Molecular ecology resources, 2027*
-- [A precision acetate-producing probiotic alters brain metabolism, reduces neuroinflammation, and modifies brain gene expression in pre-symptomatic APOE4 mice.](https://pubmed.ncbi.nlm.nih.gov/43106157/)
-  - Aware C, Rezek M, Kurdi S et al. · *Gut microbes, 2026*
+- [Spatial multi-omics uncovers distinct transcriptional and metabolic responses to AR-NTD degradation in CRPC.](https://pubmed.ncbi.nlm.nih.gov/43106789/)
+  - Tyagi A, Chandrasekaran B, Shukla V et al. · *Theranostics, 2027*
+- [A conserved glycolytic malignant subcluster drives invasive progression through a PPIA-BSG metabolic-immune interaction in early lung adenocarcinoma.](https://pubmed.ncbi.nlm.nih.gov/43106769/)
+  - Yang L, Yang F, Mei C et al. · *Theranostics, 2027*
+- [Multi-omics integration maps the molecular architecture and clinical vulnerabilities of the MGUS-SMM-myeloma continuum.](https://pubmed.ncbi.nlm.nih.gov/43106082/)
+  - Juraev Z, Bahmani F, Taki A et al. · *Hematology (Amsterdam, Netherlands), 2026*
+- [Resolving scRNA-seq signatures of antigen-specific CD4(+) T cells in tolerance across semi-allogeneic transplantation and pregnancy.](https://pubmed.ncbi.nlm.nih.gov/43106845/)
+  - Andrade MS, Hynes GE, Suran ZR et al. · *iScience, 2026*
 
-[Rangkuman lengkap →](./Archive/2026-11-30.md)
+[Rangkuman lengkap →](./Archive/2026-12-01.md)
