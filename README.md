@@ -111,7 +111,7 @@ Terinspirasi oleh [OSSU Bioinformatics](https://github.com/ossu/bioinformatics),
 | ✅ | 💻 Python | Loop (For & While) dalam Python | [Python/01-Basics/12-Loop](./Python/01-Basics/12-Loop/) |
 | ✅ | 💻 Python | Pemrograman Berorientasi Objek (OOP) | [Python/01-Basics/13-OOP](./Python/01-Basics/13-OOP/) |
 | ✅ | 💻 Python | Error Handling & Exception | [Python/01-Basics/14-Exception](./Python/01-Basics/14-Exception/) |
-| 🔜 | 💻 Python | List Comprehension & Lambda | `Python/01-Basics/15-Comprehension/` |
+| ✅ | 💻 Python | List Comprehension & Lambda | [Python/01-Basics/15-Comprehension](./Python/01-Basics/15-Comprehension/) |
 | 🔜 | 📊 Matematika & Statistik | Aljabar Dasar untuk Bioinformatika | `Mathematics/01-Algebra/` |
 | 🔜 | 📊 Matematika & Statistik | Statistika Deskriptif | `Mathematics/02-Statistics/` |
 | 🔜 | 📊 Matematika & Statistik | Probabilitas & Distribusi | `Mathematics/03-Probability/` |
@@ -173,20 +173,20 @@ Grafik berikut menghitung **ketersediaan materi dalam manifest kurikulum**, buka
 <!-- PROGRESS:START -->
 ```mermaid
 flowchart TD
-    Total["Total: 52"] --> Selesai["Tersedia: 17"]
-    Total --> Pending["Direncanakan: 35"]
+    Total["Total: 52"] --> Selesai["Tersedia: 18"]
+    Total --> Pending["Direncanakan: 34"]
 ```
 
 | Kategori | Tersedia | Total | Progress |
 |----------|---------|-------|----------|
 | 🧬 Biologi | 10 | 11 | 91% |
-| 💻 Python | 7 | 8 | 88% |
+| 💻 Python | 8 | 8 | 100% |
 | 📊 Matematika & Statistik | 0 | 7 | 0% |
 | 🔬 Bioinformatika | 0 | 17 | 0% |
 | 🤖 Machine Learning | 0 | 5 | 0% |
 | 🖥️ Komputasi | 0 | 3 | 0% |
 | 🎓 Capstone | 0 | 1 | 0% |
-| **Total** | **17** | **52** | **33%** |
+| **Total** | **18** | **52** | **35%** |
 <!-- PROGRESS:END -->
 
 <a id="bagian-6"></a>
