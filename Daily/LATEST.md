@@ -1,11 +1,11 @@
-# Update Terbaru — 2026-12-02
+# Update Terbaru — 2026-12-03
 
 [Beranda](../README.md) · [Berita terbaru](../News/LATEST.md)
 
 ## Materi Baru
 
-- [List Comprehension & Lambda](../Python/01-Basics/15-Comprehension/README.md) — Python, Tahun 1 · `main.py` sudah dijalankan
+- [Aljabar Dasar untuk Bioinformatika](../Mathematics/01-Algebra/README.md) — Mathematics, Tahun 1 · `main.py` sudah dijalankan
 
 **Paper:** 4
 
-[Baca update lengkap](./2026-12-02.md)
+[Baca update lengkap](./2026-12-03.md)
