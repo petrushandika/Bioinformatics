@@ -113,7 +113,7 @@ Terinspirasi oleh [OSSU Bioinformatics](https://github.com/ossu/bioinformatics),
 | ✅ | 💻 Python | Error Handling & Exception | [Python/01-Basics/14-Exception](./Python/01-Basics/14-Exception/) |
 | ✅ | 💻 Python | List Comprehension & Lambda | [Python/01-Basics/15-Comprehension](./Python/01-Basics/15-Comprehension/) |
 | ✅ | 📊 Matematika & Statistik | Aljabar Dasar untuk Bioinformatika | [Mathematics/01-Algebra](./Mathematics/01-Algebra/) |
-| 🔜 | 📊 Matematika & Statistik | Statistika Deskriptif | `Mathematics/02-Statistics/` |
+| ✅ | 📊 Matematika & Statistik | Statistika Deskriptif | [Mathematics/02-Statistics](./Mathematics/02-Statistics/) |
 | 🔜 | 📊 Matematika & Statistik | Probabilitas & Distribusi | `Mathematics/03-Probability/` |
 
 ### Tahun 2 — Konsep Inti
@@ -173,20 +173,20 @@ Grafik berikut menghitung **ketersediaan materi dalam manifest kurikulum**, buka
 <!-- PROGRESS:START -->
 ```mermaid
 flowchart TD
-    Total["Total: 52"] --> Selesai["Tersedia: 19"]
-    Total --> Pending["Direncanakan: 33"]
+    Total["Total: 52"] --> Selesai["Tersedia: 20"]
+    Total --> Pending["Direncanakan: 32"]
 ```
 
 | Kategori | Tersedia | Total | Progress |
 |----------|---------|-------|----------|
 | 🧬 Biologi | 10 | 11 | 91% |
 | 💻 Python | 8 | 8 | 100% |
-| 📊 Matematika & Statistik | 1 | 7 | 14% |
+| 📊 Matematika & Statistik | 2 | 7 | 29% |
 | 🔬 Bioinformatika | 0 | 17 | 0% |
 | 🤖 Machine Learning | 0 | 5 | 0% |
 | 🖥️ Komputasi | 0 | 3 | 0% |
 | 🎓 Capstone | 0 | 1 | 0% |
-| **Total** | **19** | **52** | **37%** |
+| **Total** | **20** | **52** | **38%** |
 <!-- PROGRESS:END -->
 
 <a id="bagian-6"></a>
