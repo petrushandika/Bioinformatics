@@ -1,16 +1,16 @@
-# Berita Terbaru — 2026-12-04
+# Berita Terbaru — 2026-12-05
 
 [Beranda](../README.md) · [Update terbaru](../Daily/LATEST.md)
 
 ## Paper
 
-- [Single-cell RNA-seq Combined with Spatial Transcriptomics Reveals Intrinsic Drug Resistance Mechanisms Associated with SENP6-Regulated AR SUMOylation in Prostate Cancer.](https://pubmed.ncbi.nlm.nih.gov/43121970/)
-  - Wang X, Lu C, Ye H et al. · *International journal of biological sciences, 2027*
-- [Metabolic Geography of Tumor Immunity: How Spatial Metabolic Territories Shape Immune-Cell Fate and Therapeutic Resistance.](https://pubmed.ncbi.nlm.nih.gov/43121955/)
-  - Yu X, Li W, Wu Q et al. · *International journal of biological sciences, 2027*
-- [Molecular mechanisms of acetyltransferase/histone deacetylase involvement in high mobility group box 1 nucleoplasmic translocation in sepsis: A bioinformatics and experimental approach.](https://pubmed.ncbi.nlm.nih.gov/43116049/)
-  - Chen W, Zhao H, Cao Y et al. · *Experimental and therapeutic medicine, 2027*
-- [Interactive design and validation of antibody panels using single-cell RNA-seq atlases.](https://pubmed.ncbi.nlm.nih.gov/43126137/)
-  - Watson M, Latour S, Abazari G et al. · *Cell reports methods, 2026*
+- [Integrated bioinformatics analysis identifies adipose tissue- and senescence-related genes associated with persistent atrial fibrillation.](https://pubmed.ncbi.nlm.nih.gov/43131349/)
+  - Li F, Liu L, Zhang A et al. · *PloS one, 2026*
+- [Mechanistic impact of ETV6 mutations on larotrectinib affinity through molecular dynamics simulation and MM/PBSA analysis.](https://pubmed.ncbi.nlm.nih.gov/43131185/)
+  - Sayyid AH, Yasir M, Chun W et al. · *PloS one, 2026*
+- [Malassezia polyketide synthase coordinates fungal surface structure, fatty acid metabolism, and host-microbe interactions.](https://pubmed.ncbi.nlm.nih.gov/43130988/)
+  - Lee SM, Leong C, Plado LA et al. · *The ISME journal, 2026*
+- [Mite Genome Miniaturization: Assembly of the biological control agent Floracarus perrepae reveals dynamic genome evolution in eriophyoid mites.](https://pubmed.ncbi.nlm.nih.gov/43130400/)
+  - Pelosi JA, Curry TR, Smith MC et al. · *Genome biology and evolution, 2026*
 
-[Rangkuman lengkap →](./Archive/2026-12-04.md)
+[Rangkuman lengkap →](./Archive/2026-12-05.md)
