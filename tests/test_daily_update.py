@@ -42,7 +42,7 @@ class ProgressTests(unittest.TestCase):
 
 def materi(extra=""):
     sections = "\n".join(f"## {name}\nPenjelasan.\n" for name in daily.REQUIRED_SECTIONS)
-    return "# Materi\n" + sections + "\n1. A\n2. B\n3. C\n4. D\n5. E\n" + ("Penjelasan ilmiah. " * 250) + "\n" + extra
+    return "# Materi\n" + sections + "\n1. A\n2. B\n3. C\n4. D\n5. E\n" + (("Penjelasan ilmiah. " * 25 + "\n\n") * 10) + "\n" + extra
 
 
 MERMAID = '```mermaid\nflowchart LR\n    A[DNA] --> B[RNA]\n```\n'
@@ -168,7 +168,7 @@ class OutputTests(unittest.TestCase):
                         self.assertIn(f"]({home})", text)
                         self.assertIn(f"]({counterpart})", text)
                         if "LATEST" not in relative:
-                            self.assertIn("## Rangkuman\n\n### 1. Temuan", text)
+                            self.assertIn("## Rangkuman\n\n<a id=\"paper-1\"></a>\n\n### 1. Temuan", text)
                             self.assertIn("\n## Istilah Kunci\n", text)
                             self.assertIn("\n## Koneksi ke Kurikulum\n", text)
                     self.assertIn("- [Paper title](https://example.org/paper)\n  - Author · *Journal, 2026*",

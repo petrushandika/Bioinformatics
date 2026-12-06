@@ -4,6 +4,8 @@
 
 [Beranda](../../README.md) · [← Indeks materi](../../README.md) · [Struktur Sel →](../02-Cell-Structure/README.md)
 
+> **Inti bab:** Perkembangan bioinformatika menghubungkan penemuan biologis, basis data, dan metode komputasi—bukan satu penemuan tunggal.
+
 <details>
 <summary>Daftar isi</summary>
 

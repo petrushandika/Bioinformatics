@@ -1,5 +1,36 @@
 # File I/O dalam Python
 
+[Halaman utama](../../../README.md) · [Indeks Python](../../README.md) · [← Function](../08-Function/README.md) · [List-Tuple →](../10-List-Tuple/README.md)
+
+Berkas menghubungkan program dengan data yang disimpan. Pelajari cara memilih jalur, membaca record, dan menutup sumber daya sebelum mencoba contoh CSV serta FASTA sederhana.
+
+**Bekal awal:** Fungsi, string, dan percabangan; loop akan dibahas lebih rinci pada bab 12.
+
+**Target praktik:** Baca data secara bertahap tanpa menimpa sumber dan laporkan kegagalan secara jelas.
+
+<details>
+<summary>Daftar isi — konsep, contoh, dan latihan</summary>
+
+- [Tujuan Pembelajaran](#materi-tujuan-pembelajaran)
+- [Konsep Utama](#materi-konsep-utama)
+  - [1. Pengertian File I/O](#materi-1-pengertian-file-io)
+  - [2. Jalur Berkas dan Direktori Kerja](#materi-2-jalur-berkas-dan-direktori-kerja)
+  - [3. Membuka dan Menutup Berkas dengan Aman](#materi-3-membuka-dan-menutup-berkas-dengan-aman)
+  - [4. Berkas Teks, Biner, dan Encoding](#materi-4-berkas-teks-biner-dan-encoding)
+  - [5. Strategi Membaca dan Menulis](#materi-5-strategi-membaca-dan-menulis)
+  - [6. Data Terstruktur dan Penanganan Kesalahan](#materi-6-data-terstruktur-dan-penanganan-kesalahan)
+- [Tabel dan Diagram](#materi-tabel-dan-diagram)
+- [Contoh Konkret](#materi-contoh-konkret)
+- [Hubungan dengan Bioinformatika](#materi-hubungan-dengan-bioinformatika)
+- [Ringkasan](#materi-ringkasan)
+- [Pertanyaan Latihan](#materi-pertanyaan-latihan)
+- [Bacaan Lanjutan](#materi-bacaan-lanjutan)
+- [Contoh Kode](#materi-contoh-kode)
+
+</details>
+
+<a id="materi-tujuan-pembelajaran"></a>
+
 ## Tujuan Pembelajaran
 
 Setelah mempelajari materi ini, mahasiswa diharapkan mampu:
@@ -10,7 +41,11 @@ Setelah mempelajari materi ini, mahasiswa diharapkan mampu:
 4. Mengolah data sederhana dalam format CSV, TSV, dan FASTA dengan memperhatikan struktur datanya.
 5. Menangani kesalahan berkas serta menerapkan kebiasaan kerja yang aman dan dapat direproduksi.
 
+<a id="materi-konsep-utama"></a>
+
 ## Konsep Utama
+
+<a id="materi-1-pengertian-file-io"></a>
 
 ### 1. Pengertian File I/O
 
@@ -25,6 +60,8 @@ Secara konseptual, ada tiga unsur penting:
 - **Objek berkas**: objek Python yang menyediakan metode untuk membaca atau menulis data.
 
 Objek berkas memiliki posisi pembacaan atau penulisan. Setelah sebagian isi dibaca, pembacaan berikutnya biasanya berlanjut dari posisi terakhir, bukan kembali ke awal.
+
+<a id="materi-2-jalur-berkas-dan-direktori-kerja"></a>
 
 ### 2. Jalur Berkas dan Direktori Kerja
 
@@ -54,6 +91,8 @@ jalur_hasil = folder_hasil / "ringkasan.txt"
 
 `parents=True` mengizinkan pembuatan direktori induk yang belum ada. `exist_ok=True` mencegah kesalahan apabila direktori tujuan sudah tersedia.
 
+<a id="materi-3-membuka-dan-menutup-berkas-dengan-aman"></a>
+
 ### 3. Membuka dan Menutup Berkas dengan Aman
 
 Fungsi `open()` membuka berkas dan mengembalikan objek berkas. Bentuk yang disarankan adalah menggunakan `with`:
@@ -65,9 +104,12 @@ with open("catatan.txt", "w", encoding="utf-8") as berkas:
 
 Ketika blok `with` berakhir, berkas ditutup secara otomatis, termasuk ketika terjadi pengecualian di dalam blok. Penutupan juga membantu memastikan data yang masih berada dalam penyangga (*buffer*) diteruskan ke sistem operasi. Namun, ini bukan jaminan mutlak terhadap kehilangan data akibat kegagalan perangkat atau listrik.
 
-Mode akses menentukan operasi yang diizinkan. Perhatikan bahwa mode `"w"` akan mengosongkan berkas yang sudah ada ketika berkas dibuka. Jika tujuannya membuat berkas baru tanpa menimpa berkas lama, gunakan `"x"`.
+> [!WARNING]
+> Mode akses menentukan operasi yang diizinkan. Perhatikan bahwa mode `"w"` akan mengosongkan berkas yang sudah ada ketika berkas dibuka. Jika tujuannya membuat berkas baru tanpa menimpa berkas lama, gunakan `"x"`.
 
 Mengandalkan penutupan otomatis saat program berhenti bukan kebiasaan yang baik. Gunakan `with` agar masa penggunaan sumber daya jelas.
+
+<a id="materi-4-berkas-teks-biner-dan-encoding"></a>
 
 ### 4. Berkas Teks, Biner, dan Encoding
 
@@ -93,6 +135,8 @@ with open("arsip.bin", "rb") as berkas:
 ```
 
 Parameter `encoding` tidak digunakan dalam mode biner. Pemilihan mode harus mengikuti representasi datanya; mengganti ekstensi tidak mengubah teks menjadi format biner tertentu.
+
+<a id="materi-5-strategi-membaca-dan-menulis"></a>
 
 ### 5. Strategi Membaca dan Menulis
 
@@ -127,6 +171,8 @@ with open("hasil.txt", "w", encoding="utf-8") as berkas:
 
 `write()` tidak menambahkan baris baru secara otomatis. Metode `writelines()` juga tidak menyisipkan pemisah; setiap elemen perlu mengandung `\n` jika ingin ditulis pada baris berbeda.
 
+<a id="materi-6-data-terstruktur-dan-penanganan-kesalahan"></a>
+
 ### 6. Data Terstruktur dan Penanganan Kesalahan
 
 CSV dan TSV menyimpan data berbentuk baris dan kolom. CSV umumnya menggunakan koma, sedangkan TSV menggunakan tab. Semua nilai hasil pembacaan CSV pada umumnya berupa string, sehingga data numerik perlu dikonversi.
@@ -151,6 +197,8 @@ except FileNotFoundError:
 ```
 
 Hindari menangkap semua kesalahan lalu mengabaikannya. Program yang terus berjalan dengan data tidak lengkap dapat menghasilkan kesimpulan biologis yang salah.
+
+<a id="materi-tabel-dan-diagram"></a>
 
 ## Tabel dan Diagram
 
@@ -188,6 +236,8 @@ flowchart TD
 ```
 
 Satu **record** berarti satu unit data logis, misalnya satu baris tabel atau satu entri FASTA. Record FASTA dapat terdiri atas beberapa baris fisik.
+
+<a id="materi-contoh-konkret"></a>
 
 ## Contoh Konkret
 
@@ -314,6 +364,8 @@ Fungsi ini memakai `yield`, yaitu menghasilkan pasangan nilai secara bertahap sa
 
 Ini adalah pembaca latihan dengan asumsi sekuens tidak mengandung spasi internal. Kode belum memvalidasi alfabet, duplikasi identifier, atau record tanpa sekuens. Untuk pekerjaan nyata, gunakan parser teruji dan validasi sesuai jenis data.
 
+<a id="materi-hubungan-dengan-bioinformatika"></a>
+
 ## Hubungan dengan Bioinformatika
 
 File I/O menghubungkan konsep biologi dengan analisis komputasional:
@@ -337,6 +389,8 @@ Untuk mendukung reproduktibilitas:
 
 Berkas terkompresi juga memerlukan pembaca yang sesuai. Misalnya, FASTA berakhiran `.gz` dapat dibuka sebagai teks menggunakan `gzip.open(jalur, "rt", encoding="utf-8")`.
 
+<a id="materi-ringkasan"></a>
+
 ## Ringkasan
 
 - File I/O memungkinkan program membaca data tersimpan dan menyimpan hasil pengolahan.
@@ -346,6 +400,8 @@ Berkas terkompresi juga memerlukan pembaca yang sesuai. Misalnya, FASTA berakhir
 - Iterasi baris membantu mengolah berkas besar tanpa memuat semuanya ke memori.
 - Gunakan parser sesuai format, lakukan validasi, dan dokumentasikan asal data.
 
+<a id="materi-pertanyaan-latihan"></a>
+
 ## Pertanyaan Latihan
 
 1. Jelaskan perbedaan mode `"r"`, `"w"`, `"a"`, dan `"x"`. Mode mana yang tepat untuk membuat hasil baru tanpa menimpa berkas lama?
@@ -353,6 +409,8 @@ Berkas terkompresi juga memerlukan pembaca yang sesuai. Misalnya, FASTA berakhir
 3. Buat fungsi yang membaca berkas teks dan menghitung jumlah baris tidak kosong tanpa menggunakan `read()` atau `readlines()`.
 4. Ubah contoh CSV agar membaca TSV. Tambahkan penanganan untuk kasus kolom `panjang_aa` berisi teks `"tidak_diketahui"`, lalu jelaskan kebijakan penanganannya.
 5. Tambahkan validasi pada pembaca FASTA agar menolak record tanpa sekuens. Mengapa satu baris fisik tidak selalu sama dengan satu record biologis?
+
+<a id="materi-bacaan-lanjutan"></a>
 
 ## Bacaan Lanjutan
 
@@ -363,6 +421,8 @@ Berkas terkompresi juga memerlukan pembaca yang sesuai. Misalnya, FASTA berakhir
 - **NCBI dan UniProt:** contoh penggunaan FASTA dan informasi yang menyertai data sekuens.
 
 ---
+
+<a id="materi-contoh-kode"></a>
 
 ## Contoh Kode
 

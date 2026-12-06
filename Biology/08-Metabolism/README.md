@@ -4,12 +4,21 @@
 
 [Beranda](../../README.md) · [← Enzim](../07-Enzyme/README.md) · [Evolusi →](../09-Evolution/README.md)
 
+> **Inti bab:** Telusuri karbon, elektron, dan ATP secara terpisah untuk memahami hubungan respirasi dan fermentasi.
+
 <details>
 <summary>Daftar isi</summary>
 
 - [Gambaran dan Cara Belajar](#bagian-1)
 - [Tujuan Pembelajaran](#bagian-2)
 - [Konsep Utama](#bagian-3)
+  - [1. Metabolisme: menghubungkan materi, energi, dan kerja sel](#konsep-1)
+  - [2. Reaksi redoks dan pembawa elektron](#konsep-2)
+  - [3. Glikolisis: dari glukosa menjadi piruvat](#konsep-3)
+  - [4. Nasib piruvat: oksidasi atau fermentasi](#konsep-4)
+  - [5. Siklus asam sitrat: pusat oksidasi dan penyedia bahan biosintesis](#konsep-5)
+  - [6. Rantai transpor elektron dan kemiosmosis](#konsep-6)
+  - [7. Hasil ATP dan perbedaan jenis respirasi](#konsep-7)
 - [Ringkasan Konsep](#bagian-4)
 - [Contoh Konkret](#bagian-5)
 - [Hubungan dengan Bioinformatika](#bagian-6)
@@ -41,6 +50,8 @@ Setelah mempelajari materi ini, mahasiswa diharapkan mampu:
 
 ## Konsep Utama
 
+<a id="konsep-1"></a>
+
 ### 1. Metabolisme: menghubungkan materi, energi, dan kerja sel
 
 **Metabolisme** adalah keseluruhan reaksi kimia dalam sel. Reaksi tersebut membentuk jaringan yang saling terhubung, bukan sekadar daftar jalur terpisah.
@@ -55,6 +66,8 @@ Sel tidak langsung mengubah seluruh energi glukosa menjadi ATP dalam satu reaksi
 ATP menghubungkan reaksi penghasil energi dengan proses yang memerlukan energi, misalnya transport aktif dan biosintesis. Hidrolisis ATP memiliki perubahan energi bebas yang menguntungkan dalam kondisi seluler. Namun, ungkapan “energi dilepaskan karena ikatan ATP diputus” kurang tepat: pemutusan ikatan memerlukan energi, sedangkan keuntungan energi bersih berasal dari keseluruhan perubahan reaktan menjadi produk yang lebih stabil.
 
 Seperti telah dipelajari pada topik enzim, enzim mempercepat reaksi dengan menurunkan energi aktivasi, tetapi **tidak mengubah perubahan energi bebas atau posisi kesetimbangan reaksi**.
+
+<a id="konsep-2"></a>
 
 ### 2. Reaksi redoks dan pembawa elektron
 
@@ -76,6 +89,8 @@ Pada respirasi aerob, aliran elektron akhirnya menuju oksigen. Secara keseluruha
 **C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O**
 
 Persamaan ini merangkum banyak reaksi dan tidak memperlihatkan seluruh zat antara maupun tahapan pembentukan ATP.
+
+<a id="konsep-3"></a>
 
 ### 3. Glikolisis: dari glukosa menjadi piruvat
 
@@ -104,6 +119,8 @@ PFK-1 merupakan titik kendali utama. Pada banyak jaringan mamalia, ATP tinggi me
 
 Glikolisis tidak menghasilkan CO₂. Keenam atom karbon glukosa masih terdapat dalam dua piruvat.
 
+<a id="konsep-4"></a>
+
 ### 4. Nasib piruvat: oksidasi atau fermentasi
 
 Nasib piruvat bergantung pada organisme, jenis sel, ketersediaan oksigen, serta kapasitas metabolisme.
@@ -124,6 +141,8 @@ Jika oksidasi NADH melalui rantai transpor elektron tidak memadai, sel tertentu 
 Fungsi utama fermentasi adalah **menyediakan kembali NAD⁺ agar glikolisis berlanjut**, bukan menghasilkan banyak ATP tambahan. Pada kedua contoh tersebut, hasil ATP bersih dari pemecahan glukosa tetap dua ATP, berasal dari glikolisis.
 
 Fermentasi juga tidak selalu berarti lingkungan sama sekali tanpa oksigen; pada beberapa sel, fermentasi berlangsung meskipun oksigen tersedia.
+
+<a id="konsep-5"></a>
 
 ### 5. Siklus asam sitrat: pusat oksidasi dan penyedia bahan biosintesis
 
@@ -146,6 +165,8 @@ Dua CO₂ yang dilepaskan pada putaran pertama tidak harus berasal dari dua karb
 
 Siklus ini bersifat **amfibolik**: berperan dalam katabolisme sekaligus menyediakan bahan untuk anabolisme. Jika zat antara diambil untuk biosintesis, reaksi **anaplerotik**, seperti pembentukan oksaloasetat dari piruvat, membantu mengisi kembali persediaannya.
 
+<a id="konsep-6"></a>
+
 ### 6. Rantai transpor elektron dan kemiosmosis
 
 Pada eukariota, **rantai transpor elektron** berada pada membran dalam mitokondria. Komponen utamanya mencakup kompleks I–IV, ubikuinon, dan sitokrom c.
@@ -164,6 +185,8 @@ Akibatnya terbentuk **gaya gerak proton**, yang mencakup perbedaan konsentrasi p
 Model penghubungan gradien proton dengan sintesis ATP ini disebut **kemiosmosis**. Keseluruhan pembentukan ATP yang bergantung pada oksidasi pembawa elektron disebut **fosforilasi oksidatif**.
 
 Oksigen tidak digunakan langsung dalam glikolisis atau siklus asam sitrat. Namun, tanpa penerima elektron akhir yang sesuai, regenerasi NAD⁺ dan pembawa teroksidasi lain terganggu sehingga jalur oksidatif ikut terhambat.
+
+<a id="konsep-7"></a>
 
 ### 7. Hasil ATP dan perbedaan jenis respirasi
 

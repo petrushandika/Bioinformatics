@@ -1,5 +1,37 @@
 # Error Handling & Exception
 
+[Halaman utama](../../../README.md) · [Indeks Python](../../README.md) · [← OOP](../13-OOP/README.md) · [Comprehension →](../15-Comprehension/README.md)
+
+Analisis yang andal tidak menyamakan kegagalan dengan hasil kosong. Pelajari cara membaca exception, memvalidasi masukan, dan menentukan apakah program harus melanjutkan atau menghentikan proses.
+
+**Bekal awal:** Fungsi, percabangan, File I/O, dan dasar class untuk exception khusus.
+
+**Target praktik:** Tangkap kegagalan yang spesifik tanpa menyembunyikan penyebabnya.
+
+<details>
+<summary>Daftar isi — konsep, contoh, dan latihan</summary>
+
+- [Tujuan Pembelajaran](#materi-tujuan-pembelajaran)
+- [Konsep Utama](#materi-konsep-utama)
+  - [1. Kesalahan Program dan Exception](#materi-1-kesalahan-program-dan-exception)
+  - [2. Objek Exception, Hierarki, dan Traceback](#materi-2-objek-exception-hierarki-dan-traceback)
+  - [3. Struktur `try`, `except`, `else`, dan `finally`](#materi-3-struktur-try-except-else-dan-finally)
+  - [4. Menangkap Exception secara Spesifik](#materi-4-menangkap-exception-secara-spesifik)
+  - [5. Membuat Exception dengan `raise`](#materi-5-membuat-exception-dengan-raise)
+  - [6. Propagasi, Exception Khusus, dan Chaining](#materi-6-propagasi-exception-khusus-dan-chaining)
+  - [7. Pengelolaan Sumber Daya dan Kebijakan Penanganan](#materi-7-pengelolaan-sumber-daya-dan-kebijakan-penanganan)
+- [Tabel dan Diagram](#materi-tabel-dan-diagram)
+- [Contoh Konkret](#materi-contoh-konkret)
+- [Hubungan dengan Bioinformatika](#materi-hubungan-dengan-bioinformatika)
+- [Ringkasan](#materi-ringkasan)
+- [Pertanyaan Latihan](#materi-pertanyaan-latihan)
+- [Bacaan Lanjutan](#materi-bacaan-lanjutan)
+- [Contoh Kode](#materi-contoh-kode)
+
+</details>
+
+<a id="materi-tujuan-pembelajaran"></a>
+
 ## Tujuan Pembelajaran
 
 Setelah mempelajari materi ini, mahasiswa diharapkan mampu:
@@ -10,7 +42,11 @@ Setelah mempelajari materi ini, mahasiswa diharapkan mampu:
 4. Menangani kegagalan pembacaan berkas serta validasi data tanpa menyembunyikan masalah.
 5. Merancang penanganan kesalahan sederhana yang menjaga ketertelusuran analisis bioinformatika.
 
+<a id="materi-konsep-utama"></a>
+
 ## Konsep Utama
+
+<a id="materi-1-kesalahan-program-dan-exception"></a>
 
 ### 1. Kesalahan Program dan Exception
 
@@ -35,6 +71,8 @@ Exception tidak mendeteksi semua kesalahan ilmiah. Hasil yang berhasil dihitung 
 
 Meskipun `SyntaxError` termasuk kelas exception, kesalahan sintaks pada berkas yang sedang diparsing tidak dapat ditangani oleh `try` di berkas itu sendiri: program belum dapat mulai dijalankan. Kasus berbeda terjadi ketika program yang sudah berjalan memanggil `compile()` atau `exec()` terhadap teks kode.
 
+<a id="materi-2-objek-exception-hierarki-dan-traceback"></a>
+
 ### 2. Objek Exception, Hierarki, dan Traceback
 
 Exception merupakan objek dari kelas tertentu. Contohnya, konversi `int("abc")` menghasilkan objek `ValueError`.
@@ -51,6 +89,8 @@ Sebagian hierarki yang relevan adalah:
 Ketika exception tidak ditangani, Python menampilkan **traceback**. Traceback memperlihatkan urutan pemanggilan fungsi yang mengarah pada kegagalan, lokasi kode, jenis exception, dan pesannya. Mulailah membaca jenis serta pesan exception di bagian bawah, lalu telusuri baris pemanggilan di atasnya.
 
 Traceback adalah informasi diagnosis, bukan sekadar tanda bahwa program “rusak”.
+
+<a id="materi-3-struktur-try-except-else-dan-finally"></a>
 
 ### 3. Struktur `try`, `except`, `else`, dan `finally`
 
@@ -79,6 +119,8 @@ Jika exception muncul di tengah `try`, sisa pernyataan dalam blok itu dilewati. 
 Exception yang muncul di dalam `else` atau `finally` tidak ditangkap oleh `except` milik struktur `try` yang sama.
 
 `finally` berguna untuk pembersihan sumber daya. Namun, hindari `return` di dalamnya karena dapat menimpa nilai kembalian atau menekan exception yang sedang diteruskan. Selain itu, `finally` bukan jaminan terhadap penghentian paksa proses atau kegagalan sistem.
+
+<a id="materi-4-menangkap-exception-secara-spesifik"></a>
 
 ### 4. Menangkap Exception secara Spesifik
 
@@ -120,6 +162,8 @@ except:
 
 `except Exception` dapat digunakan pada batas aplikasi untuk mencatat kegagalan tak terduga, tetapi bukan sebagai pengganti pemahaman terhadap penyebab masalah.
 
+<a id="materi-5-membuat-exception-dengan-raise"></a>
+
 ### 5. Membuat Exception dengan `raise`
 
 Gunakan `raise` ketika masukan melanggar persyaratan fungsi.
@@ -144,7 +188,10 @@ Pemeriksaan tersebut merupakan **kontrak fungsi**: tipe dan nilai yang diterima 
 
 DNA biologis atau data sekuensing dapat memuat simbol ambigu seperti `N`. Penolakan `N` pada contoh ini adalah kebijakan fungsi, bukan pernyataan bahwa seluruh sekuens yang mengandung `N` tidak sah.
 
-Jangan mengganti kegagalan dengan angka yang tampak valid, misalnya mengembalikan `0.0` untuk sekuens kosong. Nilai tersebut dapat disalahartikan sebagai sekuens dengan kandungan GC nol.
+> [!WARNING]
+> Jangan mengganti kegagalan dengan angka yang tampak valid, misalnya mengembalikan `0.0` untuk sekuens kosong. Nilai tersebut dapat disalahartikan sebagai sekuens dengan kandungan GC nol.
+
+<a id="materi-6-propagasi-exception-khusus-dan-chaining"></a>
 
 ### 6. Propagasi, Exception Khusus, dan Chaining
 
@@ -175,6 +222,8 @@ Pewarisan dari `ValueError` menyatakan bahwa masalah tersebut berkaitan dengan n
 
 Di dalam `except`, `raise` tanpa argumen meneruskan kembali exception yang sedang ditangani. Ini berguna setelah kegagalan dicatat.
 
+<a id="materi-7-pengelolaan-sumber-daya-dan-kebijakan-penanganan"></a>
+
 ### 7. Pengelolaan Sumber Daya dan Kebijakan Penanganan
 
 Untuk berkas, gunakan `with open(...)` agar berkas ditutup ketika blok selesai, termasuk ketika terjadi exception. Pola ini lebih sederhana daripada menutupnya secara manual melalui `finally`.
@@ -187,6 +236,8 @@ Tentukan kebijakan berdasarkan dampak kegagalan:
 - **Catat kegagalan** dengan konteks yang cukup untuk pemeriksaan ulang.
 
 Kesalahan data yang sama tidak akan menjadi benar hanya karena dicoba berulang kali. Sebaliknya, gangguan jaringan sesaat mungkin dapat dipulihkan melalui percobaan ulang.
+
+<a id="materi-tabel-dan-diagram"></a>
 
 ## Tabel dan Diagram
 
@@ -218,6 +269,8 @@ flowchart TD
     I -->|Tidak| J[Lanjutkan program]
     I -->|Ya| K[Teruskan ke pemanggil]
 ```
+
+<a id="materi-contoh-konkret"></a>
 
 ## Contoh Konkret
 
@@ -314,6 +367,8 @@ Beberapa keputusan penting pada kode:
 
 Pada aplikasi baris perintah, kegagalan juga sebaiknya menghasilkan status keluar bukan nol, misalnya melalui `sys.exit(1)`, agar sistem otomasi mengetahui bahwa proses gagal.
 
+<a id="materi-hubungan-dengan-bioinformatika"></a>
+
 ## Hubungan dengan Bioinformatika
 
 Penanganan exception berperan langsung dalam menjaga integritas analisis.
@@ -328,6 +383,8 @@ Penanganan exception berperan langsung dalam menjaga integritas analisis.
 
 Pengujian perlu mencakup jalur gagal, bukan hanya masukan normal: berkas hilang, berkas kosong, kolom kurang, ID duplikat, simbol sekuens yang tidak didukung, dan nilai negatif.
 
+<a id="materi-ringkasan"></a>
+
 ## Ringkasan
 
 - Exception menandai kegagalan eksekusi, tetapi tidak menjamin pendeteksian kesalahan logika atau ilmiah.
@@ -337,6 +394,8 @@ Pengujian perlu mencakup jalur gagal, bukan hanya masukan normal: berkas hilang,
 - Pilih penangan yang spesifik, pertahankan konteks kesalahan, dan hindari kegagalan yang disembunyikan.
 - Dalam bioinformatika, kebijakan menghentikan, melewati, atau mengulangi proses harus jelas dan dapat ditelusuri.
 
+<a id="materi-pertanyaan-latihan"></a>
+
 ## Pertanyaan Latihan
 
 1. Jelaskan perbedaan kesalahan sintaks, exception saat eksekusi, dan kesalahan logika. Berikan masing-masing satu contoh dalam pengolahan sekuens.
@@ -344,6 +403,8 @@ Pengujian perlu mencakup jalur gagal, bukan hanya masukan normal: berkas hilang,
 3. Buat fungsi yang menerima string panjang sekuens, mengubahnya menjadi bilangan bulat, dan menolak nilai nol atau negatif menggunakan `raise`.
 4. Modifikasi pembaca tabel agar rekaman tidak valid boleh dilewati. Kembalikan data valid beserta daftar masalah yang memuat nomor baris dan alasan kegagalan.
 5. Sebuah pipeline mengganti semua kegagalan pembacaan cacahan dengan nol. Jelaskan risiko ilmiahnya dan usulkan kebijakan penanganan yang lebih tepat.
+
+<a id="materi-bacaan-lanjutan"></a>
 
 ## Bacaan Lanjutan
 
@@ -354,6 +415,8 @@ Pengujian perlu mencakup jalur gagal, bukan hanya masukan normal: berkas hilang,
 - **Dokumentasi NCBI tentang format FASTA**: struktur rekaman sekuens dan konvensi format masukan.
 
 ---
+
+<a id="materi-contoh-kode"></a>
 
 ## Contoh Kode
 
@@ -414,7 +477,16 @@ Tidak ada berkas yang dibuka; exception dibangkitkan secara manual.
   Tindakan: periksa lokasi sumber; jangan anggap data kosong.
   PermissionError: Sumber data contoh tidak dapat diakses (simulasi).
   Tindakan: periksa izin akses; jangan sembunyikan kegagalan.
-FileNotFoundError dan PermissionError adalah t
+FileNotFoundError dan PermissionError adalah turunan OSError.
+
+=== 5. Prinsip diagnosis ===
+Tangani jenis exception yang dipahami; hindari except: pass.
+Exception turunan harus ditangani sebelum kelas induknya.
+Exception bukan induk KeyboardInterrupt maupun SystemExit.
+Exception yang tidak ditangani menampilkan traceback.
+Baca jenis/pesan di bawah, lalu telusuri rantai pemanggilan di atas.
+Catat identitas sampel, data asli, jenis error, dan penyebabnya.
+Analisis selesai; semua kegagalan contoh telah dilaporkan.
 ```
 
 </details>

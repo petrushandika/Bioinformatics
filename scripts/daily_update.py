@@ -213,6 +213,13 @@ def materi_prompt(topic: dict, recent: list[str]) -> str:
         "Gunakan judul bagian persis seperti di atas tanpa instruksi template. "
         "Persamaan GitHub Markdown: $...$ untuk inline dan $$...$$ pada baris tersendiri untuk blok. "
         "Jangan gunakan delimiter TeX backslash-kurung atau backslash-siku.\n"
+        "Sesudah H1, tulis callout > **Inti materi:** satu kalimat tentang mengapa topik ini penting. "
+        "Gunakan paragraf pendek 2–4 kalimat; pecah penjelasan panjang memakai subjudul yang informatif. "
+        "Sertakan Cara membaca diagram setelah setiap Mermaid: jelaskan arah alur, makna simpul, dan batas penyederhanaannya. "
+        "Tambahkan satu miskonsepsi umum dan koreksinya di Konsep Utama. "
+        "Contoh konkret harus menjelaskan input, langkah, hasil, serta interpretasi biologisnya. "
+        "Jangan menambahkan daftar isi atau tautan relatif buatan; navigasi dibuat generator. "
+        "Hindari emoji berulang, filler, klaim bombastis, dan label seperti 'Panduan Lengkap Terbaik'.\n"
         f"{code_note}Panjang sekitar 1200–2000 kata. Keluarkan Markdown saja tanpa pembuka/penutup percakapan."
     )
 
@@ -251,13 +258,78 @@ def validate_materi(text: str) -> list[str]:
     return problems
 
 
+def prose_lines(text: str):
+    """Yield non-fenced lines; code and Mermaid are not prose paragraphs."""
+    fence = None
+    for line in text.splitlines():
+        if fence:
+            if re.fullmatch(r"[ \t>]*" + re.escape(fence[0]) + "{" + str(len(fence)) + r",}[ \t]*", line):
+                fence = None
+            continue
+        opening = re.match(r"^[ \t>]*(?:[-*+] |\d+[.)] )?(`{3,}|~{3,})", line)
+        if opening:
+            fence = opening.group(1)
+            yield ""
+        else:
+            yield line
+
+
+def validate_readability(text: str) -> list[str]:
+    lines = list(prose_lines(text))
+    problems = []
+    if sum(bool(re.match(r'^#\s+', line)) for line in lines) != 1:
+        problems.append('dokumen harus memiliki tepat satu H1')
+    # Reject walls of text, not data tables, math, code or exercises.
+    paragraph = []
+    for line in lines + ['']:
+        if not line.strip() or re.match(r'^\s*(?:[#>|$<]|[-*+] |\d+[.)] )', line):
+            if len(' '.join(paragraph).split()) > 180:
+                problems.append('paragraf terlalu panjang; pecah menjadi gagasan pendek')
+            paragraph = []
+        else:
+            paragraph.append(line)
+    return problems
+
+
+def prepare_lesson(text: str, topic: dict) -> str:
+    """Deterministic navigation around complete model content, never a slice."""
+    marker = '<!-- LESSON-NAV:START -->'
+    if marker in text:
+        return text
+    folder = Path(topic['folder'])
+    home = '../' * len(folder.parts) + 'README.md'
+    lines = text.splitlines(keepends=True)
+    headings, output, fence = [], [], None
+    for line in lines:
+        if fence:
+            output.append(line)
+            if re.fullmatch(r'[ \t>]*' + re.escape(fence[0]) + '{' + str(len(fence)) + r',}[ \t]*\n?', line):
+                fence = None
+            continue
+        opening = re.match(r'^[ \t>]*(?:[-*+] |\d+[.)] )?(`{3,}|~{3,})', line)
+        if opening:
+            fence = opening.group(1)
+        if not fence and line.startswith('## '):
+            title = line[3:].strip()
+            anchor = 'materi-' + str(len(headings) + 1)
+            headings.append(f'- [{title}](#{anchor})')
+            output.append(f'<a id="{anchor}"></a>\n\n')
+        output.append(line)
+    body = ''.join(output)
+    nav = (marker + f'\n[Beranda]({home}) · [Kurikulum]({home}#bagian-4)\n\n'
+           '<details>\n<summary>Peta materi</summary>\n\n' + '\n'.join(headings)
+           + '\n\n</details>\n<!-- LESSON-NAV:END -->\n\n')
+    first, sep, rest = body.partition('\n')
+    return first + sep + '\n' + nav + rest.lstrip('\n')
+
+
 def generate_materi(topic: dict, recent: list[str]) -> tuple[str, str]:
     prompt = materi_prompt(topic, recent)
     problems: list[str] = []
     for _ in range(2):
         text, model = ai_generate(prompt, SYSTEM_MATERI)
         text = normalize_markdown(text)
-        problems = validate_materi(text)
+        problems = validate_materi(text) + validate_readability(text)
         if not problems:
             return text, model
         print(f"  ! Materi belum valid ({'; '.join(problems)}), ulangi...")
@@ -404,7 +476,11 @@ def summarize_papers(papers: list[dict], recent: list[str]) -> tuple[str, str]:
               "Jika menggunakan chart/diagram, wajib blok mermaid, bukan ASCII atau gambar. Tabel tetap Markdown. "
               f"Tutup dengan `## Istilah Kunci` (5 istilah) dan `## Koneksi ke Kurikulum` (kaitkan dengan: {', '.join(recent) or 'dasar bioinformatika'}).")
     text, model = ai_generate(prompt, "Kamu mentor bioinformatika yang merangkum paper secara jujur dan ringkas.", max_tokens=4000)
-    return normalize_markdown(text, news=True), model
+    text = normalize_markdown(text, news=True)
+    numbers = [int(n) for n in re.findall(r'^### (\d+)[.)] ', text, flags=re.MULTILINE)]
+    if numbers != list(range(1, len(papers) + 1)):
+        raise GenerationError('Rangkuman harus mencakup semua paper sesuai urutan sumber, tepat sekali.')
+    return text, model
 
 
 # ── README ───────────────────────────────────────────────────────────────────
@@ -478,17 +554,29 @@ def write_outputs(date_str: str, topic: dict | None, materi: str, code: tuple[st
             fence = "`" * max(3, 1 + max((len(run) for run in re.findall(r"`+", output)), default=0))
             body += f"\n---\n\n## Contoh Kode\n\nJalankan: `python {topic['folder']}/main.py`\n\n<details><summary>Contoh output</summary>\n\n{fence}text\n{output}\n{fence}\n\n</details>\n"
             (folder / "main.py").write_text(code[0], encoding="utf-8")
-        (folder / "README.md").write_text(body, encoding="utf-8")
+        (folder / "README.md").write_text(prepare_lesson(body, topic), encoding="utf-8")
     items = created if created else ([(topic, code is not None)] if topic else [])
     materi_section = ("## Materi Baru\n\n" + "\n".join(
         f"- [{t['title']}](../{t['folder']}/README.md) — {t['category']}, Tahun {t['year']}"
         + (" · `main.py` sudah dijalankan" if has_code else "") for t, has_code in items) + "\n"
         if items else "## Materi\n\n_Semua topik kurikulum sudah selesai._\n")
     news = normalize_markdown(news, news=True)
+    # Add real source links and stable anchors to each generated paper heading.
+    # Never use model-invented URLs or infer a missing paper's identity.
+    paper_index = 0
+    def paper_heading(match):
+        nonlocal paper_index
+        paper_index += 1
+        link = f"\n\n[Sumber asli]({papers[paper_index - 1]['url']})" if paper_index <= len(papers) else ''
+        return f'<a id="paper-{paper_index}"></a>\n\n' + match.group(0) + link
+    news = re.sub(r'^### \d+[.)] .+$', paper_heading, news, flags=re.MULTILINE)
+    paper_nav = '\n'.join(f'- [Paper {i}: {p["title"]}](#paper-{i})' for i,p in enumerate(papers[:paper_index],1))
+    reading_nav = ('<details>\n<summary>Pilih paper</summary>\n\n' + paper_nav + '\n\n</details>\n\n') if paper_index and papers else ''
+    reading_note = '> **Cara membaca:** mulai dari temuan, periksa metode dan batasannya, lalu buka sumber asli. Ringkasan berbasis abstrak bukan validasi penelitian.\n\n'
     digest = (f"# Update Harian — {date_str}\n\n"
               f"[Beranda](../README.md) · [Berita hari ini](../News/Archive/{date_str}.md)\n\n"
               f"> Dibuat otomatis via 9Router Astronacci · Materi: `{m_model}` · Rangkuman: `{n_model}`\n\n"
-              f"{materi_section}\n---\n\n## Paper Terbaru\n\n{paper_lines(papers)}\n\n## Rangkuman\n\n{news}\n")
+              f"{reading_note}{reading_nav}{materi_section}\n---\n\n## Paper Terbaru\n\n{paper_lines(papers)}\n\n## Rangkuman\n\n{news}\n")
     (DAILY_DIR / f"{date_str}.md").write_text(digest, encoding="utf-8")
     (DAILY_DIR / "LATEST.md").write_text(
         f"# Update Terbaru — {date_str}\n\n"
@@ -497,7 +585,7 @@ def write_outputs(date_str: str, topic: dict | None, materi: str, code: tuple[st
     (NEWS_DIR / "Archive" / f"{date_str}.md").write_text(
         f"# Berita Bioinformatika — {date_str}\n\n"
         f"[Beranda](../../README.md) · [Update harian](../../Daily/{date_str}.md)\n\n"
-        f"## Paper\n\n{paper_lines(papers)}\n\n---\n\n## Rangkuman\n\n{news}\n", encoding="utf-8")
+        f"{reading_note}{reading_nav}## Paper\n\n{paper_lines(papers)}\n\n---\n\n## Rangkuman\n\n{news}\n", encoding="utf-8")
     (NEWS_DIR / "LATEST.md").write_text(
         f"# Berita Terbaru — {date_str}\n\n"
         "[Beranda](../README.md) · [Update terbaru](../Daily/LATEST.md)\n\n"
@@ -576,6 +664,9 @@ def main() -> int:
     save_curriculum(data)
     update_readme(data)
     titles = ", ".join(t["title"] for t, _ in created) or "Berita bioinformatika"
+    # Validate actual generated pages before publishing, not only the prompt or
+    # yesterday's docs. Includes untracked new lessons in the render inventory.
+    subprocess.run(["npm", "run", "docs:check"], cwd=ROOT, check=True)
     commit_and_push(f"[Daily] {date_str}: {titles}", push=not args.no_push)
     print(f"\n✓ Selesai — materi: {titles} | paper: {len(papers)}")
     return 0

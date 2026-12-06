@@ -4,6 +4,8 @@
 
 [Beranda](../../README.md) · [← Biologi Molekuler](../03-Molecular-Biology/README.md) · [Biokimia →](../05-Biochemistry/README.md)
 
+> **Inti bab:** Bedakan genotipe dari fenotipe dan gunakan rasio pewarisan hanya dengan asumsi model yang sesuai.
+
 <details>
 <summary>Daftar isi</summary>
 

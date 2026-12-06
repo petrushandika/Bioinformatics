@@ -2,3 +2,5 @@
 .cursor
 __pycache__/
 *.pyc
+node_modules/
+.docs-report/

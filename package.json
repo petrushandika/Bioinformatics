@@ -1,0 +1,16 @@
+{
+  "name": "bioinformatics-docs-check",
+  "private": true,
+  "scripts": {
+    "docs:check": "node scripts/check_docs.mjs"
+  },
+  "overrides": {"mermaid": {"katex": "$katex"}},
+  "devDependencies": {
+    "github-markdown-css": "5.8.1",
+    "katex": "0.19.1",
+    "markdown-it": "14.3.3",
+    "markdown-it-texmath": "1.0.0",
+    "mermaid": "11.17.2",
+    "playwright": "1.56.1"
+  }
+}

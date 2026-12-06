@@ -4,14 +4,24 @@
 
 [Beranda](../../README.md) · [← Biokimia](../05-Biochemistry/README.md) · [Enzim →](../07-Enzyme/README.md)
 
+> **Inti bab:** Urutan asam amino memberi petunjuk fungsi, tetapi pelipatan, dinamika, dan lingkungan protein juga menentukan.
+
 <details>
 <summary>Daftar isi</summary>
 
 - [Gambaran dan Cara Belajar](#bagian-1)
 - [Tujuan Pembelajaran](#bagian-2)
 - [Konsep Utama](#bagian-3)
+  - [1. Protein sebagai penghubung informasi genetik dan aktivitas sel](#konsep-1)
+  - [2. Asam amino dan ikatan peptida](#konsep-2)
+  - [3. Empat tingkat organisasi struktur protein](#konsep-3)
+  - [4. Gaya penstabil, pelipatan, dan dinamika protein](#konsep-4)
+  - [5. Bagaimana struktur menghasilkan fungsi?](#konsep-5)
+  - [6. Mutasi, modifikasi, dan kehilangan fungsi](#konsep-6)
 - [Ringkasan Konsep](#bagian-4)
 - [Contoh Konkret](#bagian-5)
+  - [Hemoglobin dan penyakit sel sabit](#konsep-7)
+  - [Ribonuklease dan informasi pelipatan](#konsep-8)
 - [Hubungan dengan Bioinformatika](#bagian-6)
 - [Ringkasan](#bagian-7)
 - [Pertanyaan Latihan](#bagian-8)
@@ -41,6 +51,8 @@ Setelah mempelajari materi ini, mahasiswa diharapkan mampu:
 
 ## Konsep Utama
 
+<a id="konsep-1"></a>
+
 ### 1. Protein sebagai penghubung informasi genetik dan aktivitas sel
 
 Dalam dogma sentral, informasi genetik mengalir dari DNA ke RNA, kemudian diterjemahkan menjadi urutan asam amino. Protein merupakan salah satu pelaksana utama aktivitas sel: mempercepat reaksi, mengangkut zat, menerima sinyal, membentuk kerangka sel, dan mengatur ekspresi gen.
@@ -59,6 +71,8 @@ flowchart TD
 ```
 
 Hubungan ini dipengaruhi lingkungan, termasuk pH, suhu, komposisi ion, dan keberadaan molekul pasangan. Karena itu, protein tidak dapat dipahami hanya sebagai “produk akhir gen”, tetapi sebagai molekul dinamis yang bekerja dalam konteks sel.
+
+<a id="konsep-2"></a>
 
 ### 2. Asam amino dan ikatan peptida
 
@@ -79,6 +93,8 @@ Rantai polipeptida memiliki arah: dari **ujung N** menuju **ujung C**. Urutan pr
 
 Ikatan peptida memiliki karakter ikatan rangkap parsial sehingga relatif planar dan rotasinya terbatas. Fleksibilitas tulang punggung terutama berasal dari rotasi pada ikatan di sekitar karbon alfa. Batasan geometris ini membantu menjelaskan mengapa tidak semua bentuk rantai mungkin terbentuk.
 
+<a id="konsep-3"></a>
+
 ### 3. Empat tingkat organisasi struktur protein
 
 **Struktur primer** adalah urutan residu asam amino. Urutan menentukan posisi gugus kimia yang tersedia untuk berinteraksi. Perubahan satu residu dapat berdampak kecil, besar, atau hampir tidak terdeteksi, bergantung pada posisinya dan perannya.
@@ -96,6 +112,8 @@ Heliks alfa dan lembaran beta terutama distabilkan oleh ikatan hidrogen antara g
 **Struktur kuartener** adalah susunan beberapa rantai polipeptida atau subunit menjadi satu kompleks. Subunitnya dapat identik atau berbeda. Protein dengan satu rantai tidak memiliki struktur kuartener.
 
 Istilah **motif** berbeda dari domain. Motif adalah pola urutan atau susunan struktur yang berulang, sedangkan domain merupakan unit yang lebih besar dan relatif mandiri. Sebuah motif saja biasanya belum cukup untuk menyimpulkan fungsi protein.
+
+<a id="konsep-4"></a>
 
 ### 4. Gaya penstabil, pelipatan, dan dinamika protein
 
@@ -115,6 +133,8 @@ Pelipatan dapat digambarkan melalui **lanskap energi**: protein menjelajahi bany
 
 Protein juga bukan benda kaku. Protein terus berfluktuasi, dan perpindahan antarkonformasi sering diperlukan untuk bekerja. Sebagian protein atau bagiannya bersifat **tidak teratur secara intrinsik**: tidak memiliki satu struktur tiga dimensi stabil, tetapi tetap berfungsi, misalnya sebagai penghubung atau pengatur interaksi.
 
+<a id="konsep-5"></a>
+
 ### 5. Bagaimana struktur menghasilkan fungsi?
 
 Fungsi protein bergantung pada susunan gugus kimia dalam ruang dan kemampuannya berinteraksi dengan molekul lain.
@@ -132,6 +152,8 @@ Selain enzim, protein menjalankan berbagai fungsi:
 - **Gerak:** miosin berinteraksi dengan aktin untuk menghasilkan gaya.
 
 Pada **regulasi alosterik**, pengikatan molekul di suatu lokasi memengaruhi fungsi lokasi lain melalui perubahan konformasi atau dinamika. Mekanisme ini memungkinkan aktivitas protein disesuaikan dengan kebutuhan sel.
+
+<a id="konsep-6"></a>
 
 ### 6. Mutasi, modifikasi, dan kehilangan fungsi
 
@@ -167,6 +189,8 @@ Tingkat-tingkat ini merupakan cara menjelaskan organisasi protein, bukan empat t
 
 ## Contoh Konkret
 
+<a id="konsep-7"></a>
+
 ### Hemoglobin dan penyakit sel sabit
 
 Hemoglobin dewasa yang paling umum tersusun dari dua subunit alfa dan dua subunit beta. Setiap subunit mengandung **heme** dengan atom besi yang dapat mengikat oksigen. Interaksi antarsubunit mendukung pengikatan oksigen secara kooperatif: pengikatan pada satu subunit memengaruhi afinitas subunit lain.
@@ -186,6 +210,8 @@ flowchart TD
 ```
 
 Pelajarannya bukan bahwa setiap mutasi menyebabkan penyakit, melainkan bahwa dampak mutasi sangat bergantung pada konteks struktural dan fisiologis.
+
+<a id="konsep-8"></a>
 
 ### Ribonuklease dan informasi pelipatan
 

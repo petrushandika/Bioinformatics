@@ -4,14 +4,26 @@
 
 [Beranda](../../README.md) · [← Genetika](../04-Genetics/README.md) · [Protein →](../06-Protein/README.md)
 
+> **Inti bab:** Struktur biomolekul, kondisi kimia, dan perubahan energi bersama-sama menjelaskan reaksi sel.
+
 <details>
 <summary>Daftar isi</summary>
 
 - [Gambaran dan Cara Belajar](#bagian-1)
 - [Tujuan Pembelajaran](#bagian-2)
 - [Konsep Utama](#bagian-3)
+  - [1. Dasar Kimia Kehidupan: Ikatan dan Gugus Fungsi](#konsep-1)
+  - [2. Air, pH, dan Sistem Penyangga](#konsep-2)
+  - [3. Karbohidrat: Sumber Energi dan Komponen Struktural](#konsep-3)
+  - [4. Lipid: Membran, Cadangan Energi, dan Pensinyalan](#konsep-4)
+  - [5. Protein: Dari Urutan Asam Amino ke Fungsi](#konsep-5)
+  - [6. Enzim dan Pengaturan Laju Reaksi](#konsep-6)
+  - [7. Energi Bebas, ATP, dan Reaksi Redoks](#konsep-7)
+  - [8. Metabolisme sebagai Jaringan Terintegrasi](#konsep-8)
 - [Ringkasan Konsep](#bagian-4)
 - [Contoh Konkret](#bagian-5)
+  - [Pencernaan laktosa dan peran enzim](#konsep-9)
+  - [Perubahan satu asam amino pada hemoglobin](#konsep-10)
 - [Hubungan dengan Bioinformatika](#bagian-6)
 - [Ringkasan](#bagian-7)
 - [Pertanyaan Latihan](#bagian-8)
@@ -45,6 +57,8 @@ Setelah mempelajari topik ini, mahasiswa diharapkan mampu:
 
 ## Konsep Utama
 
+<a id="konsep-1"></a>
+
 ### 1. Dasar Kimia Kehidupan: Ikatan dan Gugus Fungsi
 
 Sebagian besar molekul biologis dibangun dari karbon, hidrogen, oksigen, nitrogen, fosfor, dan sulfur. Karbon sangat penting karena dapat membentuk empat ikatan kovalen dan menghasilkan kerangka molekul berupa rantai, cabang, atau cincin.
@@ -61,6 +75,8 @@ Selain ikatan kovalen, terdapat interaksi nonkovalen yang penting:
 Efek hidrofobik bukan jenis ikatan kovalen baru. Fenomena ini penting dalam pembentukan membran dan pelipatan protein.
 
 Sifat molekul juga ditentukan oleh **gugus fungsi**, seperti hidroksil, karbonil, karboksil, amino, fosfat, dan sulfhidril. Sebagai contoh, gugus karboksil dapat melepaskan proton, sedangkan gugus amino dapat menerima proton. Karena itu, keadaan muatan suatu biomolekul dapat berubah mengikuti pH lingkungannya.
+
+<a id="konsep-2"></a>
 
 ### 2. Air, pH, dan Sistem Penyangga
 
@@ -86,6 +102,8 @@ Di sini, HA adalah asam lemah dan A⁻ adalah basa konjugatnya. Penyangga bekerj
 
 Sel membutuhkan pengaturan pH karena perubahan protonasi dapat mengubah muatan protein, pengikatan substrat, serta aktivitas enzim. Kompartemen sel juga dapat memiliki pH berbeda sesuai fungsinya.
 
+<a id="konsep-3"></a>
+
 ### 3. Karbohidrat: Sumber Energi dan Komponen Struktural
 
 Karbohidrat mencakup monosakarida, oligosakarida, dan polisakarida. **Monosakarida**, seperti glukosa dan fruktosa, merupakan unit gula sederhana. Unit-unit gula dapat dihubungkan oleh **ikatan glikosidik**.
@@ -103,6 +121,8 @@ Walaupun pati dan selulosa sama-sama tersusun dari glukosa, konfigurasi ikatan g
 
 Contoh ini menunjukkan prinsip utama biokimia: **komposisi yang mirip tidak selalu menghasilkan fungsi yang sama; susunan atom juga menentukan sifat molekul.**
 
+<a id="konsep-4"></a>
+
 ### 4. Lipid: Membran, Cadangan Energi, dan Pensinyalan
 
 Lipid merupakan kelompok molekul yang beragam dan umumnya sukar larut dalam air. Tidak seperti protein atau asam nukleat, lipid tidak seluruhnya merupakan polimer dengan unit berulang yang seragam.
@@ -118,6 +138,8 @@ Asam lemak jenuh tidak memiliki ikatan rangkap karbon–karbon. Asam lemak tak j
 Komposisi asam lemak, panjang rantai, suhu, dan kandungan sterol memengaruhi fluiditas membran. Karena lipid membran bersifat amfipatik, molekul-molekul tersebut dapat membentuk lapisan ganda dengan bagian hidrofobik menghadap ke dalam dan bagian hidrofilik menghadap lingkungan berair.
 
 Membran bukan sekadar pembatas: membran menyediakan lingkungan bagi protein transpor, reseptor, dan sistem pembentukan energi.
+
+<a id="konsep-5"></a>
 
 ### 5. Protein: Dari Urutan Asam Amino ke Fungsi
 
@@ -137,6 +159,8 @@ Pelipatan dipengaruhi oleh urutan asam amino dan kondisi lingkungan. Sebagian pr
 **Denaturasi** adalah hilangnya organisasi struktur protein akibat kondisi seperti suhu tinggi atau pH ekstrem. Denaturasi umumnya tidak memutus ikatan peptida, tetapi dapat menghilangkan fungsi protein. Denaturasi juga tidak selalu dapat dibalik.
 
 Hubungannya dengan genetika jelas: perubahan DNA dapat mengubah urutan asam amino, tetapi dampak fungsionalnya bergantung pada lokasi dan sifat perubahan tersebut.
+
+<a id="konsep-6"></a>
 
 ### 6. Enzim dan Pengaturan Laju Reaksi
 
@@ -163,6 +187,8 @@ Nilai $K_m$ tidak selalu sama dengan ukuran afinitas pengikatan substrat; interp
 
 Aktivitas enzim dapat dipengaruhi oleh suhu, pH, konsentrasi substrat, inhibitor, modifikasi kovalen, dan regulator alosterik. Beberapa enzim juga memerlukan **kofaktor**, misalnya ion logam, atau koenzim organik seperti NAD⁺.
 
+<a id="konsep-7"></a>
+
 ### 7. Energi Bebas, ATP, dan Reaksi Redoks
 
 Kelayakan termodinamik reaksi dinyatakan melalui perubahan energi bebas Gibbs:
@@ -183,6 +209,8 @@ Pada reaksi **redoks**, terjadi perpindahan elektron:
 - Reduksi adalah penerimaan elektron.
 
 NAD⁺/NADH dan FAD/FADH₂ merupakan pasangan pembawa elektron penting. Dalam respirasi aerob, aliran elektron menuju oksigen dapat dihubungkan dengan pembentukan gradien proton yang digunakan ATP sintase untuk menghasilkan ATP.
+
+<a id="konsep-8"></a>
 
 ### 8. Metabolisme sebagai Jaringan Terintegrasi
 
@@ -227,6 +255,8 @@ flowchart TD
 
 ## Contoh Konkret
 
+<a id="konsep-9"></a>
+
 ### Pencernaan laktosa dan peran enzim
 
 Laktosa adalah disakarida yang tersusun dari glukosa dan galaktosa. Enzim laktase pada permukaan usus halus mengatalisis hidrolisis laktosa:
@@ -238,6 +268,8 @@ Laktosa + air → glukosa + galaktosa
 Jika aktivitas laktase rendah, sebagian laktosa tidak tercerna dan mencapai kolon. Aktivitas mikroba serta efek osmotiknya dapat berkontribusi pada gejala seperti kembung dan diare.
 
 Contoh ini menghubungkan struktur karbohidrat, spesifisitas enzim, regulasi ekspresi gen, dan fisiologi. Rendahnya aktivitas laktase tidak selalu berarti urutan protein laktase rusak; perubahan tingkat ekspresi juga dapat menjadi penyebab penting.
+
+<a id="konsep-10"></a>
 
 ### Perubahan satu asam amino pada hemoglobin
 

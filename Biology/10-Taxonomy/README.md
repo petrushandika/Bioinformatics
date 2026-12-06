@@ -1,6 +1,10 @@
+<a id="top"></a>
+
 # Taksonomi & Klasifikasi Makhluk Hidup
 
 [Beranda](../../README.md) · [← Evolusi](../09-Evolution/README.md)
+
+> **Inti bab:** Hierarki takson adalah kerangka klasifikasi; pohon filogenetik menggambarkan hipotesis kekerabatan.
 
 <details>
 <summary>Daftar isi</summary>
@@ -8,8 +12,17 @@
 - [Gambaran dan Cara Belajar](#bagian-1)
 - [Tujuan Pembelajaran](#bagian-2)
 - [Konsep Utama](#bagian-3)
+  - [1. Mengapa Makhluk Hidup Perlu Diklasifikasikan?](#konsep-1)
+  - [2. Dasar Pengelompokan: Dari Kemiripan hingga Kekerabatan](#konsep-2)
+  - [3. Hierarki Takson dan Nama Ilmiah](#konsep-3)
+  - [4. Apa yang Dimaksud dengan Spesies?](#konsep-4)
+  - [5. Domain, Kingdom, dan Keterbatasan Sistem Klasifikasi](#konsep-5)
+  - [6. Pohon Filogenetik dan Kelompok Evolusioner](#konsep-6)
 - [Perbandingan Konsep](#bagian-4)
 - [Contoh Konkret](#bagian-5)
+  - [1. Paus: Kemiripan Habitat Tidak Sama dengan Kekerabatan](#konsep-7)
+  - [2. Identifikasi Bakteri dari Sampel Lingkungan](#konsep-8)
+  - [3. Fungi Bukan Tumbuhan Tanpa Klorofil](#konsep-9)
 - [Hubungan dengan Bioinformatika](#bagian-6)
 - [Ringkasan](#bagian-7)
 - [Pertanyaan Latihan](#bagian-8)
@@ -39,6 +52,8 @@ Setelah mempelajari materi ini, mahasiswa diharapkan mampu:
 
 ## Konsep Utama
 
+<a id="konsep-1"></a>
+
 ### 1. Mengapa Makhluk Hidup Perlu Diklasifikasikan?
 
 Keanekaragaman makhluk hidup mencakup organisme dengan bentuk, ukuran, metabolisme, dan habitat yang sangat berbeda. Klasifikasi membantu kita mengatur keanekaragaman tersebut agar dapat dipelajari dan dikomunikasikan secara konsisten.
@@ -54,6 +69,8 @@ Beberapa istilah dasar perlu dibedakan:
 - **Sistematika** mempelajari keanekaragaman organisme dan hubungan evolusionernya; cakupannya meliputi taksonomi dan filogenetika.
 
 Sebagai contoh, mengamati ciri serangga untuk menentukan spesiesnya merupakan identifikasi. Menempatkan spesies tersebut dalam genus dan famili merupakan klasifikasi. Menganalisis hubungan evolusinya dengan serangga lain merupakan bagian dari sistematika.
+
+<a id="konsep-2"></a>
 
 ### 2. Dasar Pengelompokan: Dari Kemiripan hingga Kekerabatan
 
@@ -77,6 +94,8 @@ Dua konsep penting adalah:
 Sayap burung dan sayap serangga merupakan struktur analog sebagai alat terbang. Sebaliknya, tulang anggota gerak depan manusia, paus, dan kelelawar merupakan struktur homolog, meskipun fungsinya berbeda.
 
 Karena itu, klasifikasi modern menggabungkan banyak bukti, bukan hanya satu ciri yang mudah terlihat.
+
+<a id="konsep-3"></a>
 
 ### 3. Hierarki Takson dan Nama Ilmiah
 
@@ -103,6 +122,8 @@ Nomenklatur diatur oleh kode yang berbeda untuk kelompok organisme tertentu, mis
 
 Peringkat yang sama juga tidak menjamin umur evolusi atau tingkat keragaman yang sama. Dua famili pada kelompok berbeda tidak otomatis setara dalam jumlah spesies maupun besarnya perbedaan genetik.
 
+<a id="konsep-4"></a>
+
 ### 4. Apa yang Dimaksud dengan Spesies?
 
 Spesies merupakan unit penting dalam taksonomi, tetapi tidak ada satu definisi yang sesuai untuk seluruh bentuk kehidupan.
@@ -124,6 +145,8 @@ Pada praktiknya, peneliti sering menggunakan **taksonomi integratif**, yaitu men
 
 Hal ini berkaitan dengan genetika Mendel: variasi alel dapat muncul di dalam satu spesies. Karena itu, satu perbedaan basa DNA atau satu perbedaan sifat tidak otomatis menandakan spesies berbeda.
 
+<a id="konsep-5"></a>
+
 ### 5. Domain, Kingdom, dan Keterbatasan Sistem Klasifikasi
 
 Dalam kerangka tiga domain yang umum diajarkan, kehidupan seluler dibagi menjadi:
@@ -141,6 +164,8 @@ Istilah **prokariota** berguna untuk menggambarkan organisasi sel tanpa inti ber
 Sistem lima kingdom juga penting secara historis, tetapi tidak sepenuhnya sesuai dengan filogeni modern. “Protista”, misalnya, merupakan istilah praktis bagi beragam eukariota yang tidak semuanya membentuk satu klad eksklusif.
 
 Virus memerlukan perhatian terpisah. Virus bersifat aseluler, bergantung pada sel inang untuk memperbanyak diri, dan tidak dimasukkan ke dalam tiga domain kehidupan seluler. Klasifikasinya ditangani melalui sistem tersendiri oleh ICTV.
+
+<a id="konsep-6"></a>
 
 ### 6. Pohon Filogenetik dan Kelompok Evolusioner
 
@@ -192,6 +217,8 @@ A dan B memiliki nenek moyang bersama yang lebih baru dibandingkan nenek moyang 
 
 ## Contoh Konkret
 
+<a id="konsep-7"></a>
+
 ### 1. Paus: Kemiripan Habitat Tidak Sama dengan Kekerabatan
 
 Paus dan ikan sama-sama hidup di air serta memiliki tubuh yang mendukung pergerakan di dalamnya. Namun, paus dikelompokkan sebagai mamalia.
@@ -199,6 +226,8 @@ Paus dan ikan sama-sama hidup di air serta memiliki tubuh yang mendukung pergera
 Buktinya mencakup pernapasan dengan paru-paru, kelenjar susu, serta pola anatomi dan perkembangan khas mamalia. Data molekuler juga menempatkan paus di dalam garis keturunan mamalia berkuku genap dalam pengertian luas.
 
 Kesimpulannya, bentuk tubuh yang serupa dapat mencerminkan adaptasi, bukan kekerabatan terdekat.
+
+<a id="konsep-8"></a>
 
 ### 2. Identifikasi Bakteri dari Sampel Lingkungan
 
@@ -213,6 +242,8 @@ Peneliti dapat menggabungkan:
 5. Analisis genom bila diperlukan.
 
 Gen 16S berguna karena terdapat luas pada Bacteria dan Archaea serta memiliki bagian konservatif dan variabel. Namun, spesies berkerabat dekat dapat memiliki sekuens 16S yang sangat mirip. Jadi, kecocokan tinggi tidak selalu memastikan identitas spesies.
+
+<a id="konsep-9"></a>
 
 ### 3. Fungi Bukan Tumbuhan Tanpa Klorofil
 
@@ -281,3 +312,7 @@ Prinsip pentingnya adalah: **hasil BLAST teratas merupakan petunjuk kemiripan, b
 - **UniProt** — untuk mengeksplorasi hubungan antara organisme, sekuens protein, dan anotasi fungsi.
 - **Ensembl** — untuk mempelajari genom komparatif, ortolog, paralog, dan pohon gen.
 - **ICTV** — untuk mempelajari klasifikasi dan nomenklatur virus.
+
+---
+
+[↑ Atas](#top) · [Beranda](../../README.md) · [← Evolusi](../09-Evolution/README.md)

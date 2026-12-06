@@ -1,5 +1,38 @@
 # Aljabar Linear & Matriks
 
+[Halaman utama](../../README.md) · [← Probability](../03-Probability/README.md)
+
+Data banyak sampel dan banyak gen lebih mudah dipahami sebagai matriks. Bab ini bergerak dari bentuk data dan operasi dasar menuju sistem persamaan, SVD, dan alasan PCA dapat merangkum variasi.
+
+**Bekal awal:** Vektor, persamaan, serta rata-rata dan varians; sintaks Python dasar.
+
+**Target praktik:** Periksa dimensi setiap operasi dan jelaskan apa yang diwakili skor PCA.
+
+<details>
+<summary>Daftar isi — konsep, contoh, dan latihan</summary>
+
+- [Tujuan Pembelajaran](#materi-tujuan-pembelajaran)
+- [Konsep Utama](#materi-konsep-utama)
+  - [1. Dari data biologis menjadi vektor dan matriks](#materi-1-dari-data-biologis-menjadi-vektor-dan-matriks)
+  - [2. Operasi dasar dan pemeriksaan dimensi](#materi-2-operasi-dasar-dan-pemeriksaan-dimensi)
+  - [3. Hasil kali titik, norma, dan kemiripan](#materi-3-hasil-kali-titik-norma-dan-kemiripan)
+  - [4. Transformasi linear dan kombinasi fitur](#materi-4-transformasi-linear-dan-kombinasi-fitur)
+  - [5. Sistem persamaan, rank, dan invers](#materi-5-sistem-persamaan-rank-dan-invers)
+  - [6. Kuadrat terkecil untuk data yang tidak tepat cocok](#materi-6-kuadrat-terkecil-untuk-data-yang-tidak-tepat-cocok)
+  - [7. Nilai eigen, vektor eigen, dan SVD](#materi-7-nilai-eigen-vektor-eigen-dan-svd)
+  - [8. PCA sebagai penerapan aljabar linear](#materi-8-pca-sebagai-penerapan-aljabar-linear)
+- [Tabel dan Diagram](#materi-tabel-dan-diagram)
+- [Contoh Konkret](#materi-contoh-konkret)
+- [Hubungan dengan Bioinformatika](#materi-hubungan-dengan-bioinformatika)
+- [Ringkasan](#materi-ringkasan)
+- [Pertanyaan Latihan](#materi-pertanyaan-latihan)
+- [Bacaan Lanjutan](#materi-bacaan-lanjutan)
+- [Contoh Kode](#materi-contoh-kode)
+
+</details>
+
+<a id="materi-tujuan-pembelajaran"></a>
+
 ## Tujuan Pembelajaran
 
 Setelah mempelajari materi ini, mahasiswa diharapkan mampu:
@@ -10,7 +43,11 @@ Setelah mempelajari materi ini, mahasiswa diharapkan mampu:
 4. Menginterpretasikan nilai eigen, vektor eigen, dan dekomposisi nilai singular dalam analisis data.
 5. Menggunakan NumPy untuk perhitungan matriks sederhana dan memahami dasar reduksi dimensi dengan PCA.
 
+<a id="materi-konsep-utama"></a>
+
 ## Konsep Utama
+
+<a id="materi-1-dari-data-biologis-menjadi-vektor-dan-matriks"></a>
 
 ### 1. Dari data biologis menjadi vektor dan matriks
 
@@ -47,7 +84,10 @@ Dalam materi ini, digunakan konvensi:
 - Kolom mewakili fitur, misalnya gen.
 - Karena itu, $X\in\mathbb{R}^{n\times p}$ berarti terdapat $n$ sampel dan $p$ fitur bernilai real.
 
-Konvensi ini tidak universal. Berkas ekspresi gen juga sering menempatkan gen pada baris dan sampel pada kolom. Selalu periksa orientasi data sebelum menghitung.
+> [!IMPORTANT]
+> Konvensi ini tidak universal. Berkas ekspresi gen juga sering menempatkan gen pada baris dan sampel pada kolom. Selalu periksa orientasi data sebelum menghitung.
+
+<a id="materi-2-operasi-dasar-dan-pemeriksaan-dimensi"></a>
 
 ### 2. Operasi dasar dan pemeriksaan dimensi
 
@@ -106,6 +146,8 @@ Dalam NumPy:
 
 Karena *broadcasting* kadang membuat operasi yang keliru tetap berjalan, biasakan memeriksa `.shape`.
 
+<a id="materi-3-hasil-kali-titik-norma-dan-kemiripan"></a>
+
 ### 3. Hasil kali titik, norma, dan kemiripan
 
 Untuk dua vektor dengan panjang sama, **hasil kali titik** atau *dot product* didefinisikan sebagai:
@@ -149,6 +191,8 @@ Ukuran-ukuran ini menjawab pertanyaan berbeda. Jarak memperhitungkan selisih nil
 
 Dua vektor disebut **ortogonal** jika hasil kali titiknya nol. Secara geometris, keduanya tegak lurus.
 
+<a id="materi-4-transformasi-linear-dan-kombinasi-fitur"></a>
+
 ### 4. Transformasi linear dan kombinasi fitur
 
 Matriks dapat dipandang sebagai aturan untuk mengubah vektor masukan menjadi keluaran:
@@ -187,6 +231,8 @@ Ini adalah contoh **kombinasi linear** fitur. Prinsip yang sama muncul pada regr
 
 Transformasi yang menambahkan konstanta, seperti $\mathbf{y}=A\mathbf{x}+\mathbf{b}$ dengan $\mathbf{b}\neq0$, disebut transformasi **afin**, bukan transformasi linear murni.
 
+<a id="materi-5-sistem-persamaan-rank-dan-invers"></a>
+
 ### 5. Sistem persamaan, rank, dan invers
 
 Sistem persamaan linear dapat ditulis ringkas sebagai:
@@ -220,6 +266,8 @@ dengan $I$ sebagai matriks identitas. Invers ada hanya jika matriks persegi ters
 
 Secara teori, solusi dapat ditulis $\mathbf{x}=A^{-1}\mathbf{b}$. Dalam komputasi, gunakan pemecah sistem seperti `numpy.linalg.solve`, bukan menghitung invers secara eksplisit. Matriks yang hampir singular dapat membuat solusi sangat sensitif terhadap perubahan kecil pada data.
 
+<a id="materi-6-kuadrat-terkecil-untuk-data-yang-tidak-tepat-cocok"></a>
+
 ### 6. Kuadrat terkecil untuk data yang tidak tepat cocok
 
 Data eksperimen mengandung variasi dan galat. Karena itu, persamaan $X\boldsymbol{\beta}=\mathbf{y}$ sering tidak memiliki solusi tepat.
@@ -247,6 +295,8 @@ Namun, implementasi numerik sebaiknya memakai `numpy.linalg.lstsq`, yang menghin
 
 Dalam regresi dengan intersep, matriks desain biasanya menyertakan satu kolom berisi angka satu. Pada data dengan fitur jauh lebih banyak daripada sampel, solusi koefisien dapat tidak unik; regularisasi sering diperlukan.
 
+<a id="materi-7-nilai-eigen-vektor-eigen-dan-svd"></a>
+
 ### 7. Nilai eigen, vektor eigen, dan SVD
 
 Untuk matriks persegi $A$, vektor tak nol $\mathbf{v}$ disebut **vektor eigen** jika:
@@ -272,6 +322,8 @@ Pada bentuk SVD penuh untuk matriks $n\times p$:
 - $V$ berukuran $p\times p$.
 
 Nilai singular mengukur kekuatan komponen-komponen matriks. Mempertahankan hanya beberapa nilai singular terbesar menghasilkan pendekatan ber-rank rendah, yang berguna untuk kompresi dan reduksi dimensi.
+
+<a id="materi-8-pca-sebagai-penerapan-aljabar-linear"></a>
 
 ### 8. PCA sebagai penerapan aljabar linear
 
@@ -301,6 +353,8 @@ PCA juga dapat dihitung melalui SVD pada $X_c$. Jika nilai singularnya $\sigma_i
 
 **Pemusatan berbeda dari penskalaan.** Standardisasi membagi fitur terpusat dengan simpangan bakunya. Keputusan untuk melakukan standardisasi harus mempertimbangkan satuan, distribusi, dan tujuan analisis.
 
+<a id="materi-tabel-dan-diagram"></a>
+
 ## Tabel dan Diagram
 
 | Konsep | Bentuk atau syarat | Makna dalam data biologis |
@@ -327,6 +381,8 @@ flowchart TD
     H --> I["Hitung skor sampel"]
     I --> J["Periksa variasi dan metadata"]
 ```
+
+<a id="materi-contoh-konkret"></a>
 
 ## Contoh Konkret
 
@@ -406,6 +462,8 @@ print("Skor PCA:\n", scores)
 
 Proporsi varians yang diperoleh adalah `0.75` dan `0.25`. Tanda vektor eigen dapat berbeda antarimplementasi: $\mathbf{v}$ dan $-\mathbf{v}$ mewakili sumbu yang sama. Pembalikan tanda skor tidak mengubah kesimpulan PCA.
 
+<a id="materi-hubungan-dengan-bioinformatika"></a>
+
 ## Hubungan dengan Bioinformatika
 
 **Analisis ekspresi gen.** Data transkriptomik dapat disusun sebagai matriks sampel dan gen. PCA membantu mengeksplorasi variasi dominan, mendeteksi sampel menyimpang, dan memeriksa hubungan dengan metadata. Namun, komponen utama tidak otomatis mewakili mekanisme biologis tertentu.
@@ -418,6 +476,8 @@ Proporsi varians yang diperoleh adalah `0.75` dan `0.25`. Tanda vektor eigen dap
 
 Dalam semua penerapan tersebut, perhitungan yang benar belum menjamin interpretasi yang benar. Normalisasi, data hilang, batch, dan perancu biologis harus diperiksa. PCA bersifat eksploratif, bukan uji signifikansi atau bukti hubungan sebab-akibat.
 
+<a id="materi-ringkasan"></a>
+
 ## Ringkasan
 
 - Vektor dan matriks merepresentasikan pengukuran biologis secara terstruktur.
@@ -428,6 +488,8 @@ Dalam semua penerapan tersebut, perhitungan yang benar belum menjamin interpreta
 - Nilai eigen dan SVD membantu menemukan struktur dominan dalam data.
 - PCA menghasilkan representasi berdimensi rendah yang memaksimalkan varians proyeksi, tetapi tetap memerlukan interpretasi biologis.
 
+<a id="materi-pertanyaan-latihan"></a>
+
 ## Pertanyaan Latihan
 
 1. Matriks ekspresi memiliki 80 sampel dan 500 gen, dengan sampel pada baris. Tentukan bentuk $X^\top$, $X^\top X$, dan $XX^\top$. Apa yang dibandingkan oleh masing-masing matriks hasil perkalian tersebut?
@@ -435,6 +497,8 @@ Dalam semua penerapan tersebut, perhitungan yang benar belum menjamin interpreta
 3. Selesaikan sistem $2x_1+x_2=5$ dan $x_1+2x_2=4$ menggunakan `numpy.linalg.solve`. Verifikasi solusi dengan perkalian matriks.
 4. Sebuah matriks memiliki kolom kedua tepat tiga kali kolom pertama. Jelaskan konsekuensinya terhadap independensi kolom dan keunikan koefisien dalam regresi.
 5. Pada contoh PCA, hitung skor komponen pertama menggunakan $\mathbf{v}_1=(1,1)^\top/\sqrt{2}$. Mengapa mempertahankan satu komponen kehilangan sebagian informasi, dan mengapa penskalaan fitur dapat mengubah hasil?
+
+<a id="materi-bacaan-lanjutan"></a>
 
 ## Bacaan Lanjutan
 
@@ -446,6 +510,8 @@ Dalam semua penerapan tersebut, perhitungan yang benar belum menjamin interpreta
 
 ---
 
+<a id="materi-contoh-kode"></a>
+
 ## Contoh Kode
 
 Jalankan: `python Mathematics/04-Linear-Algebra/main.py`
@@ -453,7 +519,16 @@ Jalankan: `python Mathematics/04-Linear-Algebra/main.py`
 <details><summary>Contoh output</summary>
 
 ```text
-]
+ALJABAR LINEAR & MATRIKS — Mathematics
+Seluruh perhitungan memakai standard library, tanpa NumPy.
+
+1. REPRESENTASI DATA DAN OPERASI DASAR
+X: tiga sampel (S1–S3), dua fitur (Gen A, Gen B).
+x_ij adalah ekspresi gen j pada sampel i.
+X — bentuk 3 × 2:
+  [   1.0000,    2.0000]
+  [   2.0000,    1.0000]
+  [   3.0000,    3.0000]
 X transpose: baris kini gen, kolom kini sampel — bentuk 2 × 3:
   [   1.0000,    2.0000,    3.0000]
   [   2.0000,    1.0000,    3.0000]
@@ -524,7 +599,19 @@ PC1 menjelaskan 75.00% varians.
 PC2 menjelaskan 25.00% varians.
 PC1 merangkum variasi bersama kedua gen menjadi satu angka per sampel.
 Nilai singular Xc = [1.7321, 1.0]
-U pada SVD tipi
+U pada SVD tipis — bentuk 3 × 2:
+  [  -0.4082,    0.7071]
+  [  -0.4082,   -0.7071]
+  [   0.8165,    0.0000]
+Galat maksimum rekonstruksi U Sigma Vᵀ = 1.11e-16
+Rekonstruksi ekspresi dari PC1 saja, setelah rerata dikembalikan — bentuk 3 × 2:
+  [   1.5000,    1.5000]
+  [   1.5000,    1.5000]
+  [   3.0000,    3.0000]
+Reduksi dimensi menghemat representasi, tetapi membuang variasi PC2.
+Tanda vektor eigen boleh terbalik tanpa mengubah makna PCA.
+
+Pemeriksaan rank, ortogonalitas residual, dan rekonstruksi SVD: LULUS.
 ```
 
 </details>

@@ -4,6 +4,8 @@
 
 [Beranda](../../README.md) · [← Struktur Sel](../02-Cell-Structure/README.md) · [Genetika →](../04-Genetics/README.md)
 
+> **Inti bab:** Aliran informasi DNA–RNA–protein perlu dibaca bersama arah sekuens, pemrosesan RNA, dan regulasi ekspresi.
+
 <details>
 <summary>Daftar isi</summary>
 

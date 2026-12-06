@@ -1,5 +1,37 @@
 # List Comprehension & Lambda
 
+[Halaman utama](../../../README.md) · [Indeks Python](../../README.md) · [← Exception](../14-Exception/README.md)
+
+Tuliskan transformasi dan penyaringan sederhana secara ringkas tanpa mengorbankan keterbacaan. Bab ini membandingkan comprehension, lambda, def, dan loop pada contoh sekuens serta ekspresi gen.
+
+**Bekal awal:** List, loop, fungsi, dan validasi masukan.
+
+**Target praktik:** Pilih bentuk kode yang paling mudah dibaca dan perhatikan penggunaan memori.
+
+<details>
+<summary>Daftar isi — konsep, contoh, dan latihan</summary>
+
+- [Tujuan Pembelajaran](#materi-tujuan-pembelajaran)
+- [Konsep Utama](#materi-konsep-utama)
+  - [1. Mengapa Menggunakan List Comprehension?](#materi-1-mengapa-menggunakan-list-comprehension)
+  - [2. Transformasi dan Penyaringan](#materi-2-transformasi-dan-penyaringan)
+  - [3. Penyaringan Berbeda dari Ekspresi Kondisional](#materi-3-penyaringan-berbeda-dari-ekspresi-kondisional)
+  - [4. List Comprehension Bersarang dan Penggunaan Memori](#materi-4-list-comprehension-bersarang-dan-penggunaan-memori)
+  - [5. Apa Itu Lambda?](#materi-5-apa-itu-lambda)
+  - [6. Lambda sebagai Kunci Pengurutan](#materi-6-lambda-sebagai-kunci-pengurutan)
+  - [7. Hubungan dengan `map()` dan `filter()`](#materi-7-hubungan-dengan-map-dan-filter)
+- [Tabel dan Diagram](#materi-tabel-dan-diagram)
+- [Contoh Konkret](#materi-contoh-konkret)
+- [Hubungan dengan Bioinformatika](#materi-hubungan-dengan-bioinformatika)
+- [Ringkasan](#materi-ringkasan)
+- [Pertanyaan Latihan](#materi-pertanyaan-latihan)
+- [Bacaan Lanjutan](#materi-bacaan-lanjutan)
+- [Contoh Kode](#materi-contoh-kode)
+
+</details>
+
+<a id="materi-tujuan-pembelajaran"></a>
+
 ## Tujuan Pembelajaran
 
 Setelah mempelajari materi ini, mahasiswa diharapkan mampu:
@@ -10,7 +42,11 @@ Setelah mempelajari materi ini, mahasiswa diharapkan mampu:
 - Memilih antara *list comprehension*, `lambda`, fungsi `def`, dan loop biasa berdasarkan keterbacaan serta kebutuhan.
 - Menerapkan kedua konsep untuk pengolahan data bioinformatika sederhana, seperti sekuens DNA dan hasil pengukuran ekspresi gen.
 
+<a id="materi-konsep-utama"></a>
+
 ## Konsep Utama
+
+<a id="materi-1-mengapa-menggunakan-list-comprehension"></a>
 
 ### 1. Mengapa Menggunakan List Comprehension?
 
@@ -53,6 +89,8 @@ Bagian-bagiannya:
 - `ekspresi`: nilai yang dimasukkan ke list hasil.
 
 Hasilnya tetap sebuah list biasa. List comprehension bukan struktur data baru, melainkan cara penulisan untuk membentuk list.
+
+<a id="materi-2-transformasi-dan-penyaringan"></a>
 
 ### 2. Transformasi dan Penyaringan
 
@@ -105,6 +143,8 @@ sekuens_bersih = [
 
 `strip()` menghapus whitespace di awal dan akhir string. String kosong bernilai salah dalam pemeriksaan kondisi, sehingga baris kosong atau yang hanya berisi whitespace dilewati.
 
+<a id="materi-3-penyaringan-berbeda-dari-ekspresi-kondisional"></a>
+
 ### 3. Penyaringan Berbeda dari Ekspresi Kondisional
 
 Perhatikan perbedaan posisi `if`.
@@ -148,6 +188,8 @@ Bentuk umumnya:
 Pada bentuk kedua, setiap elemen sumber menghasilkan satu elemen keluaran. Sebaliknya, penyaringan dapat membuat jumlah elemen keluaran lebih sedikit.
 
 Keduanya boleh digabungkan, tetapi hindari ekspresi yang terlalu panjang. Kode ringkas tidak selalu lebih mudah dipahami.
+
+<a id="materi-4-list-comprehension-bersarang-dan-penggunaan-memori"></a>
 
 ### 4. List Comprehension Bersarang dan Penggunaan Memori
 
@@ -196,6 +238,8 @@ Ekspresi di dalam `sum()` menghasilkan nilai sesuai kebutuhan tanpa membuat list
 
 Untuk alur yang memerlukan banyak percabangan, penanganan exception per elemen, atau beberapa tindakan sekaligus, loop biasa biasanya lebih jelas.
 
+<a id="materi-5-apa-itu-lambda"></a>
+
 ### 5. Apa Itu Lambda?
 
 `lambda` digunakan untuk membuat fungsi tanpa deklarasi `def`. Bentuk umumnya:
@@ -242,6 +286,8 @@ kategori = lambda x: "lolos" if x >= 10 else "tidak lolos"
 ```
 
 Untuk fungsi yang digunakan berulang kali, memerlukan dokumentasi, atau berisi aturan validasi, `def` biasanya lebih baik. Pemberian nama pada lambda di atas berguna untuk demonstrasi; dalam kode nyata, lambda paling sering dipakai langsung sebagai argumen fungsi lain.
+
+<a id="materi-6-lambda-sebagai-kunci-pengurutan"></a>
 
 ### 6. Lambda sebagai Kunci Pengurutan
 
@@ -294,6 +340,8 @@ Output:
 
 `sorted()` menghasilkan list baru. Sebaliknya, metode `list.sort()` mengubah list asal dan mengembalikan `None`.
 
+<a id="materi-7-hubungan-dengan-map-dan-filter"></a>
+
 ### 7. Hubungan dengan `map()` dan `filter()`
 
 Lambda juga dapat digunakan bersama `map()` dan `filter()`:
@@ -315,6 +363,8 @@ genap = [x for x in angka if x % 2 == 0]
 Dalam Python 3, `map()` dan `filter()` menghasilkan iterator. Pemanggilan `list()` pada contoh tersebut mengumpulkan hasilnya menjadi list.
 
 Untuk transformasi dan penyaringan sederhana, list comprehension sering lebih mudah dibaca. Lambda bukan syarat untuk menggunakan `map()` atau `filter()`; fungsi yang dibuat dengan `def` juga dapat diberikan.
+
+<a id="materi-tabel-dan-diagram"></a>
 
 ## Tabel dan Diagram
 
@@ -341,6 +391,8 @@ flowchart TD
     E -- Tidak --> C
     C -- Tidak --> H[Kembalikan list hasil]
 ```
+
+<a id="materi-contoh-konkret"></a>
 
 ## Contoh Konkret
 
@@ -409,6 +461,8 @@ seq2: panjang=4, GC=0.0%
 
 Contoh ini memisahkan tanggung jawab: fungsi `def` melakukan perhitungan dan validasi, list comprehension membentuk hasil, sedangkan lambda menentukan kunci pengurutan.
 
+<a id="materi-hubungan-dengan-bioinformatika"></a>
+
 ## Hubungan dengan Bioinformatika
 
 ### Pembersihan dan Validasi Sekuens
@@ -454,6 +508,8 @@ Contoh ini bukan pembaca FASTA. Berkas FASTA memiliki header dan dapat menyimpan
 
 Pada dataset besar, pertimbangkan pembacaan bertahap, generator, dan pustaka yang sesuai seperti Biopython. Ringkasnya kode tidak menjamin penggunaan memori yang rendah.
 
+<a id="materi-ringkasan"></a>
+
 ## Ringkasan
 
 - List comprehension membentuk list melalui transformasi, penyaringan, atau gabungan keduanya.
@@ -462,6 +518,8 @@ Pada dataset besar, pertimbangkan pembacaan bertahap, generator, dan pustaka yan
 - Lambda membuat fungsi singkat dengan satu ekspresi, terutama berguna sebagai argumen seperti `key` pada `sorted()`.
 - Gunakan `def` dan loop biasa ketika logika membutuhkan validasi, penanganan kesalahan, atau beberapa langkah.
 - Dalam bioinformatika, keputusan tentang simbol ambigu, ambang penyaringan, dan ukuran data sama pentingnya dengan sintaks Python.
+
+<a id="materi-pertanyaan-latihan"></a>
 
 ## Pertanyaan Latihan
 
@@ -475,6 +533,8 @@ Pada dataset besar, pertimbangkan pembacaan bertahap, generator, dan pustaka yan
 
 5. Sebuah berkas besar memuat satu ID gen per baris. Anda hanya perlu menghitung jumlah ID tidak kosong, bukan menyimpannya. Pilih antara list comprehension, generator expression, atau loop biasa, lalu jelaskan dan tuliskan implementasinya.
 
+<a id="materi-bacaan-lanjutan"></a>
+
 ## Bacaan Lanjutan
 
 - **Dokumentasi resmi Python — Python Tutorial, “Data Structures”**: list comprehension dan struktur data.
@@ -484,6 +544,8 @@ Pada dataset besar, pertimbangkan pembacaan bertahap, generator, dan pustaka yan
 - **Biopython Tutorial & Cookbook**: representasi sekuens, pembacaan berkas biologis, dan pengolahan data sekuens.
 
 ---
+
+<a id="materi-contoh-kode"></a>
 
 ## Contoh Kode
 

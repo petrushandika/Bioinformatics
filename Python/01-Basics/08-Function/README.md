@@ -1,5 +1,37 @@
 # Fungsi & Modul dalam Python
 
+[Halaman utama](../../../README.md) · [Indeks Python](../../README.md) · [File-IO →](../09-File-IO/README.md)
+
+Ubah perhitungan yang berulang menjadi fungsi kecil yang bisa diuji. Contoh GC memperlihatkan perjalanan dari parameter dan nilai kembalian menuju modul yang aman diimpor.
+
+**Bekal awal:** Variabel, string, operator, dan percabangan dari latihan 01–07.
+
+**Target praktik:** Tulis fungsi GC dengan validasi dan pisahkan hasil perhitungan dari pencetakannya.
+
+<details>
+<summary>Daftar isi — konsep, contoh, dan latihan</summary>
+
+- [Tujuan Pembelajaran](#materi-tujuan-pembelajaran)
+- [Konsep Utama](#materi-konsep-utama)
+  - [1. Mengapa Menggunakan Fungsi?](#materi-1-mengapa-menggunakan-fungsi)
+  - [2. Parameter, Argumen, dan Nilai Bawaan](#materi-2-parameter-argumen-dan-nilai-bawaan)
+  - [3. Nilai Kembalian Berbeda dari Tampilan](#materi-3-nilai-kembalian-berbeda-dari-tampilan)
+  - [4. Ruang Lingkup Variabel dan Efek Samping](#materi-4-ruang-lingkup-variabel-dan-efek-samping)
+  - [5. Dokumentasi, Validasi, dan Kesalahan](#materi-5-dokumentasi-validasi-dan-kesalahan)
+  - [6. Modul, Impor, dan Paket](#materi-6-modul-impor-dan-paket)
+  - [7. Memisahkan Kode yang Diimpor dan Kode yang Dijalankan](#materi-7-memisahkan-kode-yang-diimpor-dan-kode-yang-dijalankan)
+- [Tabel dan Diagram](#materi-tabel-dan-diagram)
+- [Contoh Konkret](#materi-contoh-konkret)
+- [Hubungan dengan Bioinformatika](#materi-hubungan-dengan-bioinformatika)
+- [Ringkasan](#materi-ringkasan)
+- [Pertanyaan Latihan](#materi-pertanyaan-latihan)
+- [Bacaan Lanjutan](#materi-bacaan-lanjutan)
+- [Contoh Kode](#materi-contoh-kode)
+
+</details>
+
+<a id="materi-tujuan-pembelajaran"></a>
+
 ## Tujuan Pembelajaran
 
 Setelah mempelajari materi ini, mahasiswa mampu:
@@ -10,7 +42,11 @@ Setelah mempelajari materi ini, mahasiswa mampu:
 4. Membuat modul, mengimpor fungsi, dan menggunakan pustaka standar Python.
 5. Menyusun program analisis sederhana yang dapat digunakan ulang dan diuji.
 
+<a id="materi-konsep-utama"></a>
+
 ## Konsep Utama
+
+<a id="materi-1-mengapa-menggunakan-fungsi"></a>
 
 ### 1. Mengapa Menggunakan Fungsi?
 
@@ -46,6 +82,8 @@ Bagian-bagian pentingnya:
 Gunakan indentasi empat spasi secara konsisten. Nama fungsi sebaiknya deskriptif dan mengikuti gaya `snake_case`, misalnya `hitung_gc`, bukan nama samar seperti `proses1`.
 
 Mendefinisikan fungsi tidak langsung menjalankan isinya. Isi fungsi baru dijalankan ketika fungsi tersebut **dipanggil**.
+
+<a id="materi-2-parameter-argumen-dan-nilai-bawaan"></a>
 
 ### 2. Parameter, Argumen, dan Nilai Bawaan
 
@@ -92,6 +130,8 @@ def tambah_sampel(nama, daftar=None):
 ```
 
 Pola `None` memastikan daftar baru dibuat ketika pemanggil tidak menyediakan daftar. Sebaliknya, nilai bawaan `[]` akan dibuat sekali saat definisi fungsi dijalankan dan dapat digunakan bersama oleh beberapa pemanggilan.
+
+<a id="materi-3-nilai-kembalian-berbeda-dari-tampilan"></a>
 
 ### 3. Nilai Kembalian Berbeda dari Tampilan
 
@@ -141,6 +181,8 @@ jumlah_g, jumlah_c = hitung_basa_gc("AGGCT")
 
 Contoh ini mengasumsikan sekuens sudah menggunakan huruf kapital dan telah divalidasi.
 
+<a id="materi-4-ruang-lingkup-variabel-dan-efek-samping"></a>
+
 ### 4. Ruang Lingkup Variabel dan Efek Samping
 
 **Ruang lingkup** atau *scope* menentukan bagian program yang dapat mengakses suatu nama variabel.
@@ -169,6 +211,8 @@ terurut = urutkan_salinan(data)
 
 `data` tetap `[3, 1, 2]`, sedangkan `terurut` berisi `[1, 2, 3]`. Untuk analisis ilmiah, fungsi yang tidak diam-diam mengubah data masukan biasanya lebih mudah dipahami dan diuji.
 
+<a id="materi-5-dokumentasi-validasi-dan-kesalahan"></a>
+
 ### 5. Dokumentasi, Validasi, dan Kesalahan
 
 Fungsi yang baik memiliki tujuan jelas, menyebutkan satuan, dan menjelaskan asumsi. Dokumentasi singkat dapat ditulis sebagai **docstring**, yaitu string pertama di dalam fungsi.
@@ -183,7 +227,8 @@ def konsentrasi_massa(massa_mg: float, volume_ml: float) -> float:
     return massa_mg / volume_ml
 ```
 
-Penanda `float` dan `-> float` adalah **anotasi tipe**. Keduanya membantu dokumentasi dan alat pemeriksaan kode, tetapi tidak otomatis memaksa tipe data saat program berjalan.
+> [!NOTE]
+> Penanda `float` dan `-> float` adalah **anotasi tipe**. Keduanya membantu dokumentasi dan alat pemeriksaan kode, tetapi tidak otomatis memaksa tipe data saat program berjalan.
 
 Validasi di atas memeriksa rentang nilai, bukan seluruh kemungkinan tipe masukan. Misalnya, teks `"sepuluh"` tetap tidak cocok untuk perhitungan tersebut.
 
@@ -198,6 +243,8 @@ Pada fungsi biologis, validasi juga perlu mempertimbangkan:
 - Apa yang dilakukan terhadap data tidak valid?
 
 Keputusan tersebut harus dinyatakan, bukan dibiarkan menjadi asumsi tersembunyi.
+
+<a id="materi-6-modul-impor-dan-paket"></a>
 
 ### 6. Modul, Impor, dan Paket
 
@@ -235,6 +282,8 @@ Hindari `from statistics import *` karena nama yang masuk ke program menjadi kur
 
 Jangan menamai berkas sendiri `statistics.py` jika ingin mengimpor modul standar tersebut. Nama berkas lokal dapat menutupi modul yang sebenarnya ingin digunakan.
 
+<a id="materi-7-memisahkan-kode-yang-diimpor-dan-kode-yang-dijalankan"></a>
+
 ### 7. Memisahkan Kode yang Diimpor dan Kode yang Dijalankan
 
 Ketika sebuah modul pertama kali diimpor dalam suatu proses Python, kode tingkat atasnya dijalankan. Karena itu, demonstrasi atau analisis utama sebaiknya ditempatkan dalam penjaga berikut:
@@ -250,6 +299,8 @@ if __name__ == "__main__":
 Ketika berkas dijalankan langsung, `__name__` bernilai `"__main__"` sehingga `main()` dipanggil. Ketika berkas diimpor, blok tersebut tidak dijalankan.
 
 Pola ini memungkinkan fungsi digunakan ulang tanpa otomatis menjalankan seluruh analisis.
+
+<a id="materi-tabel-dan-diagram"></a>
 
 ## Tabel dan Diagram
 
@@ -277,6 +328,8 @@ flowchart TD
     F --> G["Hitung persen GC"]
     G --> H["Kembalikan hasil"]
 ```
+
+<a id="materi-contoh-konkret"></a>
 
 ## Contoh Konkret
 
@@ -369,6 +422,8 @@ except ValueError as kesalahan:
 
 Untuk perhitungan pecahan yang lebih rumit, perbandingan hasil sering memerlukan toleransi, bukan kesamaan tepat.
 
+<a id="materi-hubungan-dengan-bioinformatika"></a>
+
 ## Hubungan dengan Bioinformatika
 
 Fungsi dan modul membantu menerjemahkan pertanyaan biologis menjadi prosedur komputasi yang jelas.
@@ -397,6 +452,8 @@ def laju_michaelis_menten(substrat, vmax, km):
 
 **Keempat, hasil komputasi memerlukan interpretasi biologis.** Persentase GC saja tidak cukup untuk menentukan spesies, hubungan evolusi, atau fungsi gen. Dalam analisis protein, urutan asam amino juga tidak boleh langsung diperlakukan sebagai sekuens DNA. Representasi data dan pertanyaan biologis harus selalu sesuai.
 
+<a id="materi-ringkasan"></a>
+
 ## Ringkasan
 
 - Fungsi membungkus tugas tertentu agar kode dapat digunakan ulang dan diuji.
@@ -408,6 +465,8 @@ def laju_michaelis_menten(substrat, vmax, km):
 - Penjaga `if __name__ == "__main__":` memisahkan penggunaan sebagai modul dari pelaksanaan langsung.
 - Ketepatan program harus disertai ketepatan asumsi dan interpretasi biologis.
 
+<a id="materi-pertanyaan-latihan"></a>
+
 ## Pertanyaan Latihan
 
 1. Jelaskan perbedaan parameter, argumen, dan nilai kembalian menggunakan fungsi `hitung_gc`.
@@ -415,6 +474,8 @@ def laju_michaelis_menten(substrat, vmax, km):
 3. Apa yang terjadi jika sebuah fungsi hanya menjalankan `print(hasil)` tanpa mengembalikan nilai? Jelaskan akibatnya jika hasil pemanggilan dipakai dalam perhitungan.
 4. Susun dua berkas: modul berisi fungsi `laju_michaelis_menten` dan program utama yang memanggilnya untuk tiga konsentrasi substrat. Cantumkan satuan parameter.
 5. Rancang pengujian `hitung_gc` untuk sekuens kosong, huruf kecil, whitespace, sekuens seluruhnya G/C, dan sekuens yang mengandung `N`. Jelaskan hasil yang diharapkan.
+
+<a id="materi-bacaan-lanjutan"></a>
 
 ## Bacaan Lanjutan
 
@@ -426,6 +487,8 @@ def laju_michaelis_menten(substrat, vmax, km):
 - **NCBI**: sumber data sekuens dan dokumentasi format biologis untuk latihan lanjutan.
 
 ---
+
+<a id="materi-contoh-kode"></a>
 
 ## Contoh Kode
 

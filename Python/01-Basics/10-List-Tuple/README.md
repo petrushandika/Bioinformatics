@@ -1,5 +1,37 @@
 # List & Tuple dalam Python
 
+[Halaman utama](../../../README.md) · [Indeks Python](../../README.md) · [← File-IO](../09-File-IO/README.md) · [Dict-Set →](../11-Dict-Set/README.md)
+
+List dan tuple sama-sama menyimpan urutan, tetapi berbeda ketika isinya perlu diubah. Gunakan rekaman sekuens untuk memahami indeks, penyalinan, dan pemilihan struktur data.
+
+**Bekal awal:** Variabel, string, dan fungsi; contoh iterasi dapat dibaca ulang setelah bab Loop.
+
+**Target praktik:** Bedakan salinan dari alias dan pilih koleksi yang sesuai dengan makna data.
+
+<details>
+<summary>Daftar isi — konsep, contoh, dan latihan</summary>
+
+- [Tujuan Pembelajaran](#materi-tujuan-pembelajaran)
+- [Konsep Utama](#materi-konsep-utama)
+  - [1. Koleksi berurutan dalam Python](#materi-1-koleksi-berurutan-dalam-python)
+  - [2. Membuat list dan tuple](#materi-2-membuat-list-dan-tuple)
+  - [3. Indeks, slicing, dan penelusuran elemen](#materi-3-indeks-slicing-dan-penelusuran-elemen)
+  - [4. Mutabilitas: perbedaan terpenting](#materi-4-mutabilitas-perbedaan-terpenting)
+  - [5. Operasi dan metode penting](#materi-5-operasi-dan-metode-penting)
+  - [6. Referensi, aliasing, dan penyalinan](#materi-6-referensi-aliasing-dan-penyalinan)
+  - [7. Packing, unpacking, dan list comprehension](#materi-7-packing-unpacking-dan-list-comprehension)
+- [Tabel dan Diagram](#materi-tabel-dan-diagram)
+- [Contoh Konkret](#materi-contoh-konkret)
+- [Hubungan dengan Bioinformatika](#materi-hubungan-dengan-bioinformatika)
+- [Ringkasan](#materi-ringkasan)
+- [Pertanyaan Latihan](#materi-pertanyaan-latihan)
+- [Bacaan Lanjutan](#materi-bacaan-lanjutan)
+- [Contoh Kode](#materi-contoh-kode)
+
+</details>
+
+<a id="materi-tujuan-pembelajaran"></a>
+
 ## Tujuan Pembelajaran
 
 Setelah mempelajari materi ini, mahasiswa diharapkan mampu:
@@ -10,7 +42,11 @@ Setelah mempelajari materi ini, mahasiswa diharapkan mampu:
 - Menggunakan list comprehension, packing, dan unpacking dalam program Python.
 - Mengintegrasikan list dan tuple dengan fungsi serta pembacaan berkas untuk analisis bioinformatika dasar.
 
+<a id="materi-konsep-utama"></a>
+
 ## Konsep Utama
+
+<a id="materi-1-koleksi-berurutan-dalam-python"></a>
 
 ### 1. Koleksi berurutan dalam Python
 
@@ -39,6 +75,8 @@ pengukuran = [
 
 Walaupun pencampuran tipe diperbolehkan, rancangan yang konsisten lebih mudah diproses. Misalnya, gunakan satu list angka untuk sekumpulan pengukuran yang memiliki makna dan satuan sama.
 
+<a id="materi-2-membuat-list-dan-tuple"></a>
+
 ### 2. Membuat list dan tuple
 
 List dapat dibuat dengan literal `[]` atau fungsi `list()`. Tuple dapat dibuat menggunakan literal atau fungsi `tuple()`.
@@ -65,6 +103,8 @@ pasangan = "S01", 120      # Juga merupakan tuple
 ```
 
 Kurung biasa membantu keterbacaan, tetapi koma yang membentuk tuple. Untuk pemula, menuliskan tuple dengan kurung biasa merupakan kebiasaan yang baik.
+
+<a id="materi-3-indeks-slicing-dan-penelusuran-elemen"></a>
 
 ### 3. Indeks, slicing, dan penelusuran elemen
 
@@ -104,6 +144,8 @@ print("recA" in gen)   # True
 print(len(gen))       # 4
 ```
 
+<a id="materi-4-mutabilitas-perbedaan-terpenting"></a>
+
 ### 4. Mutabilitas: perbedaan terpenting
 
 **List bersifat mutable**: elemen dan panjangnya dapat diubah setelah dibuat.
@@ -124,7 +166,8 @@ koordinat = (10, 25)
 # koordinat[0] = 12
 ```
 
-Namun, immutable tidak berarti seluruh objek di dalam tuple pasti tidak dapat berubah. Tuple dapat berisi list yang tetap mutable.
+> [!IMPORTANT]
+> Namun, immutable tidak berarti seluruh objek di dalam tuple pasti tidak dapat berubah. Tuple dapat berisi list yang tetap mutable.
 
 ```python
 rekaman = ("S01", [2.1, 2.5])
@@ -137,6 +180,8 @@ print(rekaman)
 Tuple tersebut tetap menunjuk list yang sama pada posisi kedua; isi list itulah yang berubah.
 
 Variabel yang merujuk tuple juga masih dapat diberi nilai baru. Jadi, tuple bukan mekanisme untuk menjadikan nama variabel sebagai konstanta.
+
+<a id="materi-5-operasi-dan-metode-penting"></a>
 
 ### 5. Operasi dan metode penting
 
@@ -177,6 +222,8 @@ print(terurut)  # [90, 120, 150]
 
 Hindari `hasil = data.sort()` jika menginginkan list terurut dalam `hasil`: nilai yang diperoleh justru `None`.
 
+<a id="materi-6-referensi-aliasing-dan-penyalinan"></a>
+
 ### 6. Referensi, aliasing, dan penyalinan
 
 Penugasan tidak otomatis membuat salinan koleksi.
@@ -210,6 +257,8 @@ print(matriks)  # [[99, 2], [3, 4]]
 ```
 
 Untuk struktur bersarang yang memerlukan penyalinan rekursif, modul standar `copy` menyediakan `deepcopy()`. Gunakan sesuai kebutuhan karena dapat meningkatkan pemakaian memori dan waktu.
+
+<a id="materi-7-packing-unpacking-dan-list-comprehension"></a>
 
 ### 7. Packing, unpacking, dan list comprehension
 
@@ -247,6 +296,8 @@ lolos = [n for n in panjang if n >= 100]
 
 Jangan menyamakan `(x for x in data)` dengan tuple comprehension. Bentuk tersebut menghasilkan **generator**. Untuk membentuk tuple dari ekspresi itu, gunakan `tuple(x for x in data)`.
 
+<a id="materi-tabel-dan-diagram"></a>
+
 ## Tabel dan Diagram
 
 Tabel berikut merangkum pertimbangan pemilihan struktur.
@@ -278,6 +329,8 @@ flowchart TD
 ```
 
 Tuple tidak otomatis lebih tepat untuk semua data yang kebetulan tidak sedang diubah. Makna data, keterbacaan, dan kebutuhan operasi tetap penting.
+
+<a id="materi-contoh-konkret"></a>
 
 ## Contoh Konkret
 
@@ -326,6 +379,8 @@ List luar memungkinkan penambahan rekaman selama pembacaan. Tuple bagian dalam m
 
 Ambang 100 di sini hanyalah aturan latihan, bukan standar universal kualitas sekuens.
 
+<a id="materi-hubungan-dengan-bioinformatika"></a>
+
 ## Hubungan dengan Bioinformatika
 
 ### Data sekuens dan anotasi
@@ -362,6 +417,8 @@ List dapat menyimpan nama takson, sedangkan tuple dapat menggambarkan rekaman se
 
 Untuk komputasi numerik besar, list bukan pengganti langsung array NumPy. Operasi `list_a + list_b` menggabungkan list, bukan menjumlahkan nilai secara elemen demi elemen. Untuk tabel dengan banyak kolom dan metadata, struktur bertabel atau objek dengan atribut bernama sering lebih jelas daripada tuple panjang.
 
+<a id="materi-ringkasan"></a>
+
 ## Ringkasan
 
 - List dan tuple merupakan koleksi berurutan yang mendukung indeks, slicing, iterasi, serta nilai berulang.
@@ -370,6 +427,8 @@ Untuk komputasi numerik besar, list bukan pengganti langsung array NumPy. Operas
 - Penugasan membuat alias, bukan salinan; shallow copy masih berbagi objek bersarang.
 - Unpacking dan list comprehension membantu menulis pengolahan data yang ringkas dan jelas.
 - Dalam bioinformatika, list berisi tuple cocok untuk koleksi rekaman sederhana, asalkan makna posisi dan satuan didokumentasikan.
+
+<a id="materi-pertanyaan-latihan"></a>
 
 ## Pertanyaan Latihan
 
@@ -387,6 +446,8 @@ Untuk komputasi numerik besar, list bukan pengganti langsung array NumPy. Operas
 4. Diberikan `data = [("S01", 80), ("S02", 140), ("S03", 110)]`. Gunakan list comprehension untuk mengambil identitas sampel dengan panjang minimal 100, kemudian urutkan rekaman lengkap berdasarkan panjang menggunakan `sorted()` dan parameter `key`.
 5. Tulislah fungsi yang menerima list pengukuran aktivitas enzim dan mengembalikan tuple `(minimum, maksimum, rata_rata)`. Tentukan perilaku fungsi jika masukannya kosong, lalu jelaskan alasan pilihan tersebut.
 
+<a id="materi-bacaan-lanjutan"></a>
+
 ## Bacaan Lanjutan
 
 - **Dokumentasi resmi Python — The Python Tutorial:** bagian struktur data, list, tuple, dan sequence.
@@ -397,6 +458,8 @@ Untuk komputasi numerik besar, list bukan pengganti langsung array NumPy. Operas
 
 ---
 
+<a id="materi-contoh-kode"></a>
+
 ## Contoh Kode
 
 Jalankan: `python Python/01-Basics/10-List-Tuple/main.py`
@@ -404,7 +467,34 @@ Jalankan: `python Python/01-Basics/10-List-Tuple/main.py`
 <details><summary>Contoh output</summary>
 
 ```text
-upa tuple: ('GAA', 'TAA')
+LIST & TUPLE DALAM PYTHON — contoh biologis
+
+================================================================
+1. Membuat list dan tuple
+================================================================
+List panjang sekuens (bp): [120, 98, 145, 120]
+Urutan dipertahankan dan nilai 120 boleh berulang.
+Tuple rekaman (ID, spesies, panjang): ('S01', 'Escherichia coli', 120)
+List kosong: [] | Tuple kosong: ()
+list("ACGT") menghasilkan: ['A', 'C', 'G', 'T']
+Konversi list ke tuple: (120, 98, 145, 120)
+Konversi tuple ke list: ['S01', 'Escherichia coli', 120]
+Tuple satu elemen: ('rpoB',) | Tipe: tuple
+Tanpa koma: rpoB | Tipe: str
+Packing tanpa kurung: ('S01', 120)
+
+================================================================
+2. Indeks, slicing, dan perulangan
+================================================================
+List gen: ['rpoB', 'gyrA', 'recA', 'lacZ']
+gen[0] (pertama): rpoB
+gen[-1] (terakhir): lacZ
+gen[1:3] (indeks 1 disertakan, 3 tidak): ['gyrA', 'recA']
+gen[:2] (dua pertama): ['rpoB', 'gyrA']
+gen[::2] (setiap dua langkah): ['rpoB', 'recA']
+gen[::-1] (urutan terbalik): ['lacZ', 'recA', 'gyrA', 'rpoB']
+gen[:100] (batas slicing disesuaikan): ['rpoB', 'gyrA', 'recA', 'lacZ']
+kodon[1:] tetap berupa tuple: ('GAA', 'TAA')
 Jumlah gen: 4
 Apakah 'recA' ada? True
 Indeks 'recA': 2
@@ -466,7 +556,16 @@ List comprehension panjang sekuens: [8, 6, 6, 10, 8]
 Rata-rata panjang: 7.60 bp
 Sampel dengan panjang >= 8 bp dan GC >= 50%: ['S01', 'S05']
 ID menurut GC menurun: ['S02', 'S05', 'S01', 'S04', 'S03']
-GC tertinggi: S
+GC tertinggi: S02, 6 bp, 100.00%
+Jumlah rekaman lainnya setelah unpacking: 4
+
+================================================================
+Ringkasan pemilihan struktur data
+================================================================
+LIST : koleksi berurutan yang elemennya dapat ditambah atau diubah.
+TUPLE: rekaman berurutan yang referensi elemennya tidak dapat diganti.
+Keduanya mendukung indeks, slicing, perulangan, dan nilai berulang.
+Waspadai alias dan objek mutable yang tersimpan di dalam koleksi.
 ```
 
 </details>

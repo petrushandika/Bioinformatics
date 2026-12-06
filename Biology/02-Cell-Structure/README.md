@@ -4,6 +4,8 @@
 
 [Beranda](../../README.md) · [← Sejarah](../01-History/README.md) · [Biologi Molekuler →](../03-Molecular-Biology/README.md)
 
+> **Inti bab:** Lokasi proses di dalam sel membantu menjelaskan fungsi organel dan menafsirkan data protein maupun genom.
+
 <details>
 <summary>Daftar isi</summary>
 

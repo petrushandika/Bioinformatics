@@ -27,7 +27,7 @@ Catatan belajar bioinformatika berbahasa Indonesia: memahami biologi, berlatih P
 2. Jalankan contoh Python yang sudah tersedia. Ubah input atau variabelnya dan jelaskan perbedaan hasilnya.
 3. Baca ringkasan paper sebagai pengantar, lalu periksa sumber aslinya. Ringkasan otomatis berdasarkan abstrak bukan pengganti penilaian metode dan hasil penelitian.
 
-Untuk menjalankan contoh lokal, gunakan Git dan **Python 3.10+** (`match` pada latihan control flow memerlukannya). Workflow harian menggunakan Python 3.12. Contoh dasar yang tersedia hanya memakai standard library.
+Untuk menjalankan contoh lokal, gunakan Git dan **Python 3.10+** (`match` pada latihan control flow memerlukannya). Workflow harian menggunakan Python 3.12. Contoh dasar yang tersedia hanya memakai standard library. Untuk menjalankan generator beserta pemeriksaan tampilannya, pengelola juga memerlukan **Node.js 22**, `npm ci --include=dev`, dan `npx playwright install chromium`.
 
 ```bash
 git clone https://github.com/petrushandika/Bioinformatics.git
@@ -43,14 +43,15 @@ Latihan [`07-Control-Program`](Python/01-Basics/07-Control-Program/main.py) bers
 
 ```mermaid
 flowchart TD
-    B["Fondasi biologi"] --> M["Biologi molekuler dan genetika"]
-    P["Dasar Python"] --> D["Pemrosesan data"]
-    S["Matematika dan statistik — rencana"] --> A["Analisis bioinformatika — rencana"]
-    M --> A
-    D --> A
-    A --> G["Genomik, struktur, dan machine learning — rencana"]
-    G --> C["Capstone — rencana"]
+    B["Fondasi biologi"] --> M["Molekuler dan genetika"]
+    M --> P["Python dan pengolahan data"]
+    P --> S["Matematika dan statistik"]
+    S --> A["Analisis bioinformatika"]
+    A --> G["Genomik dan machine learning"]
+    G --> C["Capstone"]
 ```
+
+Diagram menunjukkan rute membaca yang disarankan, bukan ketergantungan teknis mutlak; Python dan biologi juga bisa dipelajari paralel. Analisis bioinformatika, topik lanjutan, dan capstone masih merupakan rencana dalam manifest.
 
 Urutan tahun pada kurikulum adalah pengelompokan tahap belajar, bukan durasi wajib. Topik lanjutan belum tersedia sampai folder dan materinya dibuat.
 
@@ -60,21 +61,17 @@ Urutan tahun pada kurikulum adalah pengelompokan tahap belajar, bukan durasi waj
 
 ```mermaid
 flowchart TD
-    R["Bioinformatics"] --> B["Biology — catatan konsep"]
-    R --> P["Python — latihan yang dapat dijalankan"]
-    R --> D["Daily — jurnal dan tautan materi"]
-    R --> N["News — ringkasan paper dan arsip"]
-    R --> S["scripts — kurikulum dan generator"]
-    R --> W["GitHub Actions — pemicu pembaruan"]
-    S --> D
-    S --> N
-    W --> S
+    W["GitHub Actions"] --> S["scripts: generator dan kurikulum"]
+    S --> M["Materi: Biology, Python, Mathematics"]
+    M --> D["Daily: jurnal dan tautan"]
+    D --> N["News: paper dan arsip"]
 ```
 
 | Lokasi | Isi dan cara menggunakannya |
 |---|---|
 | [`Biology/`](Biology/) | Materi sejarah, sel, molekuler, genetika, biokimia, protein, enzim, metabolisme, evolusi, dan taksonomi. |
-| [`Python/`](Python/README.md) | Tujuh latihan awal: intro, komentar, variabel, tipe data, string, operator, dan control flow. |
+| [`Python/`](Python/README.md) | Dari tujuh latihan dasar sampai fungsi, koleksi, loop, OOP, exception, dan comprehension. |
+| [`Mathematics/`](Mathematics/) | Aljabar, statistik deskriptif, probabilitas, dan matriks dengan contoh data biologis. |
 | [`Daily/LATEST.md`](Daily/LATEST.md) | Pintu masuk ke update harian terbaru; arsip per tanggal berada di `Daily/`. |
 | [`News/LATEST.md`](News/LATEST.md) | Tautan paper dan arsip ringkasan berbasis abstrak. |
 | [`scripts/curriculum.json`](scripts/curriculum.json) | Sumber status dan urutan topik yang digunakan otomatisasi. |
@@ -207,7 +204,9 @@ flowchart TD
     K --> N["Cari paper di PubMed; fallback Europe PMC"]
     N --> R["Rangkum abstrak jika tersedia"]
     R --> O["Tulis materi, jurnal, berita, dan indeks"]
-    O --> C["Commit dan push ke main"]
+    O --> Q{"Render Markdown, Mermaid,<br/>rumus, dan tautan lolos?"}
+    Q -->|"Tidak"| F
+    Q -->|"Ya"| C["Commit dan push ke main"]
 ```
 
 Jika seluruh topik sudah tersedia, proses melewati pembuatan materi dan tetap mencoba memperbarui ringkasan paper. Kegagalan pembuatan kode tidak selalu menggagalkan materi; lihat apakah `main.py` benar-benar ada. Validasi struktur dan eksekusi contoh **bukan verifikasi ilmiah otomatis**.
@@ -222,7 +221,7 @@ Jika seluruh topik sudah tersedia, proses melewati pembuatan materi dan tetap me
 | Input manual `topics` | Jumlah topik per run, dibatasi 1–5. |
 | Input manual `force` | Memproses ulang tanggal yang sama; dapat menimpa jurnal/ringkasan tanggal tersebut. |
 
-**Perhatian:** menjalankan `scripts/daily_update.py` bukan preview read-only. Skrip memanggil layanan eksternal, menulis berkas, men-stage seluruh perubahan, dan membuat commit. `--no-push` hanya menonaktifkan push, bukan penulisan atau commit. Gunakan checkout bersih yang terpisah bila perlu menjalankannya lokal.
+**Perhatian:** menjalankan `scripts/daily_update.py` bukan preview read-only. Skrip memanggil layanan eksternal, menulis berkas, merender seluruh Markdown untuk memeriksa Mermaid/rumus/tautan pada desktop dan mobile, lalu men-stage perubahan dan membuat commit hanya jika pemeriksaan lolos. `--no-push` hanya menonaktifkan push, bukan penulisan atau commit. Gunakan checkout bersih yang terpisah bila perlu menjalankannya lokal.
 
 <a id="bagian-7"></a>
 

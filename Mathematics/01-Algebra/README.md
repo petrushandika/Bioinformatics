@@ -1,5 +1,37 @@
 # Aljabar Dasar untuk Bioinformatika
 
+[Halaman utama](../../README.md) · [Statistics →](../02-Statistics/README.md)
+
+Dari jumlah basa hingga pengenceran DNA, aljabar membantu mengubah pertanyaan biologis menjadi perhitungan yang dapat diperiksa. Bab ini menghubungkan simbol, satuan, fungsi, dan rasio dengan contoh Python.
+
+**Bekal awal:** Operasi hitung dasar dan pembagian pecahan.
+
+**Target praktik:** Hitung GC dan volume pengenceran, lalu jelaskan domain serta satuan hasilnya.
+
+<details>
+<summary>Daftar isi — konsep, contoh, dan latihan</summary>
+
+- [Tujuan Pembelajaran](#materi-tujuan-pembelajaran)
+- [Konsep Utama](#materi-konsep-utama)
+  - [1. Mengapa Aljabar Diperlukan?](#materi-1-mengapa-aljabar-diperlukan)
+  - [2. Variabel, Konstanta, Ekspresi, dan Persamaan](#materi-2-variabel-konstanta-ekspresi-dan-persamaan)
+  - [3. Operasi Aljabar dan Penyederhanaan](#materi-3-operasi-aljabar-dan-penyederhanaan)
+  - [4. Persamaan Linear dan Pengubahan Rumus](#materi-4-persamaan-linear-dan-pengubahan-rumus)
+  - [5. Fungsi dan Model Matematis](#materi-5-fungsi-dan-model-matematis)
+  - [6. Pangkat, Pertumbuhan Eksponensial, dan Logaritma](#materi-6-pangkat-pertumbuhan-eksponensial-dan-logaritma)
+  - [7. Vektor dan Matriks](#materi-7-vektor-dan-matriks)
+- [Tabel dan Diagram](#materi-tabel-dan-diagram)
+- [Contoh Konkret](#materi-contoh-konkret)
+- [Hubungan dengan Bioinformatika](#materi-hubungan-dengan-bioinformatika)
+- [Ringkasan](#materi-ringkasan)
+- [Pertanyaan Latihan](#materi-pertanyaan-latihan)
+- [Bacaan Lanjutan](#materi-bacaan-lanjutan)
+- [Contoh Kode](#materi-contoh-kode)
+
+</details>
+
+<a id="materi-tujuan-pembelajaran"></a>
+
 ## Tujuan Pembelajaran
 
 Setelah mempelajari materi ini, mahasiswa diharapkan mampu:
@@ -10,7 +42,11 @@ Setelah mempelajari materi ini, mahasiswa diharapkan mampu:
 - Menggunakan vektor dan matriks untuk merepresentasikan data bioinformatika.
 - Menerapkan operasi aljabar melalui Python dengan memperhatikan satuan, batas domain, dan interpretasi biologis.
 
+<a id="materi-konsep-utama"></a>
+
 ## Konsep Utama
+
+<a id="materi-1-mengapa-aljabar-diperlukan"></a>
 
 ### 1. Mengapa Aljabar Diperlukan?
 
@@ -30,7 +66,10 @@ Aljabar membantu kita memisahkan tiga hal:
 2. **Model**, yaitu hubungan matematis yang digunakan.
 3. **Interpretasi**, yaitu makna hasil dalam konteks biologis.
 
-Hasil hitungan yang benar belum tentu memiliki interpretasi biologis yang benar. Definisi variabel dan asumsi model harus selalu diperiksa.
+> [!IMPORTANT]
+> Hasil hitungan yang benar belum tentu memiliki interpretasi biologis yang benar. Definisi variabel dan asumsi model harus selalu diperiksa.
+
+<a id="materi-2-variabel-konstanta-ekspresi-dan-persamaan"></a>
 
 ### 2. Variabel, Konstanta, Ekspresi, dan Persamaan
 
@@ -57,6 +96,8 @@ m=C\times V
 $$
 
 menghasilkan massa $m$ dalam ng. Menjumlahkan besaran dengan satuan tidak sejenis, misalnya massa dan volume, tidak memiliki makna fisik langsung.
+
+<a id="materi-3-operasi-aljabar-dan-penyederhanaan"></a>
 
 ### 3. Operasi Aljabar dan Penyederhanaan
 
@@ -102,6 +143,8 @@ $$
 pencoretan faktor $a$ hanya sah jika $a\neq 0$, dan penyebut juga mensyaratkan $c\neq 0$. Sebaliknya, suku penjumlahan tidak boleh dicoret begitu saja pada $\frac{a+b}{a}$.
 
 Dalam Python, perkalian harus ditulis dengan `*`, sedangkan pangkat menggunakan `**`, bukan `^`. Operator `^` pada bilangan bulat adalah operasi XOR bit, bukan pemangkatan.
+
+<a id="materi-4-persamaan-linear-dan-pengubahan-rumus"></a>
 
 ### 4. Persamaan Linear dan Pengubahan Rumus
 
@@ -155,6 +198,8 @@ Dengan mengurangkan persamaan pertama dari persamaan kedua, diperoleh $x=4$, lal
 
 Sistem persamaan linear dapat memiliki satu solusi, tidak memiliki solusi, atau memiliki banyak solusi. Banyaknya persamaan saja tidak menjamin adanya solusi tunggal; hubungan antarpersamaan juga menentukan.
 
+<a id="materi-5-fungsi-dan-model-matematis"></a>
+
 ### 5. Fungsi dan Model Matematis
 
 Fungsi adalah aturan yang menghubungkan setiap masukan yang diperbolehkan dengan tepat satu keluaran. Notasinya:
@@ -191,6 +236,8 @@ def konsentrasi_dari_sinyal(sinyal, kemiringan, intersep):
 ```
 
 Jika hasilnya negatif, jangan langsung menganggap konsentrasi biologis benar-benar negatif. Periksa sinyal latar, kalibrasi, dan rentang valid model.
+
+<a id="materi-6-pangkat-pertumbuhan-eksponensial-dan-logaritma"></a>
 
 ### 6. Pangkat, Pertumbuhan Eksponensial, dan Logaritma
 
@@ -244,6 +291,8 @@ Nilai $\log_2\mathrm{FC}=1$ berarti peningkatan dua kali lipat, sedangkan $-1$ b
 
 Logaritma nol tidak terdefinisi. Penambahan *pseudocount*, misalnya mengganti rasio dengan $(x+1)/(y+1)$, dapat menghindari masalah perhitungan, tetapi mengubah hasil—terutama pada nilai kecil. Itu bukan solusi netral untuk semua analisis.
 
+<a id="materi-7-vektor-dan-matriks"></a>
+
 ### 7. Vektor dan Matriks
 
 **Vektor** adalah kumpulan nilai yang memiliki urutan. Misalnya, jumlah reads untuk tiga gen dalam satu sampel:
@@ -278,6 +327,8 @@ print(dikalikan)   # [240, 160, 400]
 
 Perkalian matriks juga berbeda dari perkalian per elemen. Perkalian matriks berukuran $m\times n$ dengan matriks $n\times p$ menghasilkan matriks $m\times p$.
 
+<a id="materi-tabel-dan-diagram"></a>
+
 ## Tabel dan Diagram
 
 Tabel berikut memperlihatkan hubungan konsep aljabar dengan penggunaannya.
@@ -304,6 +355,8 @@ flowchart TD
     F -->|Ya| G["Interpretasi biologis"]
     G --> H["Catat asumsi dan batasan"]
 ```
+
+<a id="materi-contoh-konkret"></a>
 
 ## Contoh Konkret
 
@@ -385,6 +438,8 @@ print(log2(proporsi_p / proporsi_k))  # 1.0
 
 Contoh ini hanya mengajarkan penskalaan berdasarkan total reads. Normalisasi RNA-seq nyata memerlukan perhatian terhadap komposisi pustaka dan rancangan eksperimen. Rasio ini juga tidak membuktikan perubahan jumlah absolut molekul atau signifikansi statistik.
 
+<a id="materi-hubungan-dengan-bioinformatika"></a>
+
 ## Hubungan dengan Bioinformatika
 
 Aljabar menjadi dasar beberapa pekerjaan utama:
@@ -399,11 +454,15 @@ Keterampilan Python yang telah dipelajari mendukung semua kegiatan ini. Dictiona
 
 Namun, kode yang berjalan tanpa error belum menjamin modelnya tepat. Pemeriksaan matematis dan biologis tetap diperlukan.
 
+<a id="materi-ringkasan"></a>
+
 ## Ringkasan
 
 Aljabar mengubah pertanyaan biologis menjadi hubungan kuantitatif yang dapat dihitung. Variabel mewakili besaran, persamaan menyatakan kesetaraan, dan fungsi memetakan masukan ke keluaran. Pangkat dan logaritma membantu menjelaskan perubahan multiplikatif, sedangkan vektor dan matriks menyediakan struktur untuk data berskala besar.
 
 Kebiasaan terpenting adalah mendefinisikan variabel, menjaga konsistensi satuan, memeriksa penyebut dan domain, serta membedakan hasil hitungan dari kesimpulan biologis. Python mempercepat perhitungan, tetapi tidak menggantikan pemeriksaan tersebut.
+
+<a id="materi-pertanyaan-latihan"></a>
 
 ## Pertanyaan Latihan
 
@@ -412,6 +471,8 @@ Kebiasaan terpenting adalah mendefinisikan variabel, menjaga konsistensi satuan,
 3. Anda memiliki stok DNA $80\ \mathrm{ng}/\mu\mathrm{L}$. Berapa volume stok dan pelarut yang diperlukan untuk membuat $40\ \mu\mathrm{L}$ larutan berkonsentrasi $10\ \mathrm{ng}/\mu\mathrm{L}$?
 4. Nilai ekspresi ternormalisasi suatu gen adalah 25 pada kontrol dan 100 pada perlakuan. Hitung fold change dan $\log_2$ fold change. Mengapa perhitungan langsung bermasalah jika kontrol bernilai nol?
 5. Buat dictionary berisi jumlah reads untuk tiga gen. Gunakan list comprehension atau dictionary comprehension untuk membagi setiap jumlah dengan total reads. Verifikasi bahwa jumlah proporsinya mendekati 1, dan jelaskan mengapa operasi `list * 2` bukan perkalian skalar vektor.
+
+<a id="materi-bacaan-lanjutan"></a>
 
 ## Bacaan Lanjutan
 
@@ -422,6 +483,8 @@ Kebiasaan terpenting adalah mendefinisikan variabel, menjaga konsistensi satuan,
 
 ---
 
+<a id="materi-contoh-kode"></a>
+
 ## Contoh Kode
 
 Jalankan: `python Mathematics/01-Algebra/main.py`
@@ -429,7 +492,21 @@ Jalankan: `python Mathematics/01-Algebra/main.py`
 <details><summary>Contoh output</summary>
 
 ```text
-============================
+ALJABAR DASAR UNTUK BIOINFORMATIKA
+Kategori: Mathematics | Data contoh sintetis
+
+================================================================
+1. Variabel, ekspresi, dan kandungan GC
+================================================================
+DNA: ATGCGCATATGC
+L = 12 basa; n_G = 3; n_C = 3
+GC = (n_G + n_C) / L × 100 = 50.00%
+Interpretasi: persentase posisi yang mengandung G atau C.
+Asumsi: semua posisi diketahui; tidak ada basa ambigu seperti N.
+
+================================================================
+2. Urutan operasi dan penyederhanaan
+================================================================
 2 + 3 × 4 = 14; (2 + 3) × 4 = 20
 Untuk x = 4: 2(x + 3) + x = 18; 3x + 6 = 18
 Kesamaan umum berasal dari sifat distributif dan suku sejenis.
@@ -481,7 +558,14 @@ CPM mengoreksi ukuran pustaka, bukan panjang gen atau bias komposisi.
 Perubahan ini deskriptif, bukan bukti signifikansi statistik.
 
 ================================================================
-7. Batas domain
+7. Batas domain dan pemeriksaan hasil
+================================================================
+Contoh input yang ditolak: Log2 fold change memerlukan dua nilai positif.
+Contoh input yang ditolak: Sekuens DNA tidak boleh kosong: L harus > 0.
+Pemeriksaan berhasil: total CPM setiap sampel = 1.000.000.
+Nilai nol memerlukan strategi eksplisit sebelum memakai logaritma.
+Pseudocount dapat dipakai, tetapi pilihannya memengaruhi interpretasi.
+Kesimpulan: periksa data, model, satuan, domain, dan makna biologis.
 ```
 
 </details>

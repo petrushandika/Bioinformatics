@@ -1,5 +1,38 @@
 # Dictionary & Set dalam Python
 
+[Halaman utama](../../../README.md) · [Indeks Python](../../README.md) · [← List-Tuple](../10-List-Tuple/README.md) · [Loop →](../12-Loop/README.md)
+
+Ketika posisi bukan penanda terbaik, gunakan identitas sebagai kunci atau kumpulkan elemen unik. Bab ini mengaitkan dictionary dengan hitungan basa dan set dengan perbandingan daftar gen.
+
+**Bekal awal:** List, tuple, serta konsep nilai yang dapat berubah.
+
+**Target praktik:** Hitung frekuensi basa dan jelaskan perbedaan irisan, gabungan, serta selisih gen.
+
+<details>
+<summary>Daftar isi — konsep, contoh, dan latihan</summary>
+
+- [Tujuan Pembelajaran](#materi-tujuan-pembelajaran)
+- [Konsep Utama](#materi-konsep-utama)
+  - [1. Mengapa Memerlukan Dictionary dan Set?](#materi-1-mengapa-memerlukan-dictionary-dan-set)
+  - [2. Dictionary: Pasangan Kunci dan Nilai](#materi-2-dictionary-pasangan-kunci-dan-nilai)
+  - [3. Menambah, Memperbarui, dan Menghapus Data](#materi-3-menambah-memperbarui-dan-menghapus-data)
+  - [4. Iterasi dan Pemeriksaan Keanggotaan](#materi-4-iterasi-dan-pemeriksaan-keanggotaan)
+  - [5. Set: Kumpulan Elemen Unik](#materi-5-set-kumpulan-elemen-unik)
+  - [6. Operasi Himpunan](#materi-6-operasi-himpunan)
+  - [7. Hashability dan Efisiensi](#materi-7-hashability-dan-efisiensi)
+  - [8. Comprehension dan Struktur Bersarang](#materi-8-comprehension-dan-struktur-bersarang)
+- [Tabel dan Diagram](#materi-tabel-dan-diagram)
+- [Contoh Konkret](#materi-contoh-konkret)
+- [Hubungan dengan Bioinformatika](#materi-hubungan-dengan-bioinformatika)
+- [Ringkasan](#materi-ringkasan)
+- [Pertanyaan Latihan](#materi-pertanyaan-latihan)
+- [Bacaan Lanjutan](#materi-bacaan-lanjutan)
+- [Contoh Kode](#materi-contoh-kode)
+
+</details>
+
+<a id="materi-tujuan-pembelajaran"></a>
+
 ## Tujuan Pembelajaran
 
 Setelah mempelajari materi ini, mahasiswa diharapkan mampu:
@@ -10,7 +43,11 @@ Setelah mempelajari materi ini, mahasiswa diharapkan mampu:
 - Menerapkan dictionary dan set dalam penghitungan nukleotida, pengelompokan taksonomi, serta perbandingan daftar gen.
 - Mengenali kesalahan umum terkait kunci, elemen unik, urutan, dan objek yang dapat digunakan dalam dictionary atau set.
 
+<a id="materi-konsep-utama"></a>
+
 ## Konsep Utama
+
+<a id="materi-1-mengapa-memerlukan-dictionary-dan-set"></a>
 
 ### 1. Mengapa Memerlukan Dictionary dan Set?
 
@@ -43,6 +80,8 @@ sekuens_teramati = {"seq_A", "seq_B", "seq_C"}
 
 Intinya, **dictionary menyatakan pemetaan**, sedangkan **set menyatakan keanggotaan dalam suatu himpunan**.
 
+<a id="materi-2-dictionary-pasangan-kunci-dan-nilai"></a>
+
 ### 2. Dictionary: Pasangan Kunci dan Nilai
 
 Dictionary atau `dict` menyimpan pasangan **kunci** (*key*) dan **nilai** (*value*). Setiap kunci bersifat unik dan menunjuk ke satu nilai.
@@ -72,6 +111,8 @@ print(gen.get("fungsi", "Belum diketahui"))  # Belum diketahui
 ```
 
 Gunakan akses langsung ketika kunci wajib tersedia, sehingga kekurangan data segera terdeteksi. Gunakan `.get()` ketika nilai yang hilang memang perlu ditangani secara eksplisit.
+
+<a id="materi-3-menambah-memperbarui-dan-menghapus-data"></a>
 
 ### 3. Menambah, Memperbarui, dan Menghapus Data
 
@@ -111,6 +152,8 @@ print(data)  # {'GEN_A': 15}
 
 Nilai terakhir menggantikan nilai sebelumnya. Ini penting ketika membaca berkas: identitas yang berulang dapat menyebabkan data tertimpa tanpa peringatan.
 
+<a id="materi-4-iterasi-dan-pemeriksaan-keanggotaan"></a>
+
 ### 4. Iterasi dan Pemeriksaan Keanggotaan
 
 Operator `in` pada dictionary memeriksa **kunci**, bukan nilai:
@@ -138,7 +181,8 @@ for identitas, ukuran in panjang.items():
 
 Metode `.keys()`, `.values()`, dan `.items()` menyediakan tampilan kunci, nilai, serta pasangan kunci–nilai.
 
-Pada Python 3.7 dan sesudahnya, dictionary menjamin urutan penyisipan. Namun, urutan tersebut **bukan urutan terurut otomatis**. Jika diperlukan urutan alfabetis:
+> [!NOTE]
+> Pada Python 3.7 dan sesudahnya, dictionary menjamin urutan penyisipan. Namun, urutan tersebut **bukan urutan terurut otomatis**. Jika diperlukan urutan alfabetis:
 
 ```python
 for identitas in sorted(panjang):
@@ -146,6 +190,8 @@ for identitas in sorted(panjang):
 ```
 
 Hindari menambah atau menghapus kunci saat sedang mengiterasi dictionary yang sama. Jika perlu menyaring data, sering kali lebih jelas membuat dictionary baru.
+
+<a id="materi-5-set-kumpulan-elemen-unik"></a>
 
 ### 5. Set: Kumpulan Elemen Unik
 
@@ -189,6 +235,8 @@ gen_unik.remove("GEN_A")
 
 Konversi list menjadi set menghilangkan informasi **jumlah kemunculan dan urutan**. Karena itu, set tidak cocok jika frekuensi pengamatan masih diperlukan.
 
+<a id="materi-6-operasi-himpunan"></a>
+
 ### 6. Operasi Himpunan
 
 Misalkan dua sampel memiliki daftar gen berikut:
@@ -230,6 +278,8 @@ print(gen_target <= sampel_a)  # True
 
 Gunakan `<` untuk subset sejati, yaitu subset yang tidak sama dengan set pembanding. Metode `.isdisjoint()` memeriksa apakah dua set tidak memiliki elemen bersama.
 
+<a id="materi-7-hashability-dan-efisiensi"></a>
+
 ### 7. Hashability dan Efisiensi
 
 Dictionary dan set menggunakan mekanisme *hashing*. Karena itu, kunci dictionary dan elemen set harus **hashable**, yaitu memiliki nilai hash yang stabil selama masa hidup objek serta mengikuti aturan kesetaraan yang konsisten.
@@ -251,6 +301,8 @@ lokasi = {
 Tuple tersebut dapat menjadi kunci karena berisi string dan bilangan. Tuple yang berisi list tidak dapat digunakan dengan cara yang sama. Sebaliknya, **nilai dictionary** boleh berupa list, dictionary lain, atau objek lainnya.
 
 Untuk data yang sesuai, pencarian keanggotaan pada dictionary dan set memiliki kompleksitas waktu rata-rata $O(1)$, sedangkan pencarian pada list umumnya $O(n)$. Ini bukan jaminan bahwa setiap operasi selalu memerlukan waktu tetap; kondisi terburuk dan biaya menghitung hash tetap perlu dipertimbangkan.
+
+<a id="materi-8-comprehension-dan-struktur-bersarang"></a>
 
 ### 8. Comprehension dan Struktur Bersarang
 
@@ -288,6 +340,8 @@ print(anotasi["GEN_A"]["jalur"])  # glikolisis
 
 Struktur ini praktis untuk data kecil. Untuk data besar atau analisis tabular, alat lain seperti basis data atau pustaka pengolahan tabel mungkin lebih sesuai.
 
+<a id="materi-tabel-dan-diagram"></a>
+
 ## Tabel dan Diagram
 
 | Aspek | List | Tuple | Dictionary | Set |
@@ -311,6 +365,8 @@ flowchart TD
     F -->|Ya| G["List"]
     F -->|Tidak| H["Tuple"]
 ```
+
+<a id="materi-contoh-konkret"></a>
 
 ## Contoh Konkret
 
@@ -369,6 +425,8 @@ def baca_gen_unik(nama_berkas):
 
 Fungsi ini menganggap setiap baris tidak kosong berisi satu identitas gen. Baris judul atau komentar belum ditangani. Jika berkas memuat keduanya, aturan pembacaan perlu diperluas.
 
+<a id="materi-hubungan-dengan-bioinformatika"></a>
+
 ## Hubungan dengan Bioinformatika
 
 **Pemetaan identitas dan anotasi.** Dictionary dapat menghubungkan ID sekuens dengan panjang, organisme asal, atau informasi fungsi. Jika satu gen memiliki beberapa anotasi, gunakan list atau set sebagai nilainya, bukan mengulang kunci yang sama.
@@ -383,6 +441,8 @@ Fungsi ini menganggap setiap baris tidak kosong berisi satu identitas gen. Baris
 
 Pada semua penerapan tersebut, samakan sistem identitas sebelum membandingkan data. Dua nama berbeda dapat merujuk pada entitas yang sama, sementara nama yang sama dapat ambigu.
 
+<a id="materi-ringkasan"></a>
+
 ## Ringkasan
 
 - Dictionary menyimpan pasangan kunci–nilai dengan kunci unik; set menyimpan elemen unik.
@@ -391,6 +451,8 @@ Pada semua penerapan tersebut, samakan sistem identitas sebelum membandingkan da
 - Dictionary mempertahankan urutan penyisipan, sedangkan urutan set tidak dijamin.
 - `.get()`, `.items()`, `.add()`, serta operasi `|`, `&`, `-`, dan `^` merupakan alat dasar yang penting.
 - Pemilihan struktur data harus mempertimbangkan informasi yang tidak boleh hilang, terutama urutan, frekuensi, dan hubungan antarobjek.
+
+<a id="materi-pertanyaan-latihan"></a>
 
 ## Pertanyaan Latihan
 
@@ -404,6 +466,8 @@ Pada semua penerapan tersebut, samakan sistem identitas sebelum membandingkan da
 
 5. Tulis fungsi yang menerima list identitas gen dan mengembalikan dictionary frekuensi kemunculannya. Mengapa mengubah list menjadi set terlebih dahulu tidak tepat untuk tugas ini?
 
+<a id="materi-bacaan-lanjutan"></a>
+
 ## Bacaan Lanjutan
 
 - **Dokumentasi resmi Python — Python Tutorial, “Data Structures”**: pengenalan dictionary, set, comprehension, dan teknik iterasi.
@@ -414,6 +478,8 @@ Pada semua penerapan tersebut, samakan sistem identitas sebelum membandingkan da
 
 ---
 
+<a id="materi-contoh-kode"></a>
+
 ## Contoh Kode
 
 Jalankan: `python Python/01-Basics/11-Dict-Set/main.py`
@@ -421,6 +487,14 @@ Jalankan: `python Python/01-Basics/11-Dict-Set/main.py`
 <details><summary>Contoh output</summary>
 
 ```text
+DICTIONARY & SET DALAM PYTHON
+
+=== 1. Memilih list, tuple, dictionary, atau set ===
+List: urutan dapat diubah dan duplikasi dipertahankan: ['GEN_A', 'GEN_B', 'GEN_A']
+Tuple: urutan tetap; elemen tidak dapat diganti: ('kromosom_1', 100, 250)
+Dictionary: memetakan kunci ke nilai: {'GEN_A': 900, 'GEN_B': 750}
+Set: menyimpan elemen unik: ['GEN_A', 'GEN_B']
+Panjang GEN_A melalui kunci: 900
 Apakah GEN_B termasuk gen unik? True
 sorted(set) menghasilkan list terurut untuk tampilan konsisten.
 Set sendiri tidak memiliki jaminan urutan atau akses indeks.
@@ -472,7 +546,15 @@ Apakah gen bersama merupakan subset A? True
 Apakah A dan B tidak beririsan? False
 
 === 6. Kesalahan umum: kunci, elemen, dan hashability ===
-KeyError: gen[0] mencari kunci 0, bukan pas
+KeyError: gen[0] mencari kunci 0, bukan pasangan pertama.
+KeyError: remove() gagal untuk elemen yang tidak tersedia.
+TypeError: list tidak hashable, sehingga tidak bisa menjadi elemen set.
+TypeError: list juga tidak bisa menjadi kunci dictionary.
+Tuple berisi string dan integer dapat menjadi kunci: {('kromosom_1', 100): 'GEN_A'}
+Nilai dictionary boleh berupa list: {'gen': ['GEN_A', 'GEN_B']}
+Tidak semua tuple hashable: tuple yang memuat list tetap tidak hashable.
+
+Ringkasan: dict untuk pemetaan; set untuk keunikan dan operasi himpunan.
 ```
 
 </details>

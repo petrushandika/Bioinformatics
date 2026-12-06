@@ -4,15 +4,28 @@
 
 [Beranda](../../README.md) · [← Protein](../06-Protein/README.md) · [Metabolisme →](../08-Metabolism/README.md)
 
+> **Inti bab:** Parameter kinetika bermakna dalam model dan kondisi eksperimennya; jangan otomatis menyamakan Kₘ dengan afinitas.
+
 <details>
 <summary>Daftar isi</summary>
 
 - [Gambaran dan Cara Belajar](#bagian-1)
 - [Tujuan Pembelajaran](#bagian-2)
 - [Konsep Utama](#bagian-3)
+  - [1. Enzim sebagai katalis biologis](#konsep-1)
+  - [2. Energi aktivasi dan kesetimbangan](#konsep-2)
+  - [3. Sisi aktif, spesifisitas, dan kofaktor](#konsep-3)
+  - [4. Klasifikasi reaksi enzim](#konsep-4)
+  - [5. Laju awal dan model Michaelis–Menten](#konsep-5)
+  - [6. Menafsirkan $K_m$, $k_{\text{cat}}$, dan efisiensi katalitik](#konsep-6)
+  - [7. Faktor yang memengaruhi aktivitas](#konsep-7)
+  - [8. Inhibisi dan regulasi alosterik](#konsep-8)
+  - [9. Mengukur dan menganalisis kinetika](#konsep-9)
 - [Peta Analisis Kinetika](#bagian-4)
 - [Ringkasan Konsep](#bagian-5)
 - [Contoh Konkret](#bagian-6)
+  - [Menghitung laju dan bilangan pergantian](#konsep-10)
+  - [Enzim dalam pencernaan](#konsep-11)
 - [Hubungan dengan Bioinformatika](#bagian-7)
 - [Ringkasan](#bagian-8)
 - [Pertanyaan Latihan](#bagian-9)
@@ -41,6 +54,8 @@ Setelah mempelajari materi ini, mahasiswa diharapkan mampu:
 
 ## Konsep Utama
 
+<a id="konsep-1"></a>
+
 ### 1. Enzim sebagai katalis biologis
 
 **Enzim adalah katalis biologis yang mempercepat reaksi kimia tanpa dikonsumsi secara bersih dalam reaksi tersebut.** Sebagian besar enzim berupa protein, tetapi beberapa molekul RNA juga memiliki aktivitas katalitik dan disebut **ribozim**.
@@ -57,6 +72,8 @@ Enzim memungkinkan reaksi metabolisme berlangsung cukup cepat pada kondisi sel. 
 
 Enzim bukan sumber energi bagi reaksi. Jika suatu proses memerlukan masukan energi, proses tersebut harus digabungkan dengan reaksi yang menyediakan energi, misalnya hidrolisis ATP.
 
+<a id="konsep-2"></a>
+
 ### 2. Energi aktivasi dan kesetimbangan
 
 Agar bereaksi, molekul perlu melewati **keadaan transisi**, yaitu konfigurasi berenergi tinggi di sepanjang jalur reaksi. Hambatan menuju keadaan ini disebut energi aktivasi; dalam pembahasan termodinamika, sering dinyatakan sebagai energi bebas aktivasi, $\Delta G^\ddagger$.
@@ -70,6 +87,8 @@ Enzim mempercepat reaksi dengan menyediakan jalur yang memiliki hambatan aktivas
 - Menggunakan ion logam untuk membantu pemindahan muatan atau penataan substrat.
 
 **Enzim tidak mengubah perubahan energi bebas keseluruhan reaksi, $\Delta G$, maupun konstanta kesetimbangannya.** Enzim mempercepat tercapainya kesetimbangan, bukan menggeser posisi kesetimbangan. Untuk reaksi reversibel, enzim mempercepat reaksi maju dan balik.
+
+<a id="konsep-3"></a>
 
 ### 3. Sisi aktif, spesifisitas, dan kofaktor
 
@@ -85,6 +104,8 @@ Sebagian enzim memerlukan komponen nonprotein:
 
 Banyak koenzim berasal dari vitamin. Namun, tidak semua enzim membutuhkan kofaktor, dan keberadaan kofaktor saja tidak menjamin bahwa enzim aktif.
 
+<a id="konsep-4"></a>
+
 ### 4. Klasifikasi reaksi enzim
 
 Sistem **Enzyme Commission atau EC** mengelompokkan aktivitas enzim berdasarkan reaksi yang dikatalisis. Terdapat tujuh kelas utama: oksidoreduktase, transferase, hidrolase, liase, isomerase, ligase, dan translokase.
@@ -92,6 +113,8 @@ Sistem **Enzyme Commission atau EC** mengelompokkan aktivitas enzim berdasarkan 
 Sebagai contoh, hidrolase mengatalisis pemutusan ikatan menggunakan air, sedangkan transferase memindahkan gugus kimia antarmolekul.
 
 Nomor EC menggambarkan **jenis aktivitas**, bukan identitas unik suatu gen atau protein. Protein dengan urutan berbeda dapat memiliki aktivitas EC yang sama. Sebaliknya, satu protein dapat memiliki lebih dari satu aktivitas katalitik.
+
+<a id="konsep-5"></a>
 
 ### 5. Laju awal dan model Michaelis–Menten
 
@@ -126,6 +149,8 @@ Tiga daerah penting pada kurva Michaelis–Menten adalah:
 
 Kejenuhan terjadi karena sebagian besar sisi aktif sedang terisi, bukan karena substrat berhenti berinteraksi dengan enzim.
 
+<a id="konsep-6"></a>
+
 ### 6. Menafsirkan $K_m$, $k_{\text{cat}}$, dan efisiensi katalitik
 
 Untuk mekanisme sederhana di atas:
@@ -152,6 +177,8 @@ $$
 
 disebut **efisiensi katalitik**, biasanya dinyatakan dalam $\mathrm{M^{-1}s^{-1}}$. Rasio ini berguna untuk membandingkan pemrosesan substrat pada konsentrasi rendah. Perbandingan harus menggunakan kondisi eksperimen yang sebanding.
 
+<a id="konsep-7"></a>
+
 ### 7. Faktor yang memengaruhi aktivitas
 
 **Konsentrasi enzim.** Jika substrat mencukupi, peningkatan jumlah enzim aktif meningkatkan $V_{\max}$ secara proporsional. Dalam model ideal, $K_m$ tidak berubah.
@@ -164,6 +191,8 @@ disebut **efisiensi katalitik**, biasanya dinyatakan dalam $\mathrm{M^{-1}s^{-1}
 
 Karena itu, laporan aktivitas enzim sebaiknya mencantumkan suhu, pH, komposisi penyangga, konsentrasi substrat, dan metode pengukuran.
 
+<a id="konsep-8"></a>
+
 ### 8. Inhibisi dan regulasi alosterik
 
 **Inhibitor** menurunkan aktivitas enzim. Pada inhibisi reversibel, inhibitor dapat berasosiasi dan terlepas kembali. Pola utamanya meliputi kompetitif, unkompetitif, dan campuran.
@@ -175,6 +204,8 @@ Inhibisi nonkompetitif murni merupakan kasus khusus inhibisi campuran: inhibitor
 Pada **regulasi alosterik**, pengikatan molekul regulator memengaruhi aktivitas melalui perubahan keadaan konformasi. Efeknya dapat berupa aktivasi maupun inhibisi. Sebagian enzim alosterik menunjukkan kurva laju berbentuk sigmoid akibat kooperativitas, tetapi tidak semuanya.
 
 Jika kinetika tidak mengikuti Michaelis–Menten, konsentrasi substrat pada setengah laju maksimum sering dilaporkan sebagai $K_{0,5}$, bukan langsung dianggap sebagai $K_m$.
+
+<a id="konsep-9"></a>
 
 ### 9. Mengukur dan menganalisis kinetika
 
@@ -224,6 +255,8 @@ Pola tersebut harus ditentukan dari data, bukan hanya dari lokasi pengikatan inh
 
 ## Contoh Konkret
 
+<a id="konsep-10"></a>
+
 ### Menghitung laju dan bilangan pergantian
 
 Suatu enzim mengikuti kinetika Michaelis–Menten dengan:
@@ -257,6 +290,8 @@ $$
 \frac{5}{0{,}002}
 =2.500\ \mathrm{M^{-1}s^{-1}}
 $$
+
+<a id="konsep-11"></a>
 
 ### Enzim dalam pencernaan
 

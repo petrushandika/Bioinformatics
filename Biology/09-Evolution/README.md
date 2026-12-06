@@ -4,16 +4,30 @@
 
 [Beranda](../../README.md) · [← Metabolisme](../08-Metabolism/README.md) · [Taksonomi →](../10-Taxonomy/README.md)
 
+> **Inti bab:** Evolusi tidak selalu adaptif: seleksi, hanyutan, mutasi, dan aliran gen berkontribusi pada perubahan populasi.
+
 <details>
 <summary>Daftar isi</summary>
 
 - [Gambaran dan Cara Belajar](#bagian-1)
 - [Tujuan Pembelajaran](#bagian-2)
 - [Konsep Utama](#bagian-3)
+  - [1. Apa yang Dimaksud dengan Evolusi?](#konsep-1)
+  - [2. Sumber Variasi: Dari DNA ke Fenotipe](#konsep-2)
+  - [3. Seleksi Alam dan Kebugaran Biologis](#konsep-3)
+  - [4. Evolusi Tidak Hanya Disebabkan oleh Seleksi](#konsep-4)
+  - [5. Prinsip Hardy–Weinberg sebagai Model Pembanding](#konsep-5)
+  - [6. Adaptasi, Keterbatasan, dan Kompromi](#konsep-6)
+  - [7. Spesiasi dan Kekerabatan Evolusioner](#konsep-7)
 - [Peta Mekanisme Evolusi](#bagian-4)
 - [Tabel Mekanisme Evolusi](#bagian-5)
 - [Contoh Konkret](#bagian-6)
+  - [1. Resistansi Antibiotik pada Bakteri](#konsep-8)
+  - [2. Persistensi Laktase pada Manusia](#konsep-9)
 - [Hubungan dengan Bioinformatika](#bagian-7)
+  - [Perbandingan Sekuens dan Filogenetika](#konsep-10)
+  - [Deteksi Seleksi pada Gen](#konsep-11)
+  - [Alur Analisis Sederhana](#konsep-12)
 - [Ringkasan](#bagian-8)
 - [Pertanyaan Latihan](#bagian-9)
 - [Bacaan Lanjutan](#bagian-10)
@@ -42,6 +56,8 @@ Setelah mempelajari materi ini, mahasiswa diharapkan mampu:
 
 ## Konsep Utama
 
+<a id="konsep-1"></a>
+
 ### 1. Apa yang Dimaksud dengan Evolusi?
 
 **Evolusi biologis** adalah perubahan karakteristik terwariskan suatu populasi dari generasi ke generasi. Dalam genetika populasi, perubahan ini sering diukur sebagai **perubahan frekuensi alel**, yaitu proporsi suatu alel di antara seluruh salinan gen pada lokus tertentu.
@@ -51,6 +67,8 @@ Misalkan sebuah populasi tumbuhan memiliki dua alel pada suatu lokus: **A** dan 
 **Individu tumbuh dan berkembang, sedangkan populasi berevolusi.** Seekor hewan dapat mengalami perubahan fisiologis selama hidupnya, tetapi perubahan tersebut belum tentu diwariskan. Sebagai contoh, peningkatan massa otot akibat latihan bukan dengan sendirinya perubahan evolusioner.
 
 Evolusi juga tidak memiliki tujuan akhir. Organisme tidak secara otomatis berevolusi menjadi lebih besar, lebih kompleks, atau “lebih sempurna”. Keuntungan suatu sifat bergantung pada lingkungan dan dapat berubah ketika kondisi lingkungan berubah.
+
+<a id="konsep-2"></a>
 
 ### 2. Sumber Variasi: Dari DNA ke Fenotipe
 
@@ -70,6 +88,8 @@ Dampak mutasi bergantung pada konteks. Mutasi dapat bersifat merugikan, menguntu
 Mutasi juga dapat terjadi pada daerah pengatur ekspresi gen. Karena itu, evolusi fenotipe tidak hanya berasal dari perubahan struktur protein, tetapi juga perubahan **kapan, di mana, dan seberapa banyak gen diekspresikan**.
 
 Penting: mutasi tidak muncul karena organisme “membutuhkannya”. Mutasi bersifat acak terhadap kebutuhan adaptif, walaupun peluang mutasi tidak seragam di seluruh genom.
+
+<a id="konsep-3"></a>
 
 ### 3. Seleksi Alam dan Kebugaran Biologis
 
@@ -92,6 +112,8 @@ Beberapa pola seleksi meliputi:
 
 **Seleksi seksual** berkaitan dengan perbedaan keberhasilan memperoleh pasangan atau membuahi. Sifat yang meningkatkan peluang kawin dapat terseleksi meskipun menimbulkan biaya bagi kelangsungan hidup.
 
+<a id="konsep-4"></a>
+
 ### 4. Evolusi Tidak Hanya Disebabkan oleh Seleksi
 
 **Hanyutan genetik** atau *genetic drift* adalah perubahan frekuensi alel akibat proses pengambilan sampel secara acak antargenerasi. Tidak semua individu menyumbangkan keturunan dalam jumlah yang sama, bahkan ketika perbedaan tersebut tidak berkaitan dengan sifat adaptif.
@@ -106,6 +128,8 @@ Dua situasi penting adalah:
 **Aliran gen** memasukkan alel dari populasi lain. Proses ini sering mengurangi perbedaan genetik antarpopulasi, tetapi juga dapat memasukkan alel yang membantu adaptasi lokal.
 
 Mutasi, seleksi, hanyutan, dan aliran gen dapat berlangsung bersamaan. Karena itu, frekuensi suatu alel yang meningkat tidak otomatis membuktikan bahwa alel tersebut menguntungkan.
+
+<a id="konsep-5"></a>
 
 ### 5. Prinsip Hardy–Weinberg sebagai Model Pembanding
 
@@ -133,6 +157,8 @@ Sebagai ilustrasi, jika $p=0{,}7$ dan $q=0{,}3$, frekuensi genotipe yang diharap
 
 Penyimpangan dari proporsi ini dapat menjadi petunjuk adanya proses biologis, struktur populasi, atau kesalahan data. Namun, penyimpangan **bukan bukti tunggal seleksi**. Perkawinan sekerabat, misalnya, dapat mengubah proporsi genotipe tanpa langsung mengubah frekuensi alel.
 
+<a id="konsep-6"></a>
+
 ### 6. Adaptasi, Keterbatasan, dan Kompromi
 
 **Adaptasi** adalah sifat terwariskan yang meningkatkan kebugaran dalam lingkungan tertentu dan terbentuk melalui seleksi alam. Istilah ini juga digunakan untuk proses terbentuknya sifat tersebut.
@@ -147,6 +173,8 @@ Seleksi tidak menghasilkan rancangan sempurna karena dibatasi oleh:
 - Kompromi antara fungsi yang berbeda.
 
 Contohnya, peningkatan kestabilan protein tidak selalu disertai peningkatan aktivitas katalitik. Dalam kondisi tertentu, fleksibilitas yang membantu katalisis justru dapat mengurangi kestabilan. Evolusi protein berlangsung dalam batas hubungan struktur, fungsi, dan biaya biologis tersebut.
+
+<a id="konsep-7"></a>
 
 ### 7. Spesiasi dan Kekerabatan Evolusioner
 
@@ -194,6 +222,8 @@ flowchart TD
 
 ## Contoh Konkret
 
+<a id="konsep-8"></a>
+
 ### 1. Resistansi Antibiotik pada Bakteri
 
 Dalam populasi bakteri, sebagian sel dapat memiliki mutasi atau gen yang menyebabkan resistansi sebelum paparan antibiotik. Gen resistansi juga dapat diperoleh melalui transfer gen horizontal.
@@ -209,6 +239,8 @@ Mekanismenya dapat berupa:
 
 Ini menghubungkan evolusi dengan struktur protein dan kinetika enzim. Antibiotik tidak “mengajari” bakteri menjadi kebal; antibiotik menjadi tekanan seleksi. Dalam lingkungan tanpa antibiotik, sebagian mekanisme resistansi dapat menimbulkan biaya kebugaran, tetapi biaya tersebut bergantung pada mekanisme dan latar belakang genetik.
 
+<a id="konsep-9"></a>
+
 ### 2. Persistensi Laktase pada Manusia
 
 Laktase adalah enzim yang memecah laktosa. Pada banyak manusia, ekspresinya menurun setelah masa kanak-kanak. Pada sebagian populasi, varian pengatur di sekitar lokus **LCT** mempertahankan ekspresi laktase hingga dewasa.
@@ -223,6 +255,8 @@ Persistensi laktase tidak berarti semua orang yang dapat mengonsumsi produk susu
 
 Bioinformatika memungkinkan pengujian hipotesis evolusi menggunakan data molekuler.
 
+<a id="konsep-10"></a>
+
 ### Perbandingan Sekuens dan Filogenetika
 
 Sekuens DNA atau protein disejajarkan untuk mengenali posisi yang bersesuaian secara evolusioner. Dari pola perubahan tersebut, peneliti menginferensikan pohon filogenetik menggunakan model evolusi.
@@ -234,6 +268,8 @@ Sekuens DNA atau protein disejajarkan untuk mengenali posisi yang bersesuaian se
 
 Pembedaan ini penting ketika memprediksi fungsi protein. Ortolog sering mempertahankan fungsi serupa, tetapi kesamaan fungsi tetap perlu diuji. Pohon satu gen juga tidak selalu sama dengan pohon spesies karena duplikasi, kehilangan gen, transfer horizontal, atau proses pewarisan lainnya.
 
+<a id="konsep-11"></a>
+
 ### Deteksi Seleksi pada Gen
 
 Pada gen pengode protein, peneliti dapat membandingkan laju substitusi nonsinonim dan sinonim melalui rasio $d_N/d_S$:
@@ -243,6 +279,8 @@ Pada gen pengode protein, peneliti dapat membandingkan laju substitusi nonsinoni
 - $d_N/d_S>1$: dapat mendukung seleksi positif.
 
 Interpretasinya memerlukan kehati-hatian. Hasil bergantung pada kualitas penyelarasan, model, dan apakah analisis dilakukan pada seluruh gen, cabang, atau posisi tertentu. Rasio ini bukan diagnosis otomatis seleksi.
+
+<a id="konsep-12"></a>
 
 ### Alur Analisis Sederhana
 

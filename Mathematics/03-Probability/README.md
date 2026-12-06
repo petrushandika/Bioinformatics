@@ -1,5 +1,38 @@
 # Probabilitas & Distribusi
 
+[Halaman utama](../../README.md) · [← Statistics](../02-Statistics/README.md) · [Linear-Algebra →](../04-Linear-Algebra/README.md)
+
+Probabilitas membantu menjelaskan hasil yang belum pasti, bukan sekadar merangkum data yang sudah terkumpul. Mulai dari kejadian sederhana, lanjutkan ke Bayes dan pemilihan distribusi untuk contoh biologis.
+
+**Bekal awal:** Proporsi, rata-rata, dan varians dari Statistika Deskriptif.
+
+**Target praktik:** Bedakan peluang hasil uji positif dari peluang kondisi biologis setelah hasil positif.
+
+<details>
+<summary>Daftar isi — konsep, contoh, dan latihan</summary>
+
+- [Tujuan Pembelajaran](#materi-tujuan-pembelajaran)
+- [Konsep Utama](#materi-konsep-utama)
+  - [1. Dari Statistika Deskriptif ke Probabilitas](#materi-1-dari-statistika-deskriptif-ke-probabilitas)
+  - [2. Ruang Sampel, Kejadian, dan Aturan Dasar](#materi-2-ruang-sampel-kejadian-dan-aturan-dasar)
+  - [3. Probabilitas Bersyarat dan Independensi](#materi-3-probabilitas-bersyarat-dan-independensi)
+  - [4. Teorema Bayes](#materi-4-teorema-bayes)
+  - [5. Variabel Acak dan Distribusi](#materi-5-variabel-acak-dan-distribusi)
+  - [6. Nilai Harapan dan Varians](#materi-6-nilai-harapan-dan-varians)
+  - [7. Distribusi Diskret: Bernoulli, Binomial, dan Poisson](#materi-7-distribusi-diskret-bernoulli-binomial-dan-poisson)
+  - [8. Distribusi Normal](#materi-8-distribusi-normal)
+- [Tabel dan Diagram](#materi-tabel-dan-diagram)
+- [Contoh Konkret](#materi-contoh-konkret)
+- [Hubungan dengan Bioinformatika](#materi-hubungan-dengan-bioinformatika)
+- [Ringkasan](#materi-ringkasan)
+- [Pertanyaan Latihan](#materi-pertanyaan-latihan)
+- [Bacaan Lanjutan](#materi-bacaan-lanjutan)
+- [Contoh Kode](#materi-contoh-kode)
+
+</details>
+
+<a id="materi-tujuan-pembelajaran"></a>
+
 ## Tujuan Pembelajaran
 
 Setelah mempelajari materi ini, mahasiswa diharapkan mampu:
@@ -10,7 +43,11 @@ Setelah mempelajari materi ini, mahasiswa diharapkan mampu:
 - Memilih dan menghitung probabilitas menggunakan distribusi Bernoulli, binomial, Poisson, dan normal.
 - Menerapkan konsep probabilitas dalam contoh bioinformatika menggunakan Python serta mengevaluasi asumsi modelnya.
 
+<a id="materi-konsep-utama"></a>
+
 ## Konsep Utama
+
+<a id="materi-1-dari-statistika-deskriptif-ke-probabilitas"></a>
 
 ### 1. Dari Statistika Deskriptif ke Probabilitas
 
@@ -24,6 +61,8 @@ Perbedaannya dapat diringkas sebagai berikut:
 Model probabilistik bukan salinan sempurna sistem biologis. Model menyederhanakan proses nyata melalui asumsi yang perlu diperiksa.
 
 Dalam bioinformatika, sumber ketidakpastian mencakup pengambilan sampel, variasi biologis, dan kesalahan pengukuran atau pembacaan sekuens.
+
+<a id="materi-2-ruang-sampel-kejadian-dan-aturan-dasar"></a>
 
 ### 2. Ruang Sampel, Kejadian, dan Aturan Dasar
 
@@ -70,7 +109,10 @@ P(E)=\frac{\text{jumlah hasil yang termasuk }E}
 {\text{jumlah seluruh hasil}}
 $$
 
-Namun, basa DNA tidak selalu memiliki frekuensi yang sama. Karena itu, rumus hitung sederhana tersebut hanya berlaku jika asumsi kesamaan peluang memang digunakan.
+> [!NOTE]
+> Namun, basa DNA tidak selalu memiliki frekuensi yang sama. Karena itu, rumus hitung sederhana tersebut hanya berlaku jika asumsi kesamaan peluang memang digunakan.
+
+<a id="materi-3-probabilitas-bersyarat-dan-independensi"></a>
 
 ### 3. Probabilitas Bersyarat dan Independensi
 
@@ -100,6 +142,8 @@ Jika $P(B)>0$, kondisi ini setara dengan $P(A\mid B)=P(A)$.
 
 Dalam analisis sekuens, asumsi independensi antarposisi sering digunakan sebagai pendekatan awal. Akan tetapi, motif, struktur kodon, dan komposisi lokal dapat menimbulkan ketergantungan antarposisi.
 
+<a id="materi-4-teorema-bayes"></a>
+
 ### 4. Teorema Bayes
 
 Teorema Bayes menghubungkan probabilitas bersyarat dalam dua arah:
@@ -123,6 +167,8 @@ P(D)=P(D\mid H)P(H)+P(D\mid H^c)P(H^c)
 $$
 
 Hal penting: $P(D\mid H)$ umumnya **tidak sama** dengan $P(H\mid D)$. Sebagai contoh, peluang hasil uji positif pada sampel yang benar-benar mengandung target berbeda dari peluang target benar-benar ada setelah hasil uji positif diperoleh.
+
+<a id="materi-5-variabel-acak-dan-distribusi"></a>
 
 ### 5. Variabel Acak dan Distribusi
 
@@ -152,6 +198,8 @@ Keduanya memiliki **fungsi distribusi kumulatif**:
 $$
 F(x)=P(X\leq x)
 $$
+
+<a id="materi-6-nilai-harapan-dan-varians"></a>
 
 ### 6. Nilai Harapan dan Varians
 
@@ -184,6 +232,8 @@ E[X+Y]=E[X]+E[Y]
 $$
 
 Sifat ini tidak memerlukan independensi. Sebaliknya, penjumlahan varians menjadi $\operatorname{Var}(X)+\operatorname{Var}(Y)$ memerlukan kovarians nol; independensi merupakan kondisi yang cukup untuk itu.
+
+<a id="materi-7-distribusi-diskret-bernoulli-binomial-dan-poisson"></a>
 
 ### 7. Distribusi Diskret: Bernoulli, Binomial, dan Poisson
 
@@ -231,6 +281,8 @@ Proses Poisson sederhana mengasumsikan laju konstan dan kejadian pada interval t
 
 Kesamaan nilai harapan dan varians merupakan ciri penting. Jika data hitungan menunjukkan varians jauh lebih besar daripada rata-rata, model Poisson sederhana mungkin kurang memadai.
 
+<a id="materi-8-distribusi-normal"></a>
+
 ### 8. Distribusi Normal
 
 Distribusi normal merupakan distribusi kontinu yang simetris di sekitar rata-rata:
@@ -255,6 +307,8 @@ $$
 Jika $X$ berdistribusi normal, maka $Z$ mengikuti normal standar dengan rata-rata nol dan varians satu.
 
 Distribusi normal penting antara lain karena teorema limit pusat: dalam kondisi tertentu, distribusi rata-rata dari banyak pengamatan independen dengan varians terbatas mendekati normal ketika ukuran sampel meningkat. Ini **bukan** berarti semua data biologis mentah berdistribusi normal.
+
+<a id="materi-tabel-dan-diagram"></a>
 
 ## Tabel dan Diagram
 
@@ -283,6 +337,8 @@ flowchart TD
     H --> J
     I --> J
 ```
+
+<a id="materi-contoh-konkret"></a>
 
 ## Contoh Konkret
 
@@ -347,6 +403,8 @@ $$
 
 Jadi, probabilitas target ada setelah hasil positif sekitar $16{,}1\%$, bukan $95\%$. Probabilitas awal yang rendah membuat hasil positif palsu tetap berpengaruh besar. Angka ini hanya ilustrasi matematis, bukan karakteristik suatu uji tertentu.
 
+<a id="materi-hubungan-dengan-bioinformatika"></a>
+
 ## Hubungan dengan Bioinformatika
 
 ### Model Latar Belakang Sekuens
@@ -371,6 +429,8 @@ Poisson merupakan titik awal untuk memahami data hitungan. Namun, hitungan RNA-s
 
 Probabilitas mendasari penilaian varian, pengenalan motif, dan klasifikasi sekuens. Nilai probabilitas harus ditafsirkan bersama asumsi model, kualitas data, dan konteks biologis. Model yang menghasilkan perhitungan benar tetap dapat memberi kesimpulan menyesatkan jika asumsi dasarnya tidak sesuai.
 
+<a id="materi-ringkasan"></a>
+
 ## Ringkasan
 
 - Probabilitas menggambarkan ketidakpastian melalui ruang sampel dan kejadian.
@@ -379,6 +439,8 @@ Probabilitas mendasari penilaian varian, pengenalan motif, dan klasifikasi sekue
 - Distribusi diskret menggunakan massa probabilitas, sedangkan distribusi kontinu menggunakan kepadatan dan peluang interval.
 - Bernoulli, binomial, Poisson, dan normal sesuai untuk bentuk pengamatan serta asumsi yang berbeda.
 - Dalam bioinformatika, memeriksa independensi, keseragaman peluang, dan penyebaran data sama pentingnya dengan menghitung rumus.
+
+<a id="materi-pertanyaan-latihan"></a>
 
 ## Pertanyaan Latihan
 
@@ -392,6 +454,8 @@ Probabilitas mendasari penilaian varian, pengenalan motif, dan klasifikasi sekue
 
 5. Dalam uji hipotetis, probabilitas awal target ada adalah $0{,}10$, sensitivitas $0{,}90$, dan peluang positif palsu $0{,}05$. Hitung probabilitas target ada setelah hasil positif. Bandingkan dengan contoh pada materi dan jelaskan pengaruh prior.
 
+<a id="materi-bacaan-lanjutan"></a>
+
 ## Bacaan Lanjutan
 
 - **OpenStax, *Introductory Statistics*.** Pengantar probabilitas, variabel acak, dan distribusi untuk pemula.
@@ -402,6 +466,8 @@ Probabilitas mendasari penilaian varian, pengenalan motif, dan klasifikasi sekue
 
 ---
 
+<a id="materi-contoh-kode"></a>
+
 ## Contoh Kode
 
 Jalankan: `python Mathematics/03-Probability/main.py`
@@ -409,7 +475,16 @@ Jalankan: `python Mathematics/03-Probability/main.py`
 <details><summary>Contoh output</summary>
 
 ```text
-n F) = 0.70
+PROBABILITAS & DISTRIBUSI — Mathematics
+Contoh deterministik; seluruh angka dihitung tanpa simulasi acak.
+
+=== 1. Ruang sampel dan aturan dasar ===
+Ruang sampel satu basa: {A, C, G, T}
+Model peluang: {'A': 0.3, 'C': 0.2, 'G': 0.2, 'T': 0.3}; total = 1.00
+E = purin {A, G}; F = basa GC {C, G}
+P(E) = 0.50
+P(E komplemen) = 1 - P(E) = 0.50
+P(E atau F) = P(E) + P(F) - P(E dan F) = 0.70
 P(E | F) = P(E dan F) / P(F) = 0.50
 Aturan perkalian: P(E | F)P(F) = 0.20
 P(E dan F) = 0.20, sedangkan P(E)P(F) = 0.20.
@@ -469,7 +544,13 @@ Simpangan baku = akar varians = 5.0 ng/uL.
 
 === 7. Memilih model dan memeriksa asumsi ===
 - Bernoulli: satu hasil biner; binomial: jumlah sukses dalam n percobaan.
-- Poisson: hitungan kejadi
+- Poisson: hitungan kejadian per interval; normal: pengukuran kontinu.
+- DNA nyata dapat memiliki komposisi berbeda dan ketergantungan antarposisi.
+- Binomial dapat gagal jika peluang berubah atau posisi saling bergantung.
+- Pengelompokan kesalahan dapat membuat varians melebihi rata-rata Poisson.
+- Normal simetris dan mendukung nilai negatif: periksa kecocokan biologis.
+- Data kecil di sini hanya ilustrasi, bukan estimasi populasi yang andal.
+- Bandingkan model dengan data dan pengetahuan biologis sebelum menyimpulkan.
 ```
 
 </details>

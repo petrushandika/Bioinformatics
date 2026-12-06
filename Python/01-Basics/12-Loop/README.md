@@ -1,5 +1,36 @@
 # Loop (For & While) dalam Python
 
+[Halaman utama](../../../README.md) · [Indeks Python](../../README.md) · [← Dict-Set](../11-Dict-Set/README.md) · [OOP →](../13-OOP/README.md)
+
+Satu aturan dapat diterapkan ke banyak basa, record, atau sampel melalui perulangan. Ikuti contoh dari penelusuran iterable hingga pencarian motif yang memperhatikan batas indeks.
+
+**Bekal awal:** String, list, dictionary, dan percabangan; kembali ke contoh File I/O sesudah bab ini.
+
+**Target praktik:** Pilih for atau while, lalu pastikan setiap loop dapat berhenti dengan benar.
+
+<details>
+<summary>Daftar isi — konsep, contoh, dan latihan</summary>
+
+- [Tujuan Pembelajaran](#materi-tujuan-pembelajaran)
+- [Konsep Utama](#materi-konsep-utama)
+  - [1. Mengapa membutuhkan loop?](#materi-1-mengapa-membutuhkan-loop)
+  - [2. Loop `for`: menelusuri elemen suatu iterable](#materi-2-loop-for-menelusuri-elemen-suatu-iterable)
+  - [3. Menggunakan `range()` dan `enumerate()`](#materi-3-menggunakan-range-dan-enumerate)
+  - [4. Loop `while`: mengulang selama kondisi benar](#materi-4-loop-while-mengulang-selama-kondisi-benar)
+  - [5. Mengendalikan loop dengan `break`, `continue`, dan `else`](#materi-5-mengendalikan-loop-dengan-break-continue-dan-else)
+  - [6. Akumulator dan loop bersarang](#materi-6-akumulator-dan-loop-bersarang)
+- [Tabel dan Diagram](#materi-tabel-dan-diagram)
+- [Contoh Konkret](#materi-contoh-konkret)
+- [Hubungan dengan Bioinformatika](#materi-hubungan-dengan-bioinformatika)
+- [Ringkasan](#materi-ringkasan)
+- [Pertanyaan Latihan](#materi-pertanyaan-latihan)
+- [Bacaan Lanjutan](#materi-bacaan-lanjutan)
+- [Contoh Kode](#materi-contoh-kode)
+
+</details>
+
+<a id="materi-tujuan-pembelajaran"></a>
+
 ## Tujuan Pembelajaran
 
 Setelah mempelajari materi ini, mahasiswa mampu:
@@ -10,7 +41,11 @@ Setelah mempelajari materi ini, mahasiswa mampu:
 4. Mengenali kesalahan umum, seperti loop tak berujung dan kekeliruan batas indeks.
 5. Menerapkan loop untuk tugas bioinformatika sederhana, seperti menghitung komposisi basa dan mencari motif DNA.
 
+<a id="materi-konsep-utama"></a>
+
 ## Konsep Utama
+
+<a id="materi-1-mengapa-membutuhkan-loop"></a>
 
 ### 1. Mengapa membutuhkan loop?
 
@@ -47,6 +82,8 @@ print("Selesai")         # Dijalankan setelah loop selesai
 
 Indentasi bukan sekadar penataan tampilan, tetapi bagian dari sintaks Python.
 
+<a id="materi-2-loop-for-menelusuri-elemen-suatu-iterable"></a>
+
 ### 2. Loop `for`: menelusuri elemen suatu iterable
 
 Loop `for` digunakan untuk mengambil elemen dari suatu **iterable**, yaitu objek yang dapat ditelusuri satu per satu. Contohnya adalah string, list, tuple, dictionary, set, objek berkas, dan `range`.
@@ -80,6 +117,8 @@ for nama, panjang in panjang_gen.items():
 ```
 
 Dictionary mempertahankan urutan penyisipan pada Python modern. Sebaliknya, jangan mengandalkan urutan iterasi set karena set tidak menjamin urutan penyisipan.
+
+<a id="materi-3-menggunakan-range-dan-enumerate"></a>
 
 ### 3. Menggunakan `range()` dan `enumerate()`
 
@@ -132,7 +171,10 @@ for posisi, basa in enumerate(dna, start=1):
     print(posisi, basa)
 ```
 
-Namun, `start=1` hanya mengubah nomor yang dihasilkan `enumerate()`, bukan aturan pengindeksan string Python.
+> [!NOTE]
+> Namun, `start=1` hanya mengubah nomor yang dihasilkan `enumerate()`, bukan aturan pengindeksan string Python.
+
+<a id="materi-4-loop-while-mengulang-selama-kondisi-benar"></a>
 
 ### 4. Loop `while`: mengulang selama kondisi benar
 
@@ -167,6 +209,8 @@ Gunakan `while` ketika penghentian lebih mudah dinyatakan sebagai kondisi, misal
 **Loop tak berujung** dapat terjadi jika kondisi terus benar. Contohnya, tanpa `hitungan += 1`, nilai `hitungan` pada kode tadi tetap nol.
 
 Bentuk `while True` juga dapat digunakan secara sengaja, tetapi biasanya memerlukan `break` sebagai jalan keluar.
+
+<a id="materi-5-mengendalikan-loop-dengan-break-continue-dan-else"></a>
 
 ### 5. Mengendalikan loop dengan `break`, `continue`, dan `else`
 
@@ -206,6 +250,8 @@ else:
 
 `else` tersebut merupakan pasangan loop, bukan pasangan `if`. Pada `for`, penyelesaian normal terjadi ketika iterable habis. Pada `while`, penyelesaian normal terjadi ketika kondisi menjadi salah. Iterable kosong juga dapat membuat bagian `else` dijalankan.
 
+<a id="materi-6-akumulator-dan-loop-bersarang"></a>
+
 ### 6. Akumulator dan loop bersarang
 
 **Akumulator** menyimpan hasil sementara yang diperbarui sepanjang perulangan.
@@ -236,6 +282,8 @@ Loop bagian dalam dijalankan ulang untuk setiap elemen loop bagian luar. Dalam l
 
 Perhatikan jumlah operasi: membandingkan setiap elemen dari dua koleksi berukuran $n$ dan $m$ dapat memerlukan $n \times m$ perbandingan.
 
+<a id="materi-tabel-dan-diagram"></a>
+
 ## Tabel dan Diagram
 
 | Aspek | `for` | `while` |
@@ -260,6 +308,8 @@ flowchart TD
 ```
 
 Pembaruan `i` membuat kondisi akhirnya salah. Jika langkah tersebut dihilangkan, loop pada diagram tidak akan mencapai akhir.
+
+<a id="materi-contoh-konkret"></a>
 
 ## Contoh Konkret
 
@@ -362,6 +412,8 @@ Pada FASTA yang valid, setiap record diawali satu header sehingga jumlah header 
 
 Pendekatan ini membaca berkas secara bertahap, bukan memuat seluruh isinya sekaligus. Ingat bahwa satu sekuens FASTA dapat tersebar pada beberapa baris.
 
+<a id="materi-hubungan-dengan-bioinformatika"></a>
+
 ## Hubungan dengan Bioinformatika
 
 Loop merupakan dasar berbagai kegiatan pengolahan data biologis:
@@ -381,6 +433,8 @@ Untuk pemula, biasakan juga langkah berikut:
 3. **Hindari mengubah ukuran koleksi saat menelusurinya.** Untuk penyaringan, buat koleksi hasil baru.
 4. **Perhatikan efisiensi.** Loop bersarang dapat menjadi mahal untuk data besar; fungsi bawaan atau pustaka khusus mungkin lebih sesuai.
 
+<a id="materi-ringkasan"></a>
+
 ## Ringkasan
 
 - Loop menjalankan blok kode berulang kali; indentasi menentukan blok yang diulang.
@@ -390,6 +444,8 @@ Untuk pemula, biasakan juga langkah berikut:
 - `else` pada loop dijalankan ketika loop selesai tanpa `break`.
 - Akumulator digunakan untuk membangun hasil secara bertahap.
 - Dalam bioinformatika, validasi simbol, batas indeks, dan interpretasi biologis sama pentingnya dengan sintaks.
+
+<a id="materi-pertanyaan-latihan"></a>
 
 ## Pertanyaan Latihan
 
@@ -404,6 +460,8 @@ Untuk pemula, biasakan juga langkah berikut:
    ```
 5. Gunakan loop untuk menemukan seluruh motif `"AAA"` dalam `"AAAAA"`, termasuk kemunculan tumpang tindih. Laporkan hasil dalam indeks berbasis nol dan posisi berbasis satu.
 
+<a id="materi-bacaan-lanjutan"></a>
+
 ## Bacaan Lanjutan
 
 - **Dokumentasi resmi Python — The Python Tutorial:** bagian *More Control Flow Tools*, terutama `for`, `range()`, `break`, `continue`, dan `else` pada loop.
@@ -413,6 +471,8 @@ Untuk pemula, biasakan juga langkah berikut:
 - **Dokumentasi Biopython — Tutorial & Cookbook:** pengenalan pembacaan dan pengolahan record sekuens menggunakan Python.
 
 ---
+
+<a id="materi-contoh-kode"></a>
 
 ## Contoh Kode
 
@@ -518,7 +578,11 @@ DNA gabungan: ATGCATGA
 - for: menelusuri iterable, bukan hanya mengulang sejumlah angka.
 - while: mengulang selama kondisi bernilai True.
 - continue: lewati sisa iterasi; break: hentikan loop terdekat.
-- Indeks tera
+- Indeks terakhir adalah len(data) - 1, bukan len(data).
+- Untuk akses elemen, enumerate() sering lebih aman daripada indeks.
+- Perbarui pengendali while di setiap jalur, termasuk sebelum continue.
+- Dictionary mempertahankan urutan penyisipan; set tidak menjaminnya.
+Selesai: seluruh contoh memakai data tertanam dan loop terbatas.
 ```
 
 </details>

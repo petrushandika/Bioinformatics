@@ -1,5 +1,38 @@
 # Statistika Deskriptif
 
+[Halaman utama](../../README.md) · [← Algebra](../01-Algebra/README.md) · [Probability →](../03-Probability/README.md)
+
+Bagaimana merangkum banyak pengukuran tanpa kehilangan konteksnya? Pelajari pusat, penyebaran, dan pencilan melalui data konsentrasi DNA, lalu bandingkan perhitungan manual dengan Python.
+
+**Bekal awal:** Rasio dan operasi aljabar sederhana dari bab Aljabar.
+
+**Target praktik:** Pilih ringkasan yang sesuai untuk data, bukan hanya menghitung rata-rata.
+
+<details>
+<summary>Daftar isi — konsep, contoh, dan latihan</summary>
+
+- [Tujuan Pembelajaran](#materi-tujuan-pembelajaran)
+- [Konsep Utama](#materi-konsep-utama)
+  - [1. Apa itu statistika deskriptif?](#materi-1-apa-itu-statistika-deskriptif)
+  - [2. Unit pengamatan, variabel, dan jenis data](#materi-2-unit-pengamatan-variabel-dan-jenis-data)
+  - [3. Frekuensi dan proporsi](#materi-3-frekuensi-dan-proporsi)
+  - [4. Ukuran pemusatan](#materi-4-ukuran-pemusatan)
+  - [5. Ukuran penyebaran](#materi-5-ukuran-penyebaran)
+  - [6. Kuartil, persentil, dan pencilan](#materi-6-kuartil-persentil-dan-pencilan)
+  - [7. Bentuk distribusi dan hubungan antarvariabel](#materi-7-bentuk-distribusi-dan-hubungan-antarvariabel)
+  - [8. Kualitas data sebelum perhitungan](#materi-8-kualitas-data-sebelum-perhitungan)
+- [Tabel dan Diagram](#materi-tabel-dan-diagram)
+- [Contoh Konkret](#materi-contoh-konkret)
+- [Hubungan dengan Bioinformatika](#materi-hubungan-dengan-bioinformatika)
+- [Ringkasan](#materi-ringkasan)
+- [Pertanyaan Latihan](#materi-pertanyaan-latihan)
+- [Bacaan Lanjutan](#materi-bacaan-lanjutan)
+- [Contoh Kode](#materi-contoh-kode)
+
+</details>
+
+<a id="materi-tujuan-pembelajaran"></a>
+
 ## Tujuan Pembelajaran
 
 Setelah mempelajari materi ini, Anda diharapkan mampu:
@@ -10,7 +43,11 @@ Setelah mempelajari materi ini, Anda diharapkan mampu:
 - Menggunakan Python untuk menghasilkan ringkasan statistik sederhana.
 - Menerapkan statistika deskriptif pada data bioinformatika dengan memperhatikan satuan, kualitas data, dan konteks biologis.
 
+<a id="materi-konsep-utama"></a>
+
 ## Konsep Utama
+
+<a id="materi-1-apa-itu-statistika-deskriptif"></a>
 
 ### 1. Apa itu statistika deskriptif?
 
@@ -24,6 +61,8 @@ Statistika deskriptif berbeda dari **statistika inferensial**:
 - **Inferensial:** menggunakan sampel dan asumsi tertentu untuk menarik kesimpulan tentang populasi, misalnya melalui interval kepercayaan atau pengujian hipotesis.
 
 Rata-rata dari delapan sampel mendeskripsikan delapan sampel tersebut. Angka itu belum otomatis mewakili seluruh sampel biologis yang mungkin ada.
+
+<a id="materi-2-unit-pengamatan-variabel-dan-jenis-data"></a>
 
 ### 2. Unit pengamatan, variabel, dan jenis data
 
@@ -48,6 +87,8 @@ Satuan dan skala juga penting. Nilai konsentrasi dalam ng/µL tidak boleh langsu
 
 Angka yang hanya berfungsi sebagai label, seperti kode sampel `101`, bukan otomatis variabel numerik yang bermakna untuk dirata-ratakan.
 
+<a id="materi-3-frekuensi-dan-proporsi"></a>
+
 ### 3. Frekuensi dan proporsi
 
 Untuk data kategorik, ringkasan dasar adalah **frekuensi**, yaitu jumlah kemunculan suatu kategori.
@@ -63,6 +104,8 @@ Persentasenya adalah $100p_k\%$.
 Misalnya, jika 6 dari 8 sampel lolos pemeriksaan kualitas, proporsi kelulusannya adalah $6/8 = 0{,}75$, atau 75%.
 
 Penyebut harus dinyatakan dengan jelas. “75% sampel lolos” akan berbeda maknanya jika dihitung dari seluruh sampel atau hanya sampel dengan hasil pemeriksaan yang tersedia.
+
+<a id="materi-4-ukuran-pemusatan"></a>
 
 ### 4. Ukuran pemusatan
 
@@ -93,6 +136,8 @@ Modus adalah nilai atau kategori yang paling sering muncul. Data dapat memiliki 
 
 Pemilihan ukuran pusat harus mengikuti tujuan analisis. Mean tidak selalu lebih baik daripada median, dan sebaliknya.
 
+<a id="materi-5-ukuran-penyebaran"></a>
+
 ### 5. Ukuran penyebaran
 
 Dua kumpulan data dapat memiliki mean sama, tetapi variasi yang sangat berbeda.
@@ -119,7 +164,8 @@ $$
 s^2 = \frac{1}{n-1}\sum_{i=1}^{n}(x_i-\bar{x})^2
 $$
 
-Pembagi $n-1$ berkaitan dengan koreksi bias dalam pendugaan varians populasi, dengan asumsi pengambilan sampel yang sesuai. Perbedaan pembagi ini perlu diperhatikan ketika membandingkan hasil perangkat lunak.
+> [!NOTE]
+> Pembagi $n-1$ berkaitan dengan koreksi bias dalam pendugaan varians populasi, dengan asumsi pengambilan sampel yang sesuai. Perbedaan pembagi ini perlu diperhatikan ketika membandingkan hasil perangkat lunak.
 
 **Simpangan baku**
 
@@ -136,6 +182,8 @@ CV = \frac{s}{\bar{x}}\times 100\%
 $$
 
 CV menyatakan penyebaran relatif. Penggunaannya paling masuk akal untuk besaran dengan nol bermakna dan mean positif yang tidak mendekati nol, misalnya konsentrasi. CV tidak tepat diterapkan sembarangan pada data yang telah dipusatkan atau ditransformasi logaritmik.
+
+<a id="materi-6-kuartil-persentil-dan-pencilan"></a>
 
 ### 6. Kuartil, persentil, dan pencilan
 
@@ -167,6 +215,8 @@ Pencilan bukan otomatis kesalahan. Nilai tersebut dapat berasal dari kesalahan p
 
 Metode perhitungan kuartil tidak tunggal. Untuk sampel kecil, metode interpolasi perangkat lunak dapat menghasilkan nilai berbeda. Karena itu, laporkan metode bila hasil kuartil penting bagi interpretasi.
 
+<a id="materi-7-bentuk-distribusi-dan-hubungan-antarvariabel"></a>
+
 ### 7. Bentuk distribusi dan hubungan antarvariabel
 
 **Distribusi** menjelaskan bagaimana nilai tersebar.
@@ -182,6 +232,8 @@ Untuk dua variabel numerik, kita dapat memeriksa apakah keduanya cenderung menin
 
 Korelasi tidak membuktikan sebab-akibat. Hubungan juga dapat dipengaruhi pencilan, kelompok tersembunyi, atau faktor teknis.
 
+<a id="materi-8-kualitas-data-sebelum-perhitungan"></a>
+
 ### 8. Kualitas data sebelum perhitungan
 
 Ringkasan statistik hanya bermanfaat jika arti datanya jelas. Sebelum menghitung:
@@ -193,6 +245,8 @@ Ringkasan statistik hanya bermanfaat jika arti datanya jelas. Sebelum menghitung
 5. Pisahkan kelompok yang tidak sebanding jika diperlukan.
 
 Nilai hilang tidak boleh otomatis diganti dengan nol. Konsentrasi yang belum diukur berbeda dari konsentrasi terukur sebesar nol.
+
+<a id="materi-tabel-dan-diagram"></a>
 
 ## Tabel dan Diagram
 
@@ -222,6 +276,8 @@ flowchart TD
     H --> I["Tafsirkan konteks biologis"]
     I --> J["Laporkan metode dan batasan"]
 ```
+
+<a id="materi-contoh-konkret"></a>
 
 ## Contoh Konkret
 
@@ -320,6 +376,8 @@ Kode ini menghubungkan materi statistik dengan dictionary dan comprehension yang
 
 Jika nilai 20 diganti menjadi 12, mean turun dari 7 menjadi 6 ng/µL, sementara median tetap 5 ng/µL. Ini memperlihatkan bahwa mean lebih sensitif terhadap perubahan nilai ekstrem.
 
+<a id="materi-hubungan-dengan-bioinformatika"></a>
+
 ## Hubungan dengan Bioinformatika
 
 ### Pemeriksaan kualitas data sekuensing
@@ -354,6 +412,8 @@ Pengukuran teknis berulang pada sampel yang sama tidak setara dengan sampel biol
 
 Karena itu, laporkan unit pengamatan, jumlah replikasi biologis, dan cara merangkum replikasi teknis.
 
+<a id="materi-ringkasan"></a>
+
 ## Ringkasan
 
 - Statistika deskriptif merangkum data yang diamati, bukan otomatis menggeneralisasikannya ke populasi.
@@ -362,6 +422,8 @@ Karena itu, laporkan unit pengamatan, jumlah replikasi biologis, dan cara merang
 - Simpangan baku menggambarkan variasi data, bukan ketidakpastian mean.
 - Pencilan adalah sinyal untuk diperiksa, bukan alasan otomatis untuk menghapus data.
 - Dalam bioinformatika, satuan, normalisasi, nilai hilang, dan unit biologis sangat menentukan interpretasi.
+
+<a id="materi-pertanyaan-latihan"></a>
 
 ## Pertanyaan Latihan
 
@@ -375,6 +437,8 @@ Karena itu, laporkan unit pengamatan, jumlah replikasi biologis, dan cara merang
 
 5. Dua sekuens memiliki panjang 100 dan 900 basa, dengan GC masing-masing 60% dan 40%. Hitung rata-rata sederhana persentase GC dan GC gabungannya. Jelaskan penyebab perbedaannya.
 
+<a id="materi-bacaan-lanjutan"></a>
+
 ## Bacaan Lanjutan
 
 - **OpenStax, *Introductory Statistics*** — pengantar jenis data, ukuran pemusatan, penyebaran, dan penyajian data.
@@ -384,6 +448,8 @@ Karena itu, laporkan unit pengamatan, jumlah replikasi biologis, dan cara merang
 - **Dokumentasi Bioconductor** — penerapan eksplorasi data, normalisasi, dan pemeriksaan kualitas dalam analisis genomik.
 
 ---
+
+<a id="materi-contoh-kode"></a>
 
 ## Contoh Kode
 

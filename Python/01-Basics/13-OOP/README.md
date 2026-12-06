@@ -1,5 +1,38 @@
 # Pemrograman Berorientasi Objek (OOP)
 
+[Halaman utama](../../../README.md) · [Indeks Python](../../README.md) · [← Loop](../12-Loop/README.md) · [Exception →](../14-Exception/README.md)
+
+OOP menyatukan data dengan aturan pengolahannya ketika fungsi dan koleksi mulai sulit dikelola. Contoh sekuens dan sampel menjelaskan objek, pewarisan, serta komposisi tanpa mewajibkan class untuk semua tugas.
+
+**Bekal awal:** Fungsi, dictionary, list, dan loop.
+
+**Target praktik:** Buat objek yang menjaga validitas data dan tentukan kapan fungsi biasa sudah cukup.
+
+<details>
+<summary>Daftar isi — konsep, contoh, dan latihan</summary>
+
+- [Tujuan Pembelajaran](#materi-tujuan-pembelajaran)
+- [Konsep Utama](#materi-konsep-utama)
+  - [1. Mengapa menggunakan OOP?](#materi-1-mengapa-menggunakan-oop)
+  - [2. Class, objek, dan atribut](#materi-2-class-objek-dan-atribut)
+  - [3. `__init__`, `self`, dan method](#materi-3-__init__-self-dan-method)
+  - [4. Enkapsulasi dan validasi](#materi-4-enkapsulasi-dan-validasi)
+  - [5. Pewarisan dan penggunaan `super()`](#materi-5-pewarisan-dan-penggunaan-super)
+  - [6. Polimorfisme dan overriding](#materi-6-polimorfisme-dan-overriding)
+  - [7. Komposisi dan tanggung jawab class](#materi-7-komposisi-dan-tanggung-jawab-class)
+  - [8. Atribut instans dan atribut class](#materi-8-atribut-instans-dan-atribut-class)
+- [Tabel dan Diagram](#materi-tabel-dan-diagram)
+- [Contoh Konkret](#materi-contoh-konkret)
+- [Hubungan dengan Bioinformatika](#materi-hubungan-dengan-bioinformatika)
+- [Ringkasan](#materi-ringkasan)
+- [Pertanyaan Latihan](#materi-pertanyaan-latihan)
+- [Bacaan Lanjutan](#materi-bacaan-lanjutan)
+- [Contoh Kode](#materi-contoh-kode)
+
+</details>
+
+<a id="materi-tujuan-pembelajaran"></a>
+
 ## Tujuan Pembelajaran
 
 Setelah mempelajari materi ini, mahasiswa diharapkan mampu:
@@ -10,7 +43,11 @@ Setelah mempelajari materi ini, mahasiswa diharapkan mampu:
 - Mengenali kesalahan umum dalam penggunaan objek, terutama terkait validasi dan data yang dapat berubah.
 - Menentukan kapan OOP membantu penyusunan program bioinformatika dan kapan fungsi biasa sudah memadai.
 
+<a id="materi-konsep-utama"></a>
+
 ## Konsep Utama
+
+<a id="materi-1-mengapa-menggunakan-oop"></a>
 
 ### 1. Mengapa menggunakan OOP?
 
@@ -31,6 +68,8 @@ Pendekatan ini sah dan sering cukup untuk analisis sederhana. Namun, ketika prog
 - **Perilaku atau operasi**, yang disediakan melalui method.
 
 OOP bukan pengganti seluruh fungsi, list, atau dictionary. Sebaliknya, objek menggunakan struktur-struktur tersebut sebagai bagian dari implementasinya. Program bioinformatika yang baik sering menggabungkan fungsi biasa dengan beberapa class yang memiliki tanggung jawab jelas.
+
+<a id="materi-2-class-objek-dan-atribut"></a>
 
 ### 2. Class, objek, dan atribut
 
@@ -77,6 +116,8 @@ print(sampel_a.kode)  # S01_revisi
 
 Penugasan tersebut tidak menyalin objek. Ini penting ketika objek diteruskan ke fungsi atau disimpan dalam list.
 
+<a id="materi-3-__init__-self-dan-method"></a>
+
 ### 3. `__init__`, `self`, dan method
 
 Method `__init__` dijalankan untuk menginisialisasi objek setelah objek dibuat. Dalam pembelajaran dasar, method ini sering disebut konstruktor, meskipun secara teknis pembuatan objek ditangani oleh `__new__`.
@@ -99,6 +140,8 @@ print(sampel.ringkasan())
 Saat kita memanggil `sampel.ringkasan()`, Python meneruskan objek `sampel` sebagai argumen `self` secara otomatis.
 
 Method mirip dengan fungsi, tetapi terikat pada objek atau class. Method cocok digunakan ketika operasi memerlukan keadaan objek. Sebaliknya, fungsi mandiri tetap sesuai untuk operasi umum yang tidak bergantung pada satu objek tertentu.
+
+<a id="materi-4-enkapsulasi-dan-validasi"></a>
 
 ### 4. Enkapsulasi dan validasi
 
@@ -130,6 +173,8 @@ Pengguna dapat membaca `objek.identitas`, tetapi tidak dapat menggantinya melalu
 
 Validasi saat inisialisasi membantu mencegah objek berada dalam keadaan yang tidak sesuai aturan sejak awal.
 
+<a id="materi-5-pewarisan-dan-penggunaan-super"></a>
+
 ### 5. Pewarisan dan penggunaan `super()`
 
 **Pewarisan** memungkinkan class turunan menggunakan dan memperluas perilaku class induk.
@@ -152,6 +197,8 @@ Pewarisan sebaiknya dipakai jika hubungan **“merupakan jenis dari”** memang 
 
 Klasifikasi organisme yang telah dipelajari sebelumnya dapat membantu memahami gagasan hierarki. Namun, **pewarisan class bukan pewarisan genetik dan bukan representasi otomatis taksonomi biologis**.
 
+<a id="materi-6-polimorfisme-dan-overriding"></a>
+
 ### 6. Polimorfisme dan overriding
 
 **Polimorfisme** memungkinkan objek berbeda digunakan melalui antarmuka yang sama, tetapi menghasilkan perilaku sesuai tipenya.
@@ -171,6 +218,8 @@ Kode tersebut tidak perlu memeriksa tipe setiap objek secara manual.
 
 Dalam Python, polimorfisme juga dapat terjadi tanpa pewarisan langsung. Jika beberapa objek menyediakan method yang dibutuhkan dengan perilaku yang sesuai, objek-objek tersebut dapat digunakan oleh kode yang sama. Pendekatan ini sering disebut *duck typing*.
 
+<a id="materi-7-komposisi-dan-tanggung-jawab-class"></a>
+
 ### 7. Komposisi dan tanggung jawab class
 
 **Komposisi** menyusun objek dari objek lain. Hubungannya adalah **“memiliki”**, bukan “merupakan jenis dari”.
@@ -184,6 +233,8 @@ Sebagai contoh:
 Sampel bukan jenis sekuens, sehingga tidak tepat menjadikan `Sampel` sebagai turunan `Sekuens`.
 
 Usahakan setiap class memiliki tanggung jawab yang terfokus. Class DNA dapat menangani representasi dan operasi dasar sekuens, sedangkan pembacaan berkas atau pelaporan hasil dapat ditangani fungsi atau class lain.
+
+<a id="materi-8-atribut-instans-dan-atribut-class"></a>
 
 ### 8. Atribut instans dan atribut class
 
@@ -199,6 +250,8 @@ class Sampel:
 ```
 
 Jika `rekaman = []` diletakkan pada badan class, semua instans yang menggunakannya akan berbagi list tersebut. Akibatnya, penambahan sekuens pada satu sampel dapat terlihat pada sampel lain.
+
+<a id="materi-tabel-dan-diagram"></a>
 
 ## Tabel dan Diagram
 
@@ -227,6 +280,8 @@ flowchart TD
     E --> I["Hitung GC"]
     E -->|Disimpan dalam| J["Objek Sampel"]
 ```
+
+<a id="materi-contoh-konkret"></a>
 
 ## Contoh Konkret
 
@@ -341,6 +396,8 @@ Simbol DNA tidak valid: ['N']
 
 Penolakan `N` merupakan **keputusan desain model sederhana**, bukan pernyataan bahwa `N` tidak boleh muncul dalam data DNA nyata. Dalam notasi IUPAC, `N` menyatakan basa yang tidak ditentukan. Aplikasi nyata perlu menetapkan apakah simbol ambigu diterima dan bagaimana pengaruhnya terhadap penyebut perhitungan GC.
 
+<a id="materi-hubungan-dengan-bioinformatika"></a>
+
 ## Hubungan dengan Bioinformatika
 
 OOP berguna ketika analisis melibatkan banyak entitas dengan struktur dan perilaku yang konsisten, seperti rekaman sekuens, sampel, fitur genom, atau hasil penyelarasan.
@@ -365,6 +422,8 @@ Identitas yang sama akan menimpa nilai sebelumnya dalam dictionary. Jika duplika
 
 OOP juga memiliki batas. Membuat satu objek Python untuk setiap basa pada genom besar biasanya tidak efisien. Representasi string, array, atau struktur khusus dapat lebih tepat. Pilih abstraksi berdasarkan kebutuhan, bukan karena semua data harus dijadikan class.
 
+<a id="materi-ringkasan"></a>
+
 ## Ringkasan
 
 - OOP menyatukan data dan perilaku melalui objek.
@@ -375,6 +434,8 @@ OOP juga memiliki batas. Membuat satu objek Python untuk setiap basa pada genom 
 - Polimorfisme memungkinkan pemanggilan antarmuka yang sama pada objek berbeda.
 - Desain yang baik tetap mempertimbangkan kesederhanaan, ketepatan biologis, dan efisiensi.
 
+<a id="materi-pertanyaan-latihan"></a>
+
 ## Pertanyaan Latihan
 
 1. Pada objek `DNA("seq01", "ATGC")`, identifikasikan class, objek, atribut, dan method. Jelaskan fungsi `self`.
@@ -382,6 +443,8 @@ OOP juga memiliki batas. Membuat satu objek Python untuk setiap basa pada genom 
 3. Buat class turunan `RNA` yang menerima hanya `A`, `C`, `G`, dan `U`. Gunakan kembali inisialisasi dari `Sekuens` dan uji masukan yang mengandung `T`.
 4. Jelaskan mengapa `Sampel` sebaiknya memiliki kumpulan objek sekuens, bukan mewarisi `DNA`. Apa masalahnya jika list rekaman didefinisikan sebagai atribut class?
 5. Rancang pengujian untuk DNA berhuruf kecil, sekuens kosong, simbol ambigu, dan dua sampel berbeda. Nyatakan hasil atau exception yang diharapkan untuk setiap pengujian.
+
+<a id="materi-bacaan-lanjutan"></a>
 
 ## Bacaan Lanjutan
 
@@ -392,6 +455,8 @@ OOP juga memiliki batas. Membuat satu objek Python untuk setiap basa pada genom 
 - **NCBI — dokumentasi format FASTA**: konteks pengenal rekaman, representasi sekuens, dan simbol basa dalam pertukaran data biologis.
 
 ---
+
+<a id="materi-contoh-kode"></a>
 
 ## Contoh Kode
 

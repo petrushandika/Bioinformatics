@@ -2,7 +2,7 @@
 
 [Kembali ke halaman utama](../README.md)
 
-Latihan di folder ini memperkenalkan sintaks Python sebelum mengolah data biologis. Contoh yang tersedia masih bersifat umum; jangan menganggapnya sebagai pipeline analisis sekuens.
+Mulai dari sintaks dasar, lanjutkan ke fungsi dan struktur data, lalu susun program kecil yang dapat diuji. Latihan 01–07 memakai contoh umum; materi 08–15 menghubungkannya dengan sekuens sintetis dan data biologis ilustratif. Semua contoh adalah bahan belajar, bukan pipeline analisis sekuens siap pakai.
 
 **Navigasi:** [Urutan latihan](#urutan-latihan) · [Menjalankan](#menjalankan) · [Cara berlatih](#cara-berlatih)
 
@@ -10,8 +10,11 @@ Latihan di folder ini memperkenalkan sintaks Python sebelum mengolah data biolog
 
 ```mermaid
 flowchart TD
-    A["Intro"] --> B["Komentar"] --> C["Variabel"]
-    C --> D["Tipe data"] --> E["String"] --> F["Operator"] --> G["Control flow"]
+    A["01–07: Sintaks dan percabangan"] --> B["08–09: Fungsi dan berkas"]
+    B --> C["10–11: Koleksi data"]
+    C --> D["12: Perulangan"]
+    D --> E["13–14: Objek dan exception"]
+    E --> F["15: Transformasi ringkas"]
 ```
 
 | Latihan | Fokus | Perilaku saat dijalankan |
@@ -23,6 +26,22 @@ flowchart TD
 | [05 — String](01-Basics/05-String/main.py) | Index, slice, method, formatting | Mencetak hasil manipulasi teks. |
 | [06 — Operator](01-Basics/06-Operator/main.py) | Aritmetika, perbandingan, logika, membership | Mencetak hasil operasi. |
 | [07 — Control flow](01-Basics/07-Control-Program/main.py) | `if`, `elif`, nested condition, `match` | Meminta input interaktif; masukkan angka valid untuk pertanyaan numerik. |
+
+### Materi lanjutan yang sudah tersedia
+
+| Materi | Praktik utama | Yang perlu diperiksa |
+|---|---|---|
+| [08 — Fungsi & modul](01-Basics/08-Function/README.md) | Fungsi GC yang dapat digunakan ulang | `return` berbeda dari `print()` |
+| [09 — File I/O](01-Basics/09-File-IO/README.md) | CSV, FASTA, dan jalur berkas | Demo skrip memakai memori, bukan berkas nyata |
+| [10 — List & tuple](01-Basics/10-List-Tuple/README.md) | Urutan rekaman sekuens | Mutabilitas, alias, dan salinan |
+| [11 — Dictionary & set](01-Basics/11-Dict-Set/README.md) | Frekuensi basa dan daftar gen | Kunci, keunikan, dan operasi himpunan |
+| [12 — Loop](01-Basics/12-Loop/README.md) | Penelusuran basa dan pencarian motif | Kondisi berhenti dan batas indeks |
+| [13 — OOP](01-Basics/13-OOP/README.md) | Objek sekuens dan sampel | Validasi dan referensi objek |
+| [14 — Exception](01-Basics/14-Exception/README.md) | Penanganan masukan tidak valid | Tangkap jenis kegagalan yang tepat |
+| [15 — Comprehension & lambda](01-Basics/15-Comprehension/README.md) | Transformasi, filter, dan pengurutan | Utamakan keterbacaan |
+
+> [!TIP]
+> Jika loop pada bab File I/O atau Koleksi masih membingungkan, baca bab 12 lebih dahulu, lalu kembali ke contohnya. Urutan nomor bukan syarat untuk membaca satu arah.
 
 ## Menjalankan
 
@@ -42,6 +61,6 @@ Tidak diperlukan package tambahan. Gunakan data fiktif untuk semua input. Contoh
 3. Untuk string, coba sekuens sintetis `ACGTACGT`: hitung panjang dan jumlah `G` tanpa mengklaimnya sebagai data organisme nyata.
 4. Bedakan error sintaks, error input, dan hasil logika yang tidak sesuai harapan.
 
-Fungsi, file I/O, koleksi, dan topik lanjutan masih mengikuti [manifest kurikulum](../scripts/curriculum.json). Tujuh latihan awal ini belum menjadi entri manifest sehingga tidak menaikkan angka progress kategori Python.
+Materi 08–15 sudah tersedia dan mengikuti [manifest kurikulum](../scripts/curriculum.json). Tujuh latihan awal belum menjadi entri manifest sehingga tidak menaikkan angka progress kategori Python. Progress menunjukkan ketersediaan materi, bukan penguasaan peserta.
 
 Referensi: [Python Tutorial](https://docs.python.org/3/tutorial/).

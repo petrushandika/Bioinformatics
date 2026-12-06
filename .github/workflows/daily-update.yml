@@ -36,6 +36,19 @@ jobs:
         with:
           python-version: "3.12"
 
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Install documentation renderer
+        run: |
+          npm ci --include=dev --ignore-scripts
+          npx playwright install --with-deps chromium
+
+      - name: Render all existing documentation
+        run: npm run docs:check
+
       - name: Validate documentation generator
         run: python -m unittest discover -s tests -v
 

@@ -2,6 +2,10 @@
 
 [Beranda](../README.md) · [Update terbaru](../Daily/LATEST.md)
 
+> **Fokus bacaan:** Konservasi, perubahan ekspresi, dan prediksi model memberi petunjuk berbeda; masing-masing perlu konteks dan validasi yang sesuai.
+
+[Baca rangkuman, istilah, dan koneksi kurikulum](./Archive/2026-12-06.md#rangkuman)
+
 ## Paper
 
 - [Genomic architecture of the major histocompatibility complex genes in the Neotropical Midas cichlid.](https://pubmed.ncbi.nlm.nih.gov/43130355/)
