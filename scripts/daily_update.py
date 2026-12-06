@@ -90,7 +90,7 @@ def ai_generate(prompt: str, system: str, max_tokens: int = 8000) -> tuple[str, 
         try:
             resp = http_json(
                 f"{ROUTER_BASE_URL}/chat/completions",
-                data={"model": model, "max_tokens": max_tokens, "messages": [
+                data={"model": model, "stream": False, "max_tokens": max_tokens, "messages": [
                     {"role": "system", "content": system}, {"role": "user", "content": prompt}]},
                 headers={"Authorization": f"Bearer {key}"}, timeout=300,
             )
