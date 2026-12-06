@@ -62,9 +62,7 @@ Urutan tahun pada kurikulum adalah pengelompokan tahap belajar, bukan durasi waj
 ```mermaid
 flowchart TD
     W["GitHub Actions"] --> S["scripts: generator dan kurikulum"]
-    S --> M["Materi: Biology, Python, Mathematics"]
-    M --> D["Daily: jurnal dan tautan"]
-    D --> N["News: paper dan arsip"]
+    S --> O["Keluaran:<br/>Materi · Daily · News"]
 ```
 
 | Lokasi | Isi dan cara menggunakannya |
