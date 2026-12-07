@@ -116,7 +116,7 @@ Terinspirasi oleh [OSSU Bioinformatics](https://github.com/ossu/bioinformatics),
 | Status | Kategori | Topik | Folder |
 |--------|----------|-------|--------|
 | ✅ | 📊 Matematika & Statistik | Aljabar Linear & Matriks | [Mathematics/04-Linear-Algebra](./Mathematics/04-Linear-Algebra/) |
-| 🔜 | 🧬 Biologi | Sekuensing DNA & NGS | `Biology/11-DNA-Sequencing/` |
+| ✅ | 🧬 Biologi | Sekuensing DNA & NGS | [Biology/11-DNA-Sequencing](./Biology/11-DNA-Sequencing/) |
 | 🔜 | 🔬 Bioinformatika | BLAST & Sequence Alignment | `Bioinformatics/01-BLAST/` |
 | 🔜 | 🔬 Bioinformatika | Pengenalan BioPython | `Bioinformatics/02-BioPython/` |
 | 🔜 | 🔬 Bioinformatika | Analisis Sekuens dengan Python | `Bioinformatics/03-Sequence-Analysis/` |
@@ -168,20 +168,20 @@ Grafik berikut menghitung **ketersediaan materi dalam manifest kurikulum**, buka
 <!-- PROGRESS:START -->
 ```mermaid
 flowchart TD
-    Total["Total: 52"] --> Selesai["Tersedia: 22"]
-    Total --> Pending["Direncanakan: 30"]
+    Total["Total: 52"] --> Selesai["Tersedia: 23"]
+    Total --> Pending["Direncanakan: 29"]
 ```
 
 | Kategori | Tersedia | Total | Progress |
 |----------|---------|-------|----------|
-| 🧬 Biologi | 10 | 11 | 91% |
+| 🧬 Biologi | 11 | 11 | 100% |
 | 💻 Python | 8 | 8 | 100% |
 | 📊 Matematika & Statistik | 4 | 7 | 57% |
 | 🔬 Bioinformatika | 0 | 17 | 0% |
 | 🤖 Machine Learning | 0 | 5 | 0% |
 | 🖥️ Komputasi | 0 | 3 | 0% |
 | 🎓 Capstone | 0 | 1 | 0% |
-| **Total** | **22** | **52** | **42%** |
+| **Total** | **23** | **52** | **44%** |
 <!-- PROGRESS:END -->
 
 <a id="bagian-6"></a>
