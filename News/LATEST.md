@@ -1,16 +1,16 @@
-# Berita Terbaru — 2026-12-07
+# Berita Terbaru — 2026-12-08
 
 [Beranda](../README.md) · [Update terbaru](../Daily/LATEST.md)
 
 ## Paper
 
-- [Early Disturbances of Hypothalamic Tanycytes and Endothelial Cells in Presymptomatic 3xTg Alzheimer's Disease Mice.](https://pubmed.ncbi.nlm.nih.gov/43136173/)
-  - Valderrama-Carmona P, Pratesi F, Avila-Lopez J et al. · *Glia, 2027*
-- [The genomic landscape of hereditary cancer in 1,500 Mexican individuals using pan-cancer sequencing panels: a single-center cross-sectional study.](https://pubmed.ncbi.nlm.nih.gov/43135357/)
-  - Pedroza-Torres A, Ramirez-Otero MA, Nuñez-Martinez PM et al. · *Lancet regional health. Americas, 2027*
-- [Non-Conventional Yeasts as Biocatalysts for Craft Beer: From Biodiversity to Low- and No-Alcohol Beers and Precision Fermentation.](https://pubmed.ncbi.nlm.nih.gov/43128248/)
-  - Silva SRJ, Rodrigues RC, Freitas R et al. · *Comprehensive reviews in food science and food safety, 2027*
-- [TLR4 deficiency attenuates hepatocellular carcinoma progression by modulating gut microbiota and tumor-associated immune responses.](https://pubmed.ncbi.nlm.nih.gov/43142311/)
-  - Lai CY, Cheng CC, Kao YC et al. · *Gut microbes, 2026*
+- [Plant phenylpropanoids at the interface of evolution, ecology and agriculture.](https://pubmed.ncbi.nlm.nih.gov/43141374/)
+  - von Steimker J, Klemmer A, Tohge T et al. · *iScience, 2026*
+- [A whole-blood immune signature and a genetically prioritised candidate gene for intervertebral disc degeneration: Integrating mendelian randomisation and single-cell biology.](https://pubmed.ncbi.nlm.nih.gov/43144725/)
+  - Chen P, Lu R, Liu D et al. · *Infection, genetics and evolution : journal of molecular epidemiology and evolutionary genetics in infectious diseases, 2026*
+- [Disruption of neuronal endocannabinoid metabolism impairs synaptic and cognitive function.](https://pubmed.ncbi.nlm.nih.gov/43143165/)
+  - Zhu D, Zhang J, Ma X et al. · *Biological psychiatry, 2026*
+- [From exposure to effect: Endocytosis-photosynthesis coupling identifies sub-visual terbium stress in plants.](https://pubmed.ncbi.nlm.nih.gov/43143032/)
+  - Cheng M, Zhou Q, Qiu P et al. · *Ecotoxicology and environmental safety, 2026*
 
-[Rangkuman lengkap →](./Archive/2026-12-07.md)
+[Rangkuman lengkap →](./Archive/2026-12-08.md)
