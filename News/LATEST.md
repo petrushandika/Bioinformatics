@@ -1,16 +1,16 @@
-# Berita Terbaru — 2026-12-08
+# Berita Terbaru — 2026-12-09
 
 [Beranda](../README.md) · [Update terbaru](../Daily/LATEST.md)
 
 ## Paper
 
-- [Plant phenylpropanoids at the interface of evolution, ecology and agriculture.](https://pubmed.ncbi.nlm.nih.gov/43141374/)
-  - von Steimker J, Klemmer A, Tohge T et al. · *iScience, 2026*
-- [A whole-blood immune signature and a genetically prioritised candidate gene for intervertebral disc degeneration: Integrating mendelian randomisation and single-cell biology.](https://pubmed.ncbi.nlm.nih.gov/43144725/)
-  - Chen P, Lu R, Liu D et al. · *Infection, genetics and evolution : journal of molecular epidemiology and evolutionary genetics in infectious diseases, 2026*
-- [Disruption of neuronal endocannabinoid metabolism impairs synaptic and cognitive function.](https://pubmed.ncbi.nlm.nih.gov/43143165/)
-  - Zhu D, Zhang J, Ma X et al. · *Biological psychiatry, 2026*
-- [From exposure to effect: Endocytosis-photosynthesis coupling identifies sub-visual terbium stress in plants.](https://pubmed.ncbi.nlm.nih.gov/43143032/)
-  - Cheng M, Zhou Q, Qiu P et al. · *Ecotoxicology and environmental safety, 2026*
+- [Decoding the rice root under drought: integrating spatial multi-omics, AI-driven root phenomics and precision genome editing for climate-resilient breeding.](https://pubmed.ncbi.nlm.nih.gov/43147690/)
+  - Mani M, Subramanian P · *Plant signaling & behavior, 2026*
+- [Profiling potential targets of anlotinib in human synovial sarcoma patients and immunocompetent mouse models.](https://pubmed.ncbi.nlm.nih.gov/43147801/)
+  - Carroll L, Smith-Fry K, Kanmodi R et al. · *PloS one, 2026*
+- [Protocol for matched time-to-diagnosis gradient analysis of baseline human plasma metabolomics in prospective cohorts.](https://pubmed.ncbi.nlm.nih.gov/43147735/)
+  - Hong Y, Mi Y, Wang Y et al. · *STAR protocols, 2026*
+- [Extensive chromosomal fusions drive extreme karyotype reduction in the marine fish Cynoglossus puncticeps.](https://pubmed.ncbi.nlm.nih.gov/43147733/)
+  - Gong L, Wu J, Liu L et al. · *Cell reports, 2026*
 
-[Rangkuman lengkap →](./Archive/2026-12-08.md)
+[Rangkuman lengkap →](./Archive/2026-12-09.md)
