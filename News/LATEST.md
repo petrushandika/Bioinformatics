@@ -1,16 +1,16 @@
-# Berita Terbaru — 2026-12-09
+# Berita Terbaru — 2026-12-10
 
 [Beranda](../README.md) · [Update terbaru](../Daily/LATEST.md)
 
 ## Paper
 
-- [Decoding the rice root under drought: integrating spatial multi-omics, AI-driven root phenomics and precision genome editing for climate-resilient breeding.](https://pubmed.ncbi.nlm.nih.gov/43147690/)
-  - Mani M, Subramanian P · *Plant signaling & behavior, 2026*
-- [Profiling potential targets of anlotinib in human synovial sarcoma patients and immunocompetent mouse models.](https://pubmed.ncbi.nlm.nih.gov/43147801/)
-  - Carroll L, Smith-Fry K, Kanmodi R et al. · *PloS one, 2026*
-- [Protocol for matched time-to-diagnosis gradient analysis of baseline human plasma metabolomics in prospective cohorts.](https://pubmed.ncbi.nlm.nih.gov/43147735/)
-  - Hong Y, Mi Y, Wang Y et al. · *STAR protocols, 2026*
-- [Extensive chromosomal fusions drive extreme karyotype reduction in the marine fish Cynoglossus puncticeps.](https://pubmed.ncbi.nlm.nih.gov/43147733/)
-  - Gong L, Wu J, Liu L et al. · *Cell reports, 2026*
+- [Spatial and single-nucleus transcriptomic analysis of long non-coding RNAs in Alzheimer's disease.](https://pubmed.ncbi.nlm.nih.gov/43151224/)
+  - Ng B, Avey DR, Sultan F et al. · *iScience, 2026*
+- [Hybrid genome reassembly and in silico mining of the Maize Weevil (Sitophilus zeamais) frass-associated Comamonas sediminis FS4_11 for candidate poultry feed enzymes.](https://pubmed.ncbi.nlm.nih.gov/43153494/)
+  - Urgessa OE, Gemeda MT, Dinka H et al. · *PloS one, 2026*
+- [Ten quick tips for mitigating dual-use risks when using artificial intelligence with biological sequences.](https://pubmed.ncbi.nlm.nih.gov/43153444/)
+  - Anžel A, Hassan HA, Blasse A et al. · *PLoS computational biology, 2026*
+- [Gene and transcript length coverage resolved transcriptomics reveals modulators of dengue pathogenesis.](https://pubmed.ncbi.nlm.nih.gov/43153425/)
+  - Arora S, Khan MA, Devi P et al. · *PLoS neglected tropical diseases, 2026*
 
-[Rangkuman lengkap →](./Archive/2026-12-09.md)
+[Rangkuman lengkap →](./Archive/2026-12-10.md)
