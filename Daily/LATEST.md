@@ -1,11 +1,11 @@
-# Update Terbaru — 2026-12-10
+# Update Terbaru — 2026-12-11
 
 [Beranda](../README.md) · [Berita terbaru](../News/LATEST.md)
 
 ## Materi Baru
 
-- [Analisis Sekuens dengan Python](../Bioinformatics/03-Sequence-Analysis/README.md) — Bioinformatics, Tahun 2 · `main.py` sudah dijalankan
+- [Pairwise Sequence Alignment](../Bioinformatics/04-Pairwise-Alignment/README.md) — Bioinformatics, Tahun 2 · `main.py` sudah dijalankan
 
 **Paper:** 4
 
-[Baca update lengkap](./2026-12-10.md)
+[Baca update lengkap](./2026-12-11.md)

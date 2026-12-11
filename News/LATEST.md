@@ -1,16 +1,16 @@
-# Berita Terbaru — 2026-12-10
+# Berita Terbaru — 2026-12-11
 
 [Beranda](../README.md) · [Update terbaru](../Daily/LATEST.md)
 
 ## Paper
 
-- [Spatial and single-nucleus transcriptomic analysis of long non-coding RNAs in Alzheimer's disease.](https://pubmed.ncbi.nlm.nih.gov/43151224/)
-  - Ng B, Avey DR, Sultan F et al. · *iScience, 2026*
-- [Hybrid genome reassembly and in silico mining of the Maize Weevil (Sitophilus zeamais) frass-associated Comamonas sediminis FS4_11 for candidate poultry feed enzymes.](https://pubmed.ncbi.nlm.nih.gov/43153494/)
-  - Urgessa OE, Gemeda MT, Dinka H et al. · *PloS one, 2026*
-- [Ten quick tips for mitigating dual-use risks when using artificial intelligence with biological sequences.](https://pubmed.ncbi.nlm.nih.gov/43153444/)
-  - Anžel A, Hassan HA, Blasse A et al. · *PLoS computational biology, 2026*
-- [Gene and transcript length coverage resolved transcriptomics reveals modulators of dengue pathogenesis.](https://pubmed.ncbi.nlm.nih.gov/43153425/)
-  - Arora S, Khan MA, Devi P et al. · *PLoS neglected tropical diseases, 2026*
+- [Integrative analysis of MYBPC3 expression and circulating cMyBP-C reveals diagnostic significance in acute myocardial infarction.](https://pubmed.ncbi.nlm.nih.gov/43150676/)
+  - Chen JH, Zhang SL, Wang C et al. · *Future science OA, 2027*
+- [Nation-wide tracking of Candidozyma auris import and transmission using core genome multilocus sequence typing in Germany: a molecular epidemiological analysis.](https://pubmed.ncbi.nlm.nih.gov/43160241/)
+  - Aldejohann AM, Claus H, Gebhardt F et al. · *The Lancet. Microbe, 2027*
+- [DPP4 downregulation and GIPR induction during TGF-β-driven chondrogenic differentiation of human bone marrow stromal cells: A secondary transcriptomic analysis.](https://pubmed.ncbi.nlm.nih.gov/43151998/)
+  - Granados-Montiel J, Granados J, Yunis EJ et al. · *Osteoarthritis and cartilage open, 2027*
+- [EXO1 defines a proliferation-primed malignant epithelial state in cervical cancer.](https://pubmed.ncbi.nlm.nih.gov/43151799/)
+  - Yu L, Wu Z, Li J et al. · *Oncology letters, 2027*
 
-[Rangkuman lengkap →](./Archive/2026-12-10.md)
+[Rangkuman lengkap →](./Archive/2026-12-11.md)
