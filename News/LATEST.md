@@ -1,16 +1,16 @@
-# Berita Terbaru — 2026-12-12
+# Berita Terbaru — 2026-12-13
 
 [Beranda](../README.md) · [Update terbaru](../Daily/LATEST.md)
 
 ## Paper
 
-- [Hypoxia-induced changes in cell-type-specific gene expression in the heart and brain of Tibetan sheep.](https://pubmed.ncbi.nlm.nih.gov/43166936/)
-  - Miao W, Wu M, Wen M et al. · *Life science alliance, 2027*
-- [Comparative genomics of European taurine and Indian indicine cattle reveals regions of differentiation during evolution and selection in crossbreed.](https://pubmed.ncbi.nlm.nih.gov/43162553/)
-  - Muthusamy PV, Gupta P, Upadhyay N et al. · *iScience, 2026*
-- [Authored skills improve accuracy in agentic pharmacogenomics but do not establish end-to-end clinical validation.](https://pubmed.ncbi.nlm.nih.gov/43166489/)
-  - Corpas M, Iacoangeli A, Bourdenx M et al. · *Cell genomics, 2026*
-- [Defining principles governing the fitness landscape of alanine codon compression in yeast.](https://pubmed.ncbi.nlm.nih.gov/43166486/)
-  - Wang Y, Zheng J, Ding W et al. · *Cell genomics, 2026*
+- [MirMachine 2: A scalable, evolutionarily informed pipeline for microRNA annotation and comparative genomics across thousands of animal genomes.](https://pubmed.ncbi.nlm.nih.gov/43166485/)
+  - Paynter VM, Umu SU, Tierney JAS et al. · *Cell genomics, 2026*
+- [Ex vivo norucholic acid treatment of human liver grafts declined for transplantation during normothermic machine perfusion: a prospective, controlled study.](https://pubmed.ncbi.nlm.nih.gov/43166384/)
+  - Rauter L, Dingfelder J, Kollmann D et al. · *EBioMedicine, 2026*
+- [Wheat infection by Fusarium graminearum is facilitated by a transcriptionally conserved non-ribosomal peptide synthetase gene cluster.](https://pubmed.ncbi.nlm.nih.gov/43165631/)
+  - Tralamazza SM, Nielsen MR, Abraham LN et al. · *PLoS genetics, 2026*
+- [Identification of novel NK cell-associated targets in severe asthma using integrated bioinformatics analysis.](https://pubmed.ncbi.nlm.nih.gov/43165620/)
+  - Xiang J, Wang S, Zhang Y · *PloS one, 2026*
 
-[Rangkuman lengkap →](./Archive/2026-12-12.md)
+[Rangkuman lengkap →](./Archive/2026-12-13.md)

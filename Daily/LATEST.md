@@ -1,11 +1,11 @@
-# Update Terbaru — 2026-12-12
+# Update Terbaru — 2026-12-13
 
 [Beranda](../README.md) · [Berita terbaru](../News/LATEST.md)
 
 ## Materi Baru
 
-- [Multiple Sequence Alignment](../Bioinformatics/05-MSA/README.md) — Bioinformatics, Tahun 2 · `main.py` sudah dijalankan
+- [Analisis Filogenetik](../Bioinformatics/06-Phylogenetics/README.md) — Bioinformatics, Tahun 3 · `main.py` sudah dijalankan
 
 **Paper:** 4
 
-[Baca update lengkap](./2026-12-12.md)
+[Baca update lengkap](./2026-12-13.md)
