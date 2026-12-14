@@ -1,16 +1,16 @@
-# Berita Terbaru — 2026-12-13
+# Berita Terbaru — 2026-12-14
 
 [Beranda](../README.md) · [Update terbaru](../Daily/LATEST.md)
 
 ## Paper
 
-- [MirMachine 2: A scalable, evolutionarily informed pipeline for microRNA annotation and comparative genomics across thousands of animal genomes.](https://pubmed.ncbi.nlm.nih.gov/43166485/)
-  - Paynter VM, Umu SU, Tierney JAS et al. · *Cell genomics, 2026*
-- [Ex vivo norucholic acid treatment of human liver grafts declined for transplantation during normothermic machine perfusion: a prospective, controlled study.](https://pubmed.ncbi.nlm.nih.gov/43166384/)
-  - Rauter L, Dingfelder J, Kollmann D et al. · *EBioMedicine, 2026*
-- [Wheat infection by Fusarium graminearum is facilitated by a transcriptionally conserved non-ribosomal peptide synthetase gene cluster.](https://pubmed.ncbi.nlm.nih.gov/43165631/)
-  - Tralamazza SM, Nielsen MR, Abraham LN et al. · *PLoS genetics, 2026*
-- [Identification of novel NK cell-associated targets in severe asthma using integrated bioinformatics analysis.](https://pubmed.ncbi.nlm.nih.gov/43165620/)
-  - Xiang J, Wang S, Zhang Y · *PloS one, 2026*
+- [lncMIR155HG/miR-212-3p/HMGA2 axis contributes to chondrocyte injury and potential mTOR-related autophagy dysregulation in osteoarthritis.](https://pubmed.ncbi.nlm.nih.gov/43169251/)
+  - Shen F, Tang Y, Cui L et al. · *Experimental and therapeutic medicine, 2027*
+- [Practical guidance for multi-omics machine learning modelling.](https://pubmed.ncbi.nlm.nih.gov/43173209/)
+  - Rashid MM, Selvarajoo K · *Communications biology, 2026*
+- [Phosphoproteome modifications and cortical circuit dysfunction are linked to the early-stage progression of alpha-synuclein aggregation.](https://pubmed.ncbi.nlm.nih.gov/43173206/)
+  - Dutta S, Hensel JA, Scott AN et al. · *Nature communications, 2026*
+- [A rare heterozygous FOCAD variant in a patient with acute liver failure and multisystem abnormalities: A case report and literature review.](https://pubmed.ncbi.nlm.nih.gov/43172274/)
+  - Niu B, Li Q, Wang R et al. · *Medicine, 2026*
 
-[Rangkuman lengkap →](./Archive/2026-12-13.md)
+[Rangkuman lengkap →](./Archive/2026-12-14.md)

@@ -134,7 +134,7 @@ Terinspirasi oleh [OSSU Bioinformatics](https://github.com/ossu/bioinformatics),
 | Status | Kategori | Topik | Folder |
 |--------|----------|-------|--------|
 | ✅ | 🔬 Bioinformatika | Analisis Filogenetik | [Bioinformatics/06-Phylogenetics](./Bioinformatics/06-Phylogenetics/) |
-| 🔜 | 🤖 Machine Learning | Pengenalan Machine Learning untuk Bioinformatika | `MachineLearning/01-Intro/` |
+| ✅ | 🤖 Machine Learning | Pengenalan Machine Learning untuk Bioinformatika | [MachineLearning/01-Intro](./MachineLearning/01-Intro/) |
 | 🔜 | 🤖 Machine Learning | Scikit-learn untuk Analisis Biologis | `MachineLearning/02-Sklearn/` |
 | 🔜 | 🔬 Bioinformatika | Hidden Markov Model untuk Analisis Sekuens | `Bioinformatics/09-Hidden-Markov-Model/` |
 | 🔜 | 🔬 Bioinformatika | Prediksi Struktur Protein & AlphaFold | `Bioinformatics/10-Protein-Structure-Prediction/` |
@@ -168,8 +168,8 @@ Grafik berikut menghitung **ketersediaan materi dalam manifest kurikulum**, buka
 <!-- PROGRESS:START -->
 ```mermaid
 flowchart TD
-    Total["Total: 52"] --> Selesai["Tersedia: 29"]
-    Total --> Pending["Direncanakan: 23"]
+    Total["Total: 52"] --> Selesai["Tersedia: 30"]
+    Total --> Pending["Direncanakan: 22"]
 ```
 
 | Kategori | Tersedia | Total | Progress |
@@ -178,10 +178,10 @@ flowchart TD
 | 💻 Python | 8 | 8 | 100% |
 | 📊 Matematika & Statistik | 4 | 7 | 57% |
 | 🔬 Bioinformatika | 6 | 17 | 35% |
-| 🤖 Machine Learning | 0 | 5 | 0% |
+| 🤖 Machine Learning | 1 | 5 | 20% |
 | 🖥️ Komputasi | 0 | 3 | 0% |
 | 🎓 Capstone | 0 | 1 | 0% |
-| **Total** | **29** | **52** | **56%** |
+| **Total** | **30** | **52** | **58%** |
 <!-- PROGRESS:END -->
 
 <a id="bagian-6"></a>
