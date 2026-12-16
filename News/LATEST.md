@@ -1,16 +1,16 @@
-# Berita Terbaru — 2026-12-15
+# Berita Terbaru — 2026-12-16
 
 [Beranda](../README.md) · [Update terbaru](../Daily/LATEST.md)
 
 ## Paper
 
-- [Identification and Validation of Stress Granule-Related Genes in Acute Myocardial Infarction Based on Transcriptome Data and Machine Learning.](https://pubmed.ncbi.nlm.nih.gov/43179018/)
-  - Li C, Li Y, Dong W et al. · *Cardiology research, 2027*
-- [Food Peptidomics: Current Challenges and Emerging Opportunities in Analytical Methodologies and Bioinformatics Workflows.](https://pubmed.ncbi.nlm.nih.gov/43177815/)
-  - Cherkaoui M, Berthier A, De Simone N et al. · *Comprehensive reviews in food science and food safety, 2027*
-- [A Detailed Analysis of the Size of MaxGeomHash Sketches.](https://pubmed.ncbi.nlm.nih.gov/43170104/)
-  - Font À, Martínez C, Hera MR et al. · *Similarity search and applications : proceedings of the ... International Conference on Similarity Search and Applications, 2027*
-- [Mechanistic Studies of Thioamide Effects on Backbone Dynamics Through Systematic Substitution in SpyCatcher-SpyTag System.](https://pubmed.ncbi.nlm.nih.gov/43177739/)
-  - Francis DY, Fiore KE, Casimir SM et al. · *Chembiochem : a European journal of chemical biology, 2026*
+- [An itch receptor drives melanoma.](https://pubmed.ncbi.nlm.nih.gov/43186054/)
+  - Gour N, Atakkatan A, Akbarzadeh M et al. · *eLife, 2026*
+- [Single-cell and spatial transcriptomics characterize glial stress-defense responses and oligodendrocyte-lineage programs after ischemic stroke.](https://pubmed.ncbi.nlm.nih.gov/43185972/)
+  - Ling K, Zhang X, Shi H et al. · *PloS one, 2026*
+- [Epigenetic dysregulation of the IL1B-driven inflammatory program drives resistance to anti-PD-1 therapy in hepatocellular carcinoma.](https://pubmed.ncbi.nlm.nih.gov/43181370/)
+  - Qiao W, Huang X, Yuan X et al. · *Journal of advanced research, 2026*
+- [Transposable Elements as Drivers of Adaptation in Drosophila.](https://pubmed.ncbi.nlm.nih.gov/43181300/)
+  - Nunes WVB, Dores ACPD, Vieira C · *Current opinion in insect science, 2026*
 
-[Rangkuman lengkap →](./Archive/2026-12-15.md)
+[Rangkuman lengkap →](./Archive/2026-12-16.md)
