@@ -1,16 +1,16 @@
-# Berita Terbaru — 2026-12-16
+# Berita Terbaru — 2026-12-17
 
 [Beranda](../README.md) · [Update terbaru](../Daily/LATEST.md)
 
 ## Paper
 
-- [An itch receptor drives melanoma.](https://pubmed.ncbi.nlm.nih.gov/43186054/)
-  - Gour N, Atakkatan A, Akbarzadeh M et al. · *eLife, 2026*
-- [Single-cell and spatial transcriptomics characterize glial stress-defense responses and oligodendrocyte-lineage programs after ischemic stroke.](https://pubmed.ncbi.nlm.nih.gov/43185972/)
-  - Ling K, Zhang X, Shi H et al. · *PloS one, 2026*
-- [Epigenetic dysregulation of the IL1B-driven inflammatory program drives resistance to anti-PD-1 therapy in hepatocellular carcinoma.](https://pubmed.ncbi.nlm.nih.gov/43181370/)
-  - Qiao W, Huang X, Yuan X et al. · *Journal of advanced research, 2026*
-- [Transposable Elements as Drivers of Adaptation in Drosophila.](https://pubmed.ncbi.nlm.nih.gov/43181300/)
-  - Nunes WVB, Dores ACPD, Vieira C · *Current opinion in insect science, 2026*
+- [Early enhanced TLR3/MDA5 responsiveness in individuals displaying resistance to SARS-CoV-2 infection.](https://pubmed.ncbi.nlm.nih.gov/43190472/)
+  - Reid C, Sugrue J, Giangrazi F et al. · *The Journal of clinical investigation, 2026*
+- [Adjuvanted, jet-injected mRNA expands the mRNA vaccine toolbox.](https://pubmed.ncbi.nlm.nih.gov/43190469/)
+  - Provine NM · *The Journal of clinical investigation, 2026*
+- [Establishing snakes and lizards as laboratory research models.](https://pubmed.ncbi.nlm.nih.gov/43188319/)
+  - Tzika AC, Burgelin I, Debry A et al. · *Laboratory animal research, 2026*
+- [Population genomics of four-dimensional cardiac motion reveals non-myocyte regulatory programmes.](https://pubmed.ncbi.nlm.nih.gov/43187611/)
+  - Kalaie S, Vadgama N, Zheng J et al. · *Nature communications, 2026*
 
-[Rangkuman lengkap →](./Archive/2026-12-16.md)
+[Rangkuman lengkap →](./Archive/2026-12-17.md)
