@@ -123,7 +123,7 @@ Terinspirasi oleh [OSSU Bioinformatics](https://github.com/ossu/bioinformatics),
 | ✅ | 🔬 Bioinformatika | Pairwise Sequence Alignment | [Bioinformatics/04-Pairwise-Alignment](./Bioinformatics/04-Pairwise-Alignment/) |
 | ✅ | 🔬 Bioinformatika | Multiple Sequence Alignment | [Bioinformatics/05-MSA](./Bioinformatics/05-MSA/) |
 | ✅ | 🖥️ Komputasi | Linux & Shell Scripting untuk Bioinformatika | [Computing/01-Linux-Shell](./Computing/01-Linux-Shell/) |
-| 🔜 | 🖥️ Komputasi | Database & SQL untuk Data Biologis | `Computing/02-Database-SQL/` |
+| ✅ | 🖥️ Komputasi | Database & SQL untuk Data Biologis | [Computing/02-Database-SQL](./Computing/02-Database-SQL/) |
 | 🔜 | 🔬 Bioinformatika | Format File Biologis: FASTA, FASTQ, GenBank, SAM/BAM, VCF | `Bioinformatics/07-File-Formats/` |
 | 🔜 | 🔬 Bioinformatika | Database Biologis: NCBI, UniProt, Ensembl, PDB | `Bioinformatics/08-Biological-Databases/` |
 | 🔜 | 📊 Matematika & Statistik | Uji Hipotesis & p-value | `Mathematics/05-Hypothesis-Testing/` |
@@ -168,8 +168,8 @@ Grafik berikut menghitung **ketersediaan materi dalam manifest kurikulum**, buka
 <!-- PROGRESS:START -->
 ```mermaid
 flowchart TD
-    Total["Total: 52"] --> Selesai["Tersedia: 33"]
-    Total --> Pending["Direncanakan: 19"]
+    Total["Total: 52"] --> Selesai["Tersedia: 34"]
+    Total --> Pending["Direncanakan: 18"]
 ```
 
 | Kategori | Tersedia | Total | Progress |
@@ -179,9 +179,9 @@ flowchart TD
 | 📊 Matematika & Statistik | 4 | 7 | 57% |
 | 🔬 Bioinformatika | 6 | 17 | 35% |
 | 🤖 Machine Learning | 3 | 5 | 60% |
-| 🖥️ Komputasi | 1 | 3 | 33% |
+| 🖥️ Komputasi | 2 | 3 | 67% |
 | 🎓 Capstone | 0 | 1 | 0% |
-| **Total** | **33** | **52** | **63%** |
+| **Total** | **34** | **52** | **65%** |
 <!-- PROGRESS:END -->
 
 <a id="bagian-6"></a>
