@@ -1,11 +1,11 @@
-# Update Terbaru — 2026-12-18
+# Update Terbaru — 2026-12-19
 
 [Beranda](../README.md) · [Berita terbaru](../News/LATEST.md)
 
 ## Materi Baru
 
-- [Database & SQL untuk Data Biologis](../Computing/02-Database-SQL/README.md) — Computing, Tahun 2
+- [Format File Biologis: FASTA, FASTQ, GenBank, SAM/BAM, VCF](../Bioinformatics/07-File-Formats/README.md) — Bioinformatics, Tahun 2 · `main.py` sudah dijalankan
 
 **Paper:** 4
 
-[Baca update lengkap](./2026-12-18.md)
+[Baca update lengkap](./2026-12-19.md)
