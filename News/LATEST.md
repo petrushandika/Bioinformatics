@@ -1,16 +1,16 @@
-# Berita Terbaru — 2026-12-19
+# Berita Terbaru — 2026-12-20
 
 [Beranda](../README.md) · [Update terbaru](../Daily/LATEST.md)
 
 ## Paper
 
-- [Presymptomatic cDC1 Transcriptional Downregulation and Proinflammatory Serum Activation in Radiologically Isolated Syndrome.](https://pubmed.ncbi.nlm.nih.gov/43191921/)
-  - Keller CW, Fissolo N, Triviño JC et al. · *Neurology(R) neuroimmunology & neuroinflammation, 2027*
-- [Investigating pancreatic β cell membrane epitopes using unbiased cell-based Fab-phage display.](https://pubmed.ncbi.nlm.nih.gov/43202824/)
-  - Moursli Y, Poitras C, Coulombe B · *Islets, 2026*
-- [Ten quick tips for releasing trustworthy bioinformatics tools built with artificial intelligence.](https://pubmed.ncbi.nlm.nih.gov/43204634/)
-  - Avila JP, Simizo A, Cafundo Morais MC et al. · *PLoS computational biology, 2026*
-- [Beyond prediction: Toward explainable protein function annotation with ESM-2 and gradient-based saliency mapping.](https://pubmed.ncbi.nlm.nih.gov/43204566/)
-  - Esfandabadi VM, Roknabadi SA, Koohi S · *PloS one, 2026*
+- [Alanyl aminopeptidase as a potential diagnostic and therapeutic target in carotid atherosclerotic plaques.](https://pubmed.ncbi.nlm.nih.gov/43201840/)
+  - Zhou Q, Xu S, Yin F et al. · *Biochemistry and biophysics reports, 2027*
+- [Precision medicine in Alzheimer's Disease: Current challenges, emerging biomarkers, and strategies for personalized diagnosis and prevention-A systematic review.](https://pubmed.ncbi.nlm.nih.gov/43204946/)
+  - Asdaq SMB, Alhowail AH, Rabbani SI et al. · *The journal of prevention of Alzheimer's disease, 2027*
+- [Conformational shape and oligomeric state of human pre-haptoglobin-2.](https://pubmed.ncbi.nlm.nih.gov/43194751/)
+  - Song J, Jeffries CM, Chatziefthymiou SD et al. · *Protein science : a publication of the Protein Society, 2027*
+- [Detecting and quantifying rare sex in natural populations.](https://pubmed.ncbi.nlm.nih.gov/43197626/)
+  - Pieszko T, Kelleher J, Nowell RW et al. · *Proceedings of the National Academy of Sciences of the United States of America, 2026*
 
-[Rangkuman lengkap →](./Archive/2026-12-19.md)
+[Rangkuman lengkap →](./Archive/2026-12-20.md)

@@ -1,11 +1,11 @@
-# Update Terbaru — 2026-12-19
+# Update Terbaru — 2026-12-20
 
 [Beranda](../README.md) · [Berita terbaru](../News/LATEST.md)
 
 ## Materi Baru
 
-- [Format File Biologis: FASTA, FASTQ, GenBank, SAM/BAM, VCF](../Bioinformatics/07-File-Formats/README.md) — Bioinformatics, Tahun 2 · `main.py` sudah dijalankan
+- [Database Biologis: NCBI, UniProt, Ensembl, PDB](../Bioinformatics/08-Biological-Databases/README.md) — Bioinformatics, Tahun 2 · `main.py` sudah dijalankan
 
 **Paper:** 4
 
-[Baca update lengkap](./2026-12-19.md)
+[Baca update lengkap](./2026-12-20.md)
