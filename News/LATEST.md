@@ -1,16 +1,16 @@
-# Berita Terbaru — 2026-12-20
+# Berita Terbaru — 2026-12-21
 
 [Beranda](../README.md) · [Update terbaru](../Daily/LATEST.md)
 
 ## Paper
 
-- [Alanyl aminopeptidase as a potential diagnostic and therapeutic target in carotid atherosclerotic plaques.](https://pubmed.ncbi.nlm.nih.gov/43201840/)
-  - Zhou Q, Xu S, Yin F et al. · *Biochemistry and biophysics reports, 2027*
-- [Precision medicine in Alzheimer's Disease: Current challenges, emerging biomarkers, and strategies for personalized diagnosis and prevention-A systematic review.](https://pubmed.ncbi.nlm.nih.gov/43204946/)
-  - Asdaq SMB, Alhowail AH, Rabbani SI et al. · *The journal of prevention of Alzheimer's disease, 2027*
-- [Conformational shape and oligomeric state of human pre-haptoglobin-2.](https://pubmed.ncbi.nlm.nih.gov/43194751/)
-  - Song J, Jeffries CM, Chatziefthymiou SD et al. · *Protein science : a publication of the Protein Society, 2027*
-- [Detecting and quantifying rare sex in natural populations.](https://pubmed.ncbi.nlm.nih.gov/43197626/)
-  - Pieszko T, Kelleher J, Nowell RW et al. · *Proceedings of the National Academy of Sciences of the United States of America, 2026*
+- [Dynamic stringent-response engineering enables growth-production decoupling and spinosad overproduction in Saccharopolyspora spinosa.](https://pubmed.ncbi.nlm.nih.gov/43214827/)
+  - Dai Z, Xie Q, Cai N et al. · *Synthetic and systems biotechnology, 2027*
+- [Mechanistic investigation of Zhuanggu Zhitong Capsule in osteoporosis based on network pharmacology, preliminary experiment, and genetic causal inference.](https://pubmed.ncbi.nlm.nih.gov/43214569/)
+  - Liao J, Li Q, Liu Z et al. · *Biochemistry and biophysics reports, 2027*
+- [Network pharmacology and molecular docking-based prediction of molecular target and signaling pathways of piperine in the treatment of Parkinson disease.](https://pubmed.ncbi.nlm.nih.gov/43215074/)
+  - Sahu MK, Shrivastava S, Thakur AS · *Indian journal of pharmacology, 2027*
+- [Integrated Characterization of the Systemic Consequences of Chronic Light-Induced Circadian Disruption in Rats.](https://pubmed.ncbi.nlm.nih.gov/43203109/)
+  - García-Reyes FC, López-Villalba RA, Masot-Bargalló S et al. · *FASEB journal : official publication of the Federation of American Societies for Experimental Biology, 2026*
 
-[Rangkuman lengkap →](./Archive/2026-12-20.md)
+[Rangkuman lengkap →](./Archive/2026-12-21.md)
