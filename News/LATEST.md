@@ -1,16 +1,16 @@
-# Berita Terbaru — 2026-12-21
+# Berita Terbaru — 2026-12-22
 
 [Beranda](../README.md) · [Update terbaru](../Daily/LATEST.md)
 
 ## Paper
 
-- [Dynamic stringent-response engineering enables growth-production decoupling and spinosad overproduction in Saccharopolyspora spinosa.](https://pubmed.ncbi.nlm.nih.gov/43214827/)
-  - Dai Z, Xie Q, Cai N et al. · *Synthetic and systems biotechnology, 2027*
-- [Mechanistic investigation of Zhuanggu Zhitong Capsule in osteoporosis based on network pharmacology, preliminary experiment, and genetic causal inference.](https://pubmed.ncbi.nlm.nih.gov/43214569/)
-  - Liao J, Li Q, Liu Z et al. · *Biochemistry and biophysics reports, 2027*
-- [Network pharmacology and molecular docking-based prediction of molecular target and signaling pathways of piperine in the treatment of Parkinson disease.](https://pubmed.ncbi.nlm.nih.gov/43215074/)
-  - Sahu MK, Shrivastava S, Thakur AS · *Indian journal of pharmacology, 2027*
-- [Integrated Characterization of the Systemic Consequences of Chronic Light-Induced Circadian Disruption in Rats.](https://pubmed.ncbi.nlm.nih.gov/43203109/)
-  - García-Reyes FC, López-Villalba RA, Masot-Bargalló S et al. · *FASEB journal : official publication of the Federation of American Societies for Experimental Biology, 2026*
+- [Genomic Evidence of Sustained Mayaro Virus Transmission in Roraima, Brazil, 2023-2025.](https://pubmed.ncbi.nlm.nih.gov/43217733/)
+  - Ribeiro Meneses CA, Arantes I, Maito RM et al. · *Emerging infectious diseases, 2027*
+- [Differential Viral Etiologies of Skin Lesions during Mpox Outbreaks, Democratic Republic of the Congo, 2023-2024.](https://pubmed.ncbi.nlm.nih.gov/43217728/)
+  - Akil-Bandali P, Collins J, Matondo-Kuamfumu M et al. · *Emerging infectious diseases, 2027*
+- [Identification of Novel Mammalborne Orthohantavirus and Mammarenavirus by Deep Metatranscriptomics, Kansas, USA.](https://pubmed.ncbi.nlm.nih.gov/43217713/)
+  - Larsen PA, Phelps KL, Krejsa DM et al. · *Emerging infectious diseases, 2027*
+- [Feline Sporotrichosis Outbreak Associated with Veterinary Clinic, Ohio, USA, 2022-2024.](https://pubmed.ncbi.nlm.nih.gov/43217702/)
+  - Margrey SF, Johnson A, Dewart CM et al. · *Emerging infectious diseases, 2027*
 
-[Rangkuman lengkap →](./Archive/2026-12-21.md)
+[Rangkuman lengkap →](./Archive/2026-12-22.md)

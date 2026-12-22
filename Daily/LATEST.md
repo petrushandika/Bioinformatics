@@ -1,11 +1,11 @@
-# Update Terbaru — 2026-12-21
+# Update Terbaru — 2026-12-22
 
 [Beranda](../README.md) · [Berita terbaru](../News/LATEST.md)
 
 ## Materi Baru
 
-- [Uji Hipotesis & p-value](../Mathematics/05-Hypothesis-Testing/README.md) — Mathematics, Tahun 2 · `main.py` sudah dijalankan
+- [Statistik dengan R](../Mathematics/06-Statistics-with-R/README.md) — Mathematics, Tahun 2 · `main.py` sudah dijalankan
 
 **Paper:** 4
 
-[Baca update lengkap](./2026-12-21.md)
+[Baca update lengkap](./2026-12-22.md)

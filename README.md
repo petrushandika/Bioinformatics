@@ -127,7 +127,7 @@ Terinspirasi oleh [OSSU Bioinformatics](https://github.com/ossu/bioinformatics),
 | ✅ | 🔬 Bioinformatika | Format File Biologis: FASTA, FASTQ, GenBank, SAM/BAM, VCF | [Bioinformatics/07-File-Formats](./Bioinformatics/07-File-Formats/) |
 | ✅ | 🔬 Bioinformatika | Database Biologis: NCBI, UniProt, Ensembl, PDB | [Bioinformatics/08-Biological-Databases](./Bioinformatics/08-Biological-Databases/) |
 | ✅ | 📊 Matematika & Statistik | Uji Hipotesis & p-value | [Mathematics/05-Hypothesis-Testing](./Mathematics/05-Hypothesis-Testing/) |
-| 🔜 | 📊 Matematika & Statistik | Statistik dengan R | `Mathematics/06-Statistics-with-R/` |
+| ✅ | 📊 Matematika & Statistik | Statistik dengan R | [Mathematics/06-Statistics-with-R](./Mathematics/06-Statistics-with-R/) |
 
 ### Tahun 3 — Spesialisasi
 
@@ -168,20 +168,20 @@ Grafik berikut menghitung **ketersediaan materi dalam manifest kurikulum**, buka
 <!-- PROGRESS:START -->
 ```mermaid
 flowchart TD
-    Total["Total: 52"] --> Selesai["Tersedia: 37"]
-    Total --> Pending["Direncanakan: 15"]
+    Total["Total: 52"] --> Selesai["Tersedia: 38"]
+    Total --> Pending["Direncanakan: 14"]
 ```
 
 | Kategori | Tersedia | Total | Progress |
 |----------|---------|-------|----------|
 | 🧬 Biologi | 11 | 11 | 100% |
 | 💻 Python | 8 | 8 | 100% |
-| 📊 Matematika & Statistik | 5 | 7 | 71% |
+| 📊 Matematika & Statistik | 6 | 7 | 86% |
 | 🔬 Bioinformatika | 8 | 17 | 47% |
 | 🤖 Machine Learning | 3 | 5 | 60% |
 | 🖥️ Komputasi | 2 | 3 | 67% |
 | 🎓 Capstone | 0 | 1 | 0% |
-| **Total** | **37** | **52** | **71%** |
+| **Total** | **38** | **52** | **73%** |
 <!-- PROGRESS:END -->
 
 <a id="bagian-6"></a>
