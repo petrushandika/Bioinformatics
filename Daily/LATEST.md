@@ -1,11 +1,11 @@
-# Update Terbaru — 2026-12-23
+# Update Terbaru — 2026-12-24
 
 [Beranda](../README.md) · [Berita terbaru](../News/LATEST.md)
 
 ## Materi Baru
 
-- [Hidden Markov Model untuk Analisis Sekuens](../Bioinformatics/09-Hidden-Markov-Model/README.md) — Bioinformatics, Tahun 3 · `main.py` sudah dijalankan
+- [Prediksi Struktur Protein & AlphaFold](../Bioinformatics/10-Protein-Structure-Prediction/README.md) — Bioinformatics, Tahun 3 · `main.py` sudah dijalankan
 
 **Paper:** 4
 
-[Baca update lengkap](./2026-12-23.md)
+[Baca update lengkap](./2026-12-24.md)

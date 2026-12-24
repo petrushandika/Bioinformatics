@@ -137,7 +137,7 @@ Terinspirasi oleh [OSSU Bioinformatics](https://github.com/ossu/bioinformatics),
 | ✅ | 🤖 Machine Learning | Pengenalan Machine Learning untuk Bioinformatika | [MachineLearning/01-Intro](./MachineLearning/01-Intro/) |
 | ✅ | 🤖 Machine Learning | Scikit-learn untuk Analisis Biologis | [MachineLearning/02-Sklearn](./MachineLearning/02-Sklearn/) |
 | ✅ | 🔬 Bioinformatika | Hidden Markov Model untuk Analisis Sekuens | [Bioinformatics/09-Hidden-Markov-Model](./Bioinformatics/09-Hidden-Markov-Model/) |
-| 🔜 | 🔬 Bioinformatika | Prediksi Struktur Protein & AlphaFold | `Bioinformatics/10-Protein-Structure-Prediction/` |
+| ✅ | 🔬 Bioinformatika | Prediksi Struktur Protein & AlphaFold | [Bioinformatics/10-Protein-Structure-Prediction](./Bioinformatics/10-Protein-Structure-Prediction/) |
 | 🔜 | 📊 Matematika & Statistik | Biostatistik: Multiple Testing & False Discovery Rate | `Mathematics/07-Multiple-Testing/` |
 | 🔜 | 🔬 Bioinformatika | RNA-seq & Analisis Ekspresi Gen Diferensial | `Bioinformatics/11-RNA-Seq-Differential-Expression/` |
 | 🔜 | 🔬 Bioinformatika | Genome Assembly | `Bioinformatics/12-Genome-Assembly/` |
@@ -168,8 +168,8 @@ Grafik berikut menghitung **ketersediaan materi dalam manifest kurikulum**, buka
 <!-- PROGRESS:START -->
 ```mermaid
 flowchart TD
-    Total["Total: 52"] --> Selesai["Tersedia: 39"]
-    Total --> Pending["Direncanakan: 13"]
+    Total["Total: 52"] --> Selesai["Tersedia: 40"]
+    Total --> Pending["Direncanakan: 12"]
 ```
 
 | Kategori | Tersedia | Total | Progress |
@@ -177,11 +177,11 @@ flowchart TD
 | 🧬 Biologi | 11 | 11 | 100% |
 | 💻 Python | 8 | 8 | 100% |
 | 📊 Matematika & Statistik | 6 | 7 | 86% |
-| 🔬 Bioinformatika | 9 | 17 | 53% |
+| 🔬 Bioinformatika | 10 | 17 | 59% |
 | 🤖 Machine Learning | 3 | 5 | 60% |
 | 🖥️ Komputasi | 2 | 3 | 67% |
 | 🎓 Capstone | 0 | 1 | 0% |
-| **Total** | **39** | **52** | **75%** |
+| **Total** | **40** | **52** | **77%** |
 <!-- PROGRESS:END -->
 
 <a id="bagian-6"></a>
