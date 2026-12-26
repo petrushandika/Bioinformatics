@@ -1,16 +1,16 @@
-# Berita Terbaru — 2026-12-25
+# Berita Terbaru — 2026-12-26
 
 [Beranda](../README.md) · [Update terbaru](../Daily/LATEST.md)
 
 ## Paper
 
-- [Spatial Transcriptomic Profiling Identifies Epithelial Heterogeneity and a Potential Lineage-Associated Marker in Breast Mucinous Cystadenocarcinoma.](https://pubmed.ncbi.nlm.nih.gov/43225338/)
-  - Kang YT, Hsiao TH, Chen Y et al. · *Oncology research, 2027*
-- [Spatial Multi-Omics Dissecting Drug Resistance and Therapeutic Vulnerability in Ovarian Cancer: Insights Primarily from High-Grade Serous Carcinoma.](https://pubmed.ncbi.nlm.nih.gov/43225305/)
-  - Zhang Z, Wu J, Chan KY et al. · *Oncology research, 2027*
-- [Cancer genomics and precision oncology in South-East Asia: access, inequities, and implementation challenges.](https://pubmed.ncbi.nlm.nih.gov/43225118/)
-  - Panda PK, Mathur P, Chowdhury S et al. · *The Lancet regional health. Southeast Asia, 2027*
-- [Insig2 restrains hepatocyte regenerative proliferation by limiting SREBP1-linked pentose phosphate pathway activity.](https://pubmed.ncbi.nlm.nih.gov/43221531/)
-  - Lou Z, Wang Z, Gao F et al. · *Hepatology communications, 2027*
+- [Transcriptomic signatures of trauma-focused psychotherapy in treatment-resistant depression patients.](https://pubmed.ncbi.nlm.nih.gov/43237254/)
+  - Magistrali A, Galbiati C, Carvalho Silva R et al. · *European journal of psychotraumatology, 2027*
+- [Clinical and molecular insights into primary ciliary dyskinesia: Genotype-phenotype correlation and protein interaction networks in an Indian retrospective cohort.](https://pubmed.ncbi.nlm.nih.gov/43239940/)
+  - Balaji J, Barney AM, Kumar M et al. · *Lung India : official organ of Indian Chest Society, 2027*
+- [ACP6 deficiency enhances immunotherapy sensitivity by regulating chemokines and inducing apCAFs differentiation to activate CD4(+)/CD8(+) T cells in bladder cancer.](https://pubmed.ncbi.nlm.nih.gov/43241115/)
+  - Liang H, Liu J, Chen M et al. · *Journal for immunotherapy of cancer, 2026*
+- [A non-canonical calcineurin-like metallophosphoesterase catalyzes dibutyl phosphate degradation in Sphingobium sp. RSMS.](https://pubmed.ncbi.nlm.nih.gov/43240637/)
+  - Rangu SS, Karunakaran A, Arya R et al. · *The Journal of biological chemistry, 2026*
 
-[Rangkuman lengkap →](./Archive/2026-12-25.md)
+[Rangkuman lengkap →](./Archive/2026-12-26.md)

@@ -1,11 +1,11 @@
-# Update Terbaru — 2026-12-25
+# Update Terbaru — 2026-12-26
 
 [Beranda](../README.md) · [Berita terbaru](../News/LATEST.md)
 
 ## Materi Baru
 
-- [Biostatistik: Multiple Testing & False Discovery Rate](../Mathematics/07-Multiple-Testing/README.md) — Mathematics, Tahun 3 · `main.py` sudah dijalankan
+- [RNA-seq & Analisis Ekspresi Gen Diferensial](../Bioinformatics/11-RNA-Seq-Differential-Expression/README.md) — Bioinformatics, Tahun 3 · `main.py` sudah dijalankan
 
 **Paper:** 4
 
-[Baca update lengkap](./2026-12-25.md)
+[Baca update lengkap](./2026-12-26.md)
