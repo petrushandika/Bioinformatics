@@ -1,11 +1,11 @@
-# Update Terbaru — 2026-12-27
+# Update Terbaru — 2026-12-28
 
 [Beranda](../README.md) · [Berita terbaru](../News/LATEST.md)
 
 ## Materi Baru
 
-- [Genome Assembly](../Bioinformatics/12-Genome-Assembly/README.md) — Bioinformatics, Tahun 3 · `main.py` sudah dijalankan
+- [Variant Calling & Anotasi Varian](../Bioinformatics/13-Variant-Calling/README.md) — Bioinformatics, Tahun 3 · `main.py` sudah dijalankan
 
 **Paper:** 4
 
-[Baca update lengkap](./2026-12-27.md)
+[Baca update lengkap](./2026-12-28.md)

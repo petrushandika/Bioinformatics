@@ -1,16 +1,16 @@
-# Berita Terbaru — 2026-12-27
+# Berita Terbaru — 2026-12-28
 
 [Beranda](../README.md) · [Update terbaru](../Daily/LATEST.md)
 
 ## Paper
 
-- [Effects of semaglutide on cerebrospinal fluid immune-cell signatures and Alzheimer's disease biomarkers: results from a 12-week exploratory phase 3b multi-omics immunophenotyping study.](https://pubmed.ncbi.nlm.nih.gov/43240165/)
-  - Frederiksen KS, Bentsen MA, Belmont-Rausch DM et al. · *EBioMedicine, 2026*
-- [Distinct Genetic Architecture of Colorectal Cancer Across Anatomical Subsites.](https://pubmed.ncbi.nlm.nih.gov/43240075/)
-  - Xin J, Chen S, Liu B et al. · *Genomics, proteomics & bioinformatics, 2026*
-- [Morphoelectric properties of inhibitory neurons shift gradually and regardless of cell type along the depth of the cerebral cortex.](https://pubmed.ncbi.nlm.nih.gov/43239790/)
-  - Yáñez F, Messore F, Qi G et al. · *Cell reports, 2026*
-- [Stress-induced DNA methylome plasticity and transcriptional reprogramming in Staphylococcus aureus.](https://pubmed.ncbi.nlm.nih.gov/43237454/)
-  - Jones LB, Laabei M, Bagby S · *Microbiology spectrum, 2026*
+- [Integrative Single-Cell and Spatial Transcriptomic Analysis of the Tumor Microenvironment in Hepatocellular Carcinoma: Insights Into AHR-Related Features and Prognostic Signatures.](https://pubmed.ncbi.nlm.nih.gov/43236771/)
+  - Huang Y, Li D, Yan J et al. · *MedComm, 2027*
+- [SLC7A11/GCLC-associated glutathione metabolism in relation to CXCL10 expression and CD8⁺ T-cell infiltration in immunotherapy-treated HNSCC.](https://pubmed.ncbi.nlm.nih.gov/43242584/)
+  - Wang Y, Li R, Ma Y et al. · *Oncoimmunology, 2026*
+- [Interpret the multimodal architecture of leukemia development: From genetic driving factors to clinical precision.](https://pubmed.ncbi.nlm.nih.gov/43242860/)
+  - Obeagu EI · *Translational oncology, 2026*
+- [Single cell transcriptomics-based characterization of population shifts induced by xenografting and drug exposure in KMT2A-rearranged acute lymphoblastic leukemia.](https://pubmed.ncbi.nlm.nih.gov/43242858/)
+  - Richter A, Stroehl A, Trakooljul N et al. · *Translational oncology, 2026*
 
-[Rangkuman lengkap →](./Archive/2026-12-27.md)
+[Rangkuman lengkap →](./Archive/2026-12-28.md)
