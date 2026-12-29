@@ -1,16 +1,16 @@
-# Berita Terbaru — 2026-12-28
+# Berita Terbaru — 2026-12-29
 
 [Beranda](../README.md) · [Update terbaru](../Daily/LATEST.md)
 
 ## Paper
 
-- [Integrative Single-Cell and Spatial Transcriptomic Analysis of the Tumor Microenvironment in Hepatocellular Carcinoma: Insights Into AHR-Related Features and Prognostic Signatures.](https://pubmed.ncbi.nlm.nih.gov/43236771/)
-  - Huang Y, Li D, Yan J et al. · *MedComm, 2027*
-- [SLC7A11/GCLC-associated glutathione metabolism in relation to CXCL10 expression and CD8⁺ T-cell infiltration in immunotherapy-treated HNSCC.](https://pubmed.ncbi.nlm.nih.gov/43242584/)
-  - Wang Y, Li R, Ma Y et al. · *Oncoimmunology, 2026*
-- [Interpret the multimodal architecture of leukemia development: From genetic driving factors to clinical precision.](https://pubmed.ncbi.nlm.nih.gov/43242860/)
-  - Obeagu EI · *Translational oncology, 2026*
-- [Single cell transcriptomics-based characterization of population shifts induced by xenografting and drug exposure in KMT2A-rearranged acute lymphoblastic leukemia.](https://pubmed.ncbi.nlm.nih.gov/43242858/)
-  - Richter A, Stroehl A, Trakooljul N et al. · *Translational oncology, 2026*
+- [Transcriptomic analysis of radio-resistant A549 cells provides preliminary evidence for stemness gene signature to predict radiotherapy response in lung adenocarcinoma.](https://pubmed.ncbi.nlm.nih.gov/43244092/)
+  - Balla MMS, Melwani P, Gujarath P et al. · *Journal of radiation research, 2026*
+- [Assembly-aware reconstruction of interferon tau-associated locus evolution reveals a shared pecoran locus architecture and a distinct Tragulidae candidate state.](https://pubmed.ncbi.nlm.nih.gov/43243911/)
+  - Sakurai T, Bai H, Kusama K et al. · *The Journal of reproduction and development, 2026*
+- [Research Progress on the Role of Microglial Pathological Remodeling in the Pathogenesis of Chronic Stress-Induced Neurological Diseases.](https://pubmed.ncbi.nlm.nih.gov/43243813/)
+  - Li Y, Yang M, Lyu F et al. · *Brain research bulletin, 2026*
+- [Dormancy release in hard seeds of Ormosia henryi Prain involves coordinated remodeling of the seed coat, seed exudate dynamics, and endophytic bacterial succession.](https://pubmed.ncbi.nlm.nih.gov/43243746/)
+  - Shang N, He Y, Zhang R et al. · *Plant physiology and biochemistry : PPB, 2026*
 
-[Rangkuman lengkap →](./Archive/2026-12-28.md)
+[Rangkuman lengkap →](./Archive/2026-12-29.md)

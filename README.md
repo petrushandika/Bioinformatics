@@ -142,7 +142,7 @@ Terinspirasi oleh [OSSU Bioinformatics](https://github.com/ossu/bioinformatics),
 | ✅ | 🔬 Bioinformatika | RNA-seq & Analisis Ekspresi Gen Diferensial | [Bioinformatics/11-RNA-Seq-Differential-Expression](./Bioinformatics/11-RNA-Seq-Differential-Expression/) |
 | ✅ | 🔬 Bioinformatika | Genome Assembly | [Bioinformatics/12-Genome-Assembly](./Bioinformatics/12-Genome-Assembly/) |
 | ✅ | 🔬 Bioinformatika | Variant Calling & Anotasi Varian | [Bioinformatics/13-Variant-Calling](./Bioinformatics/13-Variant-Calling/) |
-| 🔜 | 🔬 Bioinformatika | Gene Ontology & Pathway Enrichment | `Bioinformatics/14-Gene-Ontology-Enrichment/` |
+| ✅ | 🔬 Bioinformatika | Gene Ontology & Pathway Enrichment | [Bioinformatics/14-Gene-Ontology-Enrichment](./Bioinformatics/14-Gene-Ontology-Enrichment/) |
 | 🔜 | 🤖 Machine Learning | Clustering & PCA untuk Data Ekspresi Gen | `MachineLearning/04-Clustering-PCA/` |
 
 ### Tahun 4 — Aplikasi Lanjutan
@@ -168,8 +168,8 @@ Grafik berikut menghitung **ketersediaan materi dalam manifest kurikulum**, buka
 <!-- PROGRESS:START -->
 ```mermaid
 flowchart TD
-    Total["Total: 52"] --> Selesai["Tersedia: 44"]
-    Total --> Pending["Direncanakan: 8"]
+    Total["Total: 52"] --> Selesai["Tersedia: 45"]
+    Total --> Pending["Direncanakan: 7"]
 ```
 
 | Kategori | Tersedia | Total | Progress |
@@ -177,11 +177,11 @@ flowchart TD
 | 🧬 Biologi | 11 | 11 | 100% |
 | 💻 Python | 8 | 8 | 100% |
 | 📊 Matematika & Statistik | 7 | 7 | 100% |
-| 🔬 Bioinformatika | 13 | 17 | 76% |
+| 🔬 Bioinformatika | 14 | 17 | 82% |
 | 🤖 Machine Learning | 3 | 5 | 60% |
 | 🖥️ Komputasi | 2 | 3 | 67% |
 | 🎓 Capstone | 0 | 1 | 0% |
-| **Total** | **44** | **52** | **85%** |
+| **Total** | **45** | **52** | **87%** |
 <!-- PROGRESS:END -->
 
 <a id="bagian-6"></a>
