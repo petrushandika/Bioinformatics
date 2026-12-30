@@ -1,16 +1,16 @@
-# Berita Terbaru — 2026-12-29
+# Berita Terbaru — 2026-12-30
 
 [Beranda](../README.md) · [Update terbaru](../Daily/LATEST.md)
 
 ## Paper
 
-- [Transcriptomic analysis of radio-resistant A549 cells provides preliminary evidence for stemness gene signature to predict radiotherapy response in lung adenocarcinoma.](https://pubmed.ncbi.nlm.nih.gov/43244092/)
-  - Balla MMS, Melwani P, Gujarath P et al. · *Journal of radiation research, 2026*
-- [Assembly-aware reconstruction of interferon tau-associated locus evolution reveals a shared pecoran locus architecture and a distinct Tragulidae candidate state.](https://pubmed.ncbi.nlm.nih.gov/43243911/)
-  - Sakurai T, Bai H, Kusama K et al. · *The Journal of reproduction and development, 2026*
-- [Research Progress on the Role of Microglial Pathological Remodeling in the Pathogenesis of Chronic Stress-Induced Neurological Diseases.](https://pubmed.ncbi.nlm.nih.gov/43243813/)
-  - Li Y, Yang M, Lyu F et al. · *Brain research bulletin, 2026*
-- [Dormancy release in hard seeds of Ormosia henryi Prain involves coordinated remodeling of the seed coat, seed exudate dynamics, and endophytic bacterial succession.](https://pubmed.ncbi.nlm.nih.gov/43243746/)
-  - Shang N, He Y, Zhang R et al. · *Plant physiology and biochemistry : PPB, 2026*
+- [Biomimetic matrix metalloproteinase-like silk-copper ion nanocomplexes as bioactive ingredients for infected tissue regeneration.](https://pubmed.ncbi.nlm.nih.gov/43249445/)
+  - Yang H, Chen M, Zhu Z et al. · *Materials today. Bio, 2027*
+- [Artificial intelligence in gynecologic cancer pathology.](https://pubmed.ncbi.nlm.nih.gov/43249106/)
+  - Scarff G, Han A, Amlashi FG · *Gynecologic oncology reports, 2027*
+- [Variable Performance of Widely Used Bisulfite Sequencing Methods and Read Mapping Software for DNA Methylation.](https://pubmed.ncbi.nlm.nih.gov/43249416/)
+  - Kerns EV, Weber JN · *Ecology and evolution, 2027*
+- [Population Genomics Elucidates the Effects of Landscape Barriers on Regional Connectivity and Structure of CWD-Associated Genotypes in White-Tailed Deer.](https://pubmed.ncbi.nlm.nih.gov/43249400/)
+  - Tomke SA, Thompson NE, Gagne RB et al. · *Ecology and evolution, 2027*
 
-[Rangkuman lengkap →](./Archive/2026-12-29.md)
+[Rangkuman lengkap →](./Archive/2026-12-30.md)
