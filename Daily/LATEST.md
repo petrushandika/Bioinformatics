@@ -1,11 +1,11 @@
-# Update Terbaru — 2026-12-30
+# Update Terbaru — 2026-12-31
 
 [Beranda](../README.md) · [Berita terbaru](../News/LATEST.md)
 
 ## Materi Baru
 
-- [Clustering & PCA untuk Data Ekspresi Gen](../MachineLearning/04-Clustering-PCA/README.md) — MachineLearning, Tahun 3 · `main.py` sudah dijalankan
+- [Analisis Single-cell RNA-seq](../Bioinformatics/15-Single-Cell/README.md) — Bioinformatics, Tahun 4 · `main.py` sudah dijalankan
 
 **Paper:** 4
 
-[Baca update lengkap](./2026-12-30.md)
+[Baca update lengkap](./2026-12-31.md)
