@@ -151,7 +151,7 @@ Terinspirasi oleh [OSSU Bioinformatics](https://github.com/ossu/bioinformatics),
 |--------|----------|-------|--------|
 | ✅ | 🤖 Machine Learning | Deep Learning untuk Genomik | [MachineLearning/03-Deep-Learning](./MachineLearning/03-Deep-Learning/) |
 | ✅ | 🔬 Bioinformatika | Analisis Single-cell RNA-seq | [Bioinformatics/15-Single-Cell](./Bioinformatics/15-Single-Cell/) |
-| 🔜 | 🔬 Bioinformatika | Metagenomik & Analisis Mikrobioma | `Bioinformatics/16-Metagenomics/` |
+| ✅ | 🔬 Bioinformatika | Metagenomik & Analisis Mikrobioma | [Bioinformatics/16-Metagenomics](./Bioinformatics/16-Metagenomics/) |
 | 🔜 | 🖥️ Komputasi | Workflow Reproducible: Snakemake & Nextflow | `Computing/03-Reproducible-Workflows/` |
 | 🔜 | 🔬 Bioinformatika | Bioinformatika Struktural & Molecular Docking | `Bioinformatics/17-Structural-Bioinformatics/` |
 | 🔜 | 🤖 Machine Learning | Protein Language Models | `MachineLearning/05-Protein-Language-Models/` |
@@ -168,8 +168,8 @@ Grafik berikut menghitung **ketersediaan materi dalam manifest kurikulum**, buka
 <!-- PROGRESS:START -->
 ```mermaid
 flowchart TD
-    Total["Total: 52"] --> Selesai["Tersedia: 47"]
-    Total --> Pending["Direncanakan: 5"]
+    Total["Total: 52"] --> Selesai["Tersedia: 48"]
+    Total --> Pending["Direncanakan: 4"]
 ```
 
 | Kategori | Tersedia | Total | Progress |
@@ -177,11 +177,11 @@ flowchart TD
 | 🧬 Biologi | 11 | 11 | 100% |
 | 💻 Python | 8 | 8 | 100% |
 | 📊 Matematika & Statistik | 7 | 7 | 100% |
-| 🔬 Bioinformatika | 15 | 17 | 88% |
+| 🔬 Bioinformatika | 16 | 17 | 94% |
 | 🤖 Machine Learning | 4 | 5 | 80% |
 | 🖥️ Komputasi | 2 | 3 | 67% |
 | 🎓 Capstone | 0 | 1 | 0% |
-| **Total** | **47** | **52** | **90%** |
+| **Total** | **48** | **52** | **92%** |
 <!-- PROGRESS:END -->
 
 <a id="bagian-6"></a>
